@@ -1,0 +1,22 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Earth Engine / Google credentials
+*credentials*.json
+*service-account*.json
+.earthengine/
+ee-*.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Local scratch output
+*.log

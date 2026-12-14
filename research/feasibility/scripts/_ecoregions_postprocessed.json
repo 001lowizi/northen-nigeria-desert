@@ -1,0 +1,61 @@
+{
+  "total_km2": 267582,
+  "ecoregions": [
+    {
+      "biome_name": "Flooded Grasslands & Savannas",
+      "eco_id": 72,
+      "eco_name": "Lake Chad flooded savanna",
+      "max_lat": 13.714839259117962,
+      "max_lon": 14.678085404963252,
+      "min_lat": 12.153790784863864,
+      "min_lon": 13.30692513432036,
+      "overlap_km2": 7371,
+      "_min_lat": 12.153790784863864,
+      "_max_lat": 13.714839259117962,
+      "_min_lon": 13.30692513432036,
+      "_max_lon": 14.678085404963252
+    },
+    {
+      "biome_name": "Tropical & Subtropical Grasslands, Savannas & Shrublands",
+      "eco_id": 53,
+      "eco_name": "Sahelian Acacia savanna",
+      "max_lat": 13.685192082149602,
+      "max_lon": 14.671840418059809,
+      "min_lat": 11.102319101581916,
+      "min_lon": 10.017448801512757,
+      "overlap_km2": 36449,
+      "_min_lat": 11.102319101581916,
+      "_max_lat": 13.685192082149602,
+      "_min_lon": 10.017448801512757,
+      "_max_lon": 14.671840418059809
+    },
+    {
+      "biome_name": "Tropical & Subtropical Grasslands, Savannas & Shrublands",
+      "eco_id": 49,
+      "eco_name": "Mandara Plateau woodlands",
+      "max_lat": 11.127668870033038,
+      "max_lon": 13.857628565212865,
+      "min_lat": 10.943944928920228,
+      "min_lon": 13.668910630849874,
+      "overlap_km2": 130,
+      "_min_lat": 10.943944928920228,
+      "_max_lat": 11.127668870033038,
+      "_min_lon": 13.668910630849874,
+      "_max_lon": 13.857628565212865
+    },
+    {
+      "biome_name": "Tropical & Subtropical Grasslands, Savannas & Shrublands",
+      "eco_id": 62,
+      "eco_name": "West Sudanian savanna",
+      "max_lat": 13.901024551665987,
+      "max_lon": 13.854935346381902,
+      "min_lat": 10.022181907207777,
+      "min_lon": 3.471129274076663,
+      "overlap_km2": 223632,
+      "_min_lat": 10.022181907207777,
+      "_max_lat": 13.901024551665987,
+      "_min_lon": 3.471129274076663,
+      "_max_lon": 13.854935346381902
+    }
+  ]
+}

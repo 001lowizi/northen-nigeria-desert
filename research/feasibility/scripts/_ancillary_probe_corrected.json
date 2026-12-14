@@ -1,0 +1,63 @@
+{
+  "ghsl_built_first": {
+    "band_names": [
+      "built_surface",
+      "built_surface_nres"
+    ],
+    "property_names": [
+      "system:time_start",
+      "system:footprint",
+      "system:time_end",
+      "system:version",
+      "system:id",
+      "system:asset_size",
+      "system:index",
+      "system:bands",
+      "system:band_names"
+    ],
+    "time_start": "1975-01-01"
+  },
+  "gsw": {
+    "band_names": [
+      "occurrence",
+      "change_abs",
+      "change_norm",
+      "seasonality",
+      "recurrence",
+      "transition",
+      "max_extent"
+    ],
+    "property_names": [
+      "system:time_start",
+      "system:footprint",
+      "system:time_end",
+      "system:version",
+      "description",
+      "system:id",
+      "system:asset_size",
+      "system:bands",
+      "system:band_names"
+    ],
+    "type": "single Image composite"
+  },
+  "worldcover_v200": {
+    "band_names": [
+      "Map"
+    ],
+    "classification_schema": null,
+    "property_names": [
+      "Map_class_names",
+      "system:time_start",
+      "system:footprint",
+      "system:time_end",
+      "system:version",
+      "system:id",
+      "Map_class_palette",
+      "Map_class_values",
+      "system:asset_size",
+      "system:index",
+      "system:bands",
+      "system:band_names"
+    ]
+  }
+}

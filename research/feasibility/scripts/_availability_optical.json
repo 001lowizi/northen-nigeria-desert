@@ -1,0 +1,30 @@
+{
+  "study_area": [
+    "Borno",
+    "Jigawa",
+    "Katsina",
+    "Kebbi",
+    "Sokoto",
+    "Yobe",
+    "Zamfara"
+  ],
+  "spatial_filter": "bounding box [3.471, 10.022, 14.678, 13.901] (approximate; upper-bound counts)",
+  "_call_log": [
+    {
+      "label": "S2 annual counts 2020-2025",
+      "status": "ok"
+    },
+    {
+      "label": "S2 mean/cloud<20/cloud<40 per year",
+      "status": "ok"
+    }
+  ],
+  "s2_annual": {
+    "2020": 8101,
+    "2021": 8032,
+    "2022": 8005,
+    "2023": 8028,
+    "2024": 8123,
+    "2025": 11207
+  }
+}
