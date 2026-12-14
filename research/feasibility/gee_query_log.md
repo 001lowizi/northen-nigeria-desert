@@ -2,7 +2,7 @@
 
 **Project:** `dazzling-sector-517617-i1`
 **Purpose:** Complete, reproducible record of every Google Earth Engine operation performed during the Phase 01 feasibility assessment.
-**Date:** 13 December 2026
+**Date:** 13–14 December 2026
 **Environment:** local Python virtual environment (`.venv`), `ee` Python API, authenticated via `ee.Initialize(project="dazzling-sector-517617-i1")`.
 
 ---
@@ -21,15 +21,15 @@
 |---|--------|-------------------|--------|-----------------|
 | 00 | `scripts/00_gaul_schema_probe.py` | 1 | success | (printed to console) |
 | 01 | `scripts/01_boundary_check.py` | 1 | success | `scripts/_study_area_spec.json` |
-| 02 | `scripts/02_optical_availability.py` (v4, bbox filter, incremental saves) | 6 planned (one per question) | running at time of writing | `scripts/_availability_optical.json` |
+| 02 | `scripts/02_optical_availability.py` (v4, then v5 resumable) | 12 total (1 + 1 in v4; 10 in v5, 1 question skipped as already saved) | complete | `scripts/_availability_optical.json` |
 | 03 | `scripts/03_sar_rain_ancillary.py` | 17 (one small question each) | 14 ok / 3 failed | `scripts/_availability_sar_rain_ancillary.json` |
 | 04 | `scripts/04_ancillary_fixups.py` | 1 | success | `scripts/_ancillary_probe_corrected.json` |
 | 05 | `scripts/05_ecoregions.py` | 1 | success (after 2 documented corrections) | `scripts/_ecoregions_in_study_area.json` |
 | 05a–05d | debug probes | 1 each (4 calls) | diagnostic only | (console) |
 | 05e | `scripts/05e_postprocess.py` | 0 (local JSON only) | success | `scripts/_ecoregions_postprocessed.json` |
 
-**Total successful `getInfo()` calls: 1 initial test (`test_gee.py`), 1 (`test_sentinel2.py`), 1 + 1 + 14 + 1 + (script 02) ≈ 20+ small calls.**
-No query was repeated for exploration; failed queries were corrected once with a documented reason (see "Failed operations").
+**Total successful `getInfo()` calls: 1 initial test (`test_gee.py`), 2 (`test_sentinel2.py`), 1 probe (00), 1 (01), 12 (02, v4+v5), 17 (03), 1 (04), 1 (05), 4 (05a–05d debug), 0 (05e local only) = 40 small calls.**
+No query was repeated for exploration; failed queries were corrected once with a documented reason (see "Failed operations"). The one "repeat" in script 02 — re-running question 2 after a host restart — was a recovery of a lost answer, not a new question, and question 1 was skipped by the resume check instead of being re-queried.
 
 ---
 
@@ -62,16 +62,32 @@ No query was repeated for exploration; failed queries were corrected once with a
 **v1** — all optical questions in one `getInfo()` → `User memory limit exceeded`.
 **v2** — one `getInfo()` per question, but year-by-year `filterDate`/`size`/`aggregate_*` loops against the **dissolved 7-state polygon**; the first question never returned (>15 min) and the run was killed by a host restart.
 **v3** — single-pass `aggregate_histogram()` (image tagged `"<year>_<cloud decile>"`, `"<year>_<month>"`) but still using the dissolved polygon; **>31 minutes on the first question**, manually killed (`Stop-Process`). Diagnosis: `filterBounds` against a many-vertex dissolved polygon is expensive when the collection holds tens of thousands of Sentinel-2 scenes.
-**v4 (current)** — same questions, but the spatial filter is the study-area **bounding box** `ee.Geometry.Rectangle([3.471, 10.022, 14.678, 13.901])` (geometry from query 01), each question in its own `getInfo()`, and **the JSON artefact is rewritten after every successful call** so a later failure cannot destroy earlier answers.
+**v4** — same questions, but the spatial filter is the study-area **bounding box** `ee.Geometry.Rectangle([3.471, 10.022, 14.678, 13.901])` (geometry from query 01), each question in its own `getInfo()`, and **the JSON artefact is rewritten after every successful call**. Q1 and Q2 returned; the host then restarted while Q3 (`.map(set month)` + `aggregate_histogram`) was in flight. Q2's answer was **lost** despite succeeding, because `ask()` wrote the file *before* the caller's `results[key] = ask(...)` assignment ran — each answer only reached disk when the *next* question flushed (Q1 survived only because Q2's flush carried it).
+**v5 (current, resumable)** — three fixes: (a) `ask(key, ...)` assigns to the results dict **then** writes the file, so an answer cannot exist only in memory; (b) the script resumes from the existing JSON and **skips questions already answered** (Q1 was skipped by this check, not re-queried); (c) Q3's `.map(set month)` + `aggregate_histogram("month")` — which stalled in both v3 and v4 — was replaced by 12 `ee.Filter.calendarRange(m, m, "month")` + `size()` filters per year, i.e. 72 cheap counts in 6 `getInfo()` calls, the same pattern that works in Q1.
 
 | # | Question | Operations (metadata only) | `getInfo()` |
 |---|----------|---------------------------|-------------|
 | 1 | S2 annual counts 2020–2025 | per year `filterBounds`+`filterDate`+`size()` | 1 |
 | 2 | S2 cloud statistics per year | per year `aggregate_mean("CLOUDY_PIXEL_PERCENTAGE")` + `filter(lt(...,20)).size()` + `filter(lt(...,40)).size()` | 1 |
-| 3 | S2 month-of-year profile | one `.map(set month)` pass + `aggregate_histogram("month")` | 1 |
+| 3 | S2 month-of-year profile | per year, 12 × `filter(ee.Filter.calendarRange(m,m,"month")).size()` (v5) | 6 |
 | 4 | L8 / L9 / MOD13Q1 annual counts | per year `filterBounds`+`filterDate`+`size()` for each collection | 3 |
 
-**Known approximation:** the bounding box includes scenes that only clip its corners (outside the seven states), so counts are an **upper bound** on usable scenes. This is stated in the artefact and in `data_inventory.md`.
+**Measured result (v5, complete):**
+
+| Year | S2 | S2 <20 % cloud | S2 <40 % cloud | mean cloud | L8 | L9 | MOD13Q1 |
+|---|---|---|---|---|---|---|---|
+| 2020 | 8,101 | 4,205 | 4,981 | 35.7 % | 741 | — | 23 |
+| 2021 | 8,032 | 4,541 | 5,321 | 31.7 % | 757 | 97 | 23 |
+| 2022 | 8,005 | 3,764 | 4,659 | 38.5 % | 748 | 730 | 23 |
+| 2023 | 8,028 | 3,518 | 4,564 | 40.1 % | 758 | 767 | 23 |
+| 2024 | 8,123 | 3,769 | 4,634 | 39.6 % | 723 | 733 | 23 |
+| 2025 | 11,207 | 5,362 | 6,652 | 37.8 % | 751 | 750 | 23 |
+
+Month-of-year totals (scenes, 2020–2025 summed): Jan 4,069 · Feb 3,745 · Mar 4,292 · Apr 4,336 · May 4,491 · Jun 4,347 · Jul 4,444 · Aug 4,387 · Sep 4,324 · Oct 4,414 · Nov 4,169 · Dec 4,478 → wet 34.0 %, dry 40.3 %, transition 25.7 %.
+
+**Known approximation:** the bounding box includes scenes that only clip its corners (outside the seven states), so counts are an **upper bound** on usable scenes. This is stated in the artefact, in `data_inventory.md` and in the report (§4.1).
+
+**Command actually used:** `.venv\Scripts\python.exe research\feasibility\scripts\02_optical_availability.py *> scripts\_run02_v5.log` — exit 0, 10 `getInfo()`, 1 skip.
 
 Earlier construction errors (client-side only, no EE cost): computed dict keys cannot be used in `ee.Feature`/`ee.Dictionary` promotion; `ee.FeatureCollection.map()` returning a `FeatureCollection` serialises differently from an `ee.List`.
 
@@ -162,6 +178,8 @@ Cloud deciles give mean scene cloud cover, counts <20 % and <40 % per year witho
 | Two mapped collections in one `getInfo()` (×1) | Same quirk surfaced when combining ecoregion + state maps | State latitudes read from `scripts/_study_area_spec.json` instead of re-querying |
 | v2 of script 02 never returned (>15 min) | Year-by-year loops × many collections against a many-vertex dissolved polygon | Killed by host restart; replaced by single-pass histograms |
 | v3 of script 02 never returned (>31 min) | Same cost driver: `filterBounds` on the dissolved polygon over ~40 k Sentinel-2 scenes | Manually killed; v4 uses the study-area bounding box and saves incrementally |
+| v4 of script 02 cancelled mid-Q3 | Host process restart (not an EE error); Q3 was the `.map`+`aggregate_histogram` pattern that had already stalled twice | v5 replaced Q3 with 72 `calendarRange`+`size()` counts (6 small `getInfo()`), which complete |
+| v4 Q2 answer lost after a successful call | Save-ordering bug: `ask()` flushed the JSON *before* the caller assigned the answer into `results`, so each answer reached disk only on the next question's flush | v5 `ask(key, ...)` assigns then saves; resume check skips answered questions, so a crash now costs only the in-flight question |
 
 ---
 
@@ -177,7 +195,7 @@ Cloud deciles give mean scene cloud cover, counts <20 % and <40 % per year witho
 | File | Contents |
 |------|----------|
 | `scripts/_study_area_spec.json` | Verified 7-state boundary: codes, areas, bbox |
-| `scripts/_availability_optical.json` | S2 / L8 / L9 / MOD13Q1 annual + cloud + month profile |
+| `scripts/_availability_optical.json` | S2 / L8 / L9 / MOD13Q1 annual counts, S2 cloud statistics, and per-year S2 month-of-year profile (12 getInfo across v4+v5) |
 | `scripts/_availability_sar_rain_ancillary.json` | S1, CHIRPS, WorldCover, GHSL, NASADEM, MOD11A2 probes |
 | `scripts/_ancillary_probe_corrected.json` | Corrected band/property metadata for GSW, WorldCover, GHSL |
 | `scripts/_ecoregions_in_study_area.json` | RESOLVE ecoregion overlaps, areas and intersection bounding boxes |

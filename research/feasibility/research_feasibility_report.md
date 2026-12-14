@@ -58,8 +58,7 @@ The Sahelian climate has one short wet season (roughly June–September, with on
 | **Early dry season** | November–December | Secondary dry-season composite; burning/fallow detection | Harmattan haze reduces optical quality; widespread burning |
 | **Avoid as a primary window** | April–June | — | Onset, burning, planting and harvest all overlap; class differences are not reproducible year to year |
 
-**Supporting seasonal facts measured this phase (Sentinel-2, 2020–2025):**
-*(see §4.1 below — inserted from `02_optical_availability.py` once complete)*
+**Supporting seasonal facts measured this phase (Sentinel-2, 2020–2025):** scene supply is flat across all twelve months (monthly totals within −13 %/+5 % of the mean), so neither window suffers an acquisition gap; 44–57 % of scenes per year are < 20 % cloud, which makes masking and compositing — not availability — the real constraint on the Jul–Sep composite. Full table and month profile in §4.1.
 
 **Practical rule for the main study:** build **two composites per year** (wet: Jul–Sep; dry: Feb–Mar) and analyse *like-for-like* pairs; never compare a wet-season image of one year against a dry-season image of another.
 
@@ -67,7 +66,33 @@ The Sahelian climate has one short wet season (roughly June–September, with on
 
 ### 4.1 Sentinel-2 seasonal availability (measured)
 
-*(pending — `scripts/_availability_optical.json`)*
+Measured by `02_optical_availability.py` (v5) against the study-area bounding box `[3.471, 10.022, 14.678, 13.901]` — metadata only, no pixels read. Counts are **upper bounds**: the box includes corners that fall outside the seven states.
+
+| Year | S2 scenes | < 20 % cloud | < 40 % cloud | Mean scene cloud |
+|---|---|---|---|---|
+| 2020 | 8,101 | 4,205 (51.9 %) | 4,981 (61.5 %) | 35.7 % |
+| 2021 | 8,032 | 4,541 (56.5 %) | 5,321 (66.3 %) | 31.7 % |
+| 2022 | 8,005 | 3,764 (47.0 %) | 4,659 (58.2 %) | 38.5 % |
+| 2023 | 8,028 | 3,518 (43.8 %) | 4,564 (56.9 %) | 40.1 % |
+| 2024 | 8,123 | 3,769 (46.4 %) | 4,634 (57.0 %) | 39.6 % |
+| 2025 | 11,207 | 5,362 (47.8 %) | 6,652 (59.4 %) | 37.8 % |
+| **Total** | **51,496** | 25,159 (48.9 %) | 30,811 (59.8 %) | 37.2 %* |
+
+\* Unweighted mean of the six annual means (2025's larger scene count is not used as a weight).
+
+**Month-of-year profile** (six years summed; each cell is scenes acquired in that calendar month):
+
+| Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Scenes | 4,069 | 3,745 | 4,292 | 4,336 | 4,491 | 4,347 | 4,444 | 4,387 | 4,324 | 4,414 | 4,169 | 4,478 |
+
+**Seasonal shares of scenes:** wet season (Jun–Sep) **34.0 %**, dry season (Nov–Mar) **40.3 %**, transition (Apr–May, Oct) **25.7 %** — within a fraction of a point of the Sentinel-1 profile (33.9 / 40.3 / 25.8 %), i.e. the two constellations sample the year almost identically.
+
+**What this means for the design:**
+1. **No month is data-starved.** Monthly totals vary from 3,745 (February, −13 % of the 4,291 monthly mean) to 4,491 (May, +5 %). Sentinel-2's twin-satellite 5-day revisit is delivered in every month of every year, so both the Jul–Sep and Feb–Mar composites can be built from the same collection without borrowing scenes from adjacent months.
+2. **Cloud is the binding constraint, not scene supply.** Roughly half of all scenes are < 20 % cloud, and about 60 % are < 40 %. Mean scene cloud peaks in 2023 (40.1 %) and is lowest in 2021 (31.7 %). A Jul–Sep composite therefore needs explicit Cloud Probability / Cloud Score+ masking and a **median or percentile compositor** (not a "best single scene" pick) to fill residual gaps; Feb–Mar is materially easier.
+3. **2025 is not comparable in raw scene count.** 11,207 scenes vs ~8,050 in earlier years reflects the S2C in-orbit plus the S2A extension campaign, not a change in revisit or coverage. Scene counts must never be used as an indicator of data quality or of change.
+4. **Per-pixel validity still has to be measured** in the design phase (fraction of valid observations per pixel per window). Scene-level cloud statistics are a screening indicator only.
 
 ---
 

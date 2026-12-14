@@ -7,8 +7,11 @@ computed locally from that file rather than re-querying Earth Engine.
 """
 
 import json
+from pathlib import Path
 
-with open("_ecoregions_in_study_area.json", encoding="utf-8") as fh:
+HERE = Path(__file__).resolve().parent
+
+with open(HERE / "_ecoregions_in_study_area.json", encoding="utf-8") as fh:
     payload = json.load(fh)
 
 rows = payload["ecoregions_intersecting"]
@@ -74,6 +77,6 @@ print(f"\nSahelian Acacia savanna share      : "
       f"{100 * sum(r['overlap_km2'] for r in rows if 'sahel' in r['eco_name'].lower()) / total:.1f}%")
 print(f"Sahel + Lake Chad flooded savanna   : {100 * sahel / total:.1f}%")
 
-with open("_ecoregions_postprocessed.json", "w", encoding="utf-8") as fh:
+with open(HERE / "_ecoregions_postprocessed.json", "w", encoding="utf-8") as fh:
     json.dump({"total_km2": total, "ecoregions": rows}, fh, indent=2)
 print("\nSaved -> research/feasibility/scripts/_ecoregions_postprocessed.json")

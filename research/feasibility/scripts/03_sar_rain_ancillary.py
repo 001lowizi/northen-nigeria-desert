@@ -30,7 +30,11 @@ raster data, no repeated exploratory queries.
 """
 
 import json
+from pathlib import Path
+
 import ee
+
+HERE = Path(__file__).resolve().parent
 
 PROJECT = "dazzling-sector-517617-i1"
 STATE_NAMES = ["Sokoto", "Kebbi", "Zamfara", "Katsina", "Jigawa", "Yobe", "Borno"]
@@ -196,6 +200,6 @@ for key in ["ESA/WorldCover/v200", "JRC/GSW1_4/GlobalSurfaceWater",
             "NASA/NASADEM_HGT/001", "MODIS/061/MOD11A2"]:
     print(f"  {key}: {json.dumps(results[key], default=str)}")
 
-with open("_availability_sar_rain_ancillary.json", "w", encoding="utf-8") as fh:
+with open(HERE / "_availability_sar_rain_ancillary.json", "w", encoding="utf-8") as fh:
     json.dump(results, fh, indent=2, default=str)
 print("\nSaved -> research/feasibility/scripts/_availability_sar_rain_ancillary.json")

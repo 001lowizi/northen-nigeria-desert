@@ -23,7 +23,11 @@ reductions, single getInfo() call.
 """
 
 import json
+from pathlib import Path
+
 import ee
+
+HERE = Path(__file__).resolve().parent
 
 PROJECT = "dazzling-sector-517617-i1"
 STATE_NAMES = ["Sokoto", "Kebbi", "Zamfara", "Katsina", "Jigawa", "Yobe", "Borno"]
@@ -119,7 +123,7 @@ payload["ecoregions_intersecting"] = rows
 payload["n_ecoregions"] = len(rows)
 
 # State bounding latitudes come from query 01's saved artefact (no EE call).
-with open("_study_area_spec.json", encoding="utf-8") as fh:
+with open(HERE / "_study_area_spec.json", encoding="utf-8") as fh:
     spec = json.load(fh)
 payload["state_latitudes"] = spec["features"]
 
@@ -141,6 +145,6 @@ for r in sorted(payload["state_latitudes"], key=lambda x: -x["max_lat"]):
     print(f"  {r['adm1_name']:10s} {r['min_lat']:.3f} - {r['max_lat']:.3f} N "
           f"({r['area_km2']:,} km2)")
 
-with open("_ecoregions_in_study_area.json", "w", encoding="utf-8") as fh:
+with open(HERE / "_ecoregions_in_study_area.json", "w", encoding="utf-8") as fh:
     json.dump(payload, fh, indent=2, default=str)
 print("\nSaved -> research/feasibility/scripts/_ecoregions_in_study_area.json")

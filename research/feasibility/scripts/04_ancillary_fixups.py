@@ -15,7 +15,11 @@ Metadata only - no pixel values are read.
 """
 
 import json
+from pathlib import Path
+
 import ee
+
+HERE = Path(__file__).resolve().parent
 
 ee.Initialize(project="dazzling-sector-517617-i1")
 
@@ -48,6 +52,6 @@ payload = ee.Dictionary({
 }).getInfo()
 
 print(json.dumps(payload, indent=2))
-with open("_ancillary_probe_corrected.json", "w", encoding="utf-8") as fh:
+with open(HERE / "_ancillary_probe_corrected.json", "w", encoding="utf-8") as fh:
     json.dump(payload, fh, indent=2)
 print("Saved -> research/feasibility/scripts/_ancillary_probe_corrected.json")

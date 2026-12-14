@@ -142,7 +142,32 @@ Terrain is **static** over 2020–2025 — use it as ancillary (slope, drainage,
 
 ## 1.5a Optical availability table
 
-*(Pending — produced by `02_optical_availability.py`; will be inserted when that query completes. It reports per-year Sentinel-2 scene counts, scene-level cloud statistics, the Sentinel-2 month-of-year profile and per-year Landsat 8/9 and MOD13Q1 counts.)*
+Produced by `02_optical_availability.py` (v5), bounding-box filter `[3.471, 10.022, 14.678, 13.901]`, all metadata (no pixels read). Raw values: `scripts/_availability_optical.json`.
+
+| Year | Sentinel-2 SR | S2 < 20 % cloud | S2 < 40 % cloud | S2 mean cloud | Landsat 8 | Landsat 9 | MOD13Q1 |
+|---|---|---|---|---|---|---|---|
+| 2020 | 8,101 | 4,205 | 4,981 | 35.7 % | 741 | — | 23 |
+| 2021 | 8,032 | 4,541 | 5,321 | 31.7 % | 757 | 97 | 23 |
+| 2022 | 8,005 | 3,764 | 4,659 | 38.5 % | 748 | 730 | 23 |
+| 2023 | 8,028 | 3,518 | 4,564 | 40.1 % | 758 | 767 | 23 |
+| 2024 | 8,123 | 3,769 | 4,634 | 39.6 % | 723 | 733 | 23 |
+| 2025 | 11,207 | 5,362 | 6,652 | 37.8 % | 751 | 750 | 23 |
+| **Total** | **51,496** | 25,159 | 30,811 | 37.2 % | 4,478 | 3,077 | 138 |
+
+Sentinel-2 month-of-year profile (scenes, 2020–2025 summed):
+
+| Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4,069 | 3,745 | 4,292 | 4,336 | 4,491 | 4,347 | 4,444 | 4,387 | 4,324 | 4,414 | 4,169 | 4,478 |
+
+Derived seasonal shares: wet (Jun–Sep) 34.0 %, dry (Nov–Mar) 40.3 %, transition 25.7 %.
+
+Reading notes:
+- **Counts are approximate upper bounds** — a bounding box was used because `filterBounds` on the dissolved 7-state polygon repeatedly stalled (>15–31 min, see `gee_query_log.md`). Scene counts include images touching only the box corners.
+- **MOD13Q1 = 23 per year** is exactly as expected for a 16-day composite product; the count alone does not prove per-pixel validity.
+- **Landsat 9 starts 2021-10-31**, hence 97 scenes in 2021 and ~730–770/yr thereafter; L8 alone covers 2020–mid-2021.
+- **The 2025 Sentinel-2 jump (11,207)** is the S2C launch plus the S2A extension campaign — not a revisit change; do not read it as improved data quality.
+- Bulk of the year (≈60 %) carries < 40 % scene cloud, so the limiting factor for the Jul–Sep composite is masking/compositing, not acquisition.
 
 ---
 

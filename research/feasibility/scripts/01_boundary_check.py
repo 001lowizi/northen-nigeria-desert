@@ -24,7 +24,11 @@ Rules honoured: no raster pixels read, no exports, one getInfo() call.
 """
 
 import json
+from pathlib import Path
+
 import ee
+
+HERE = Path(__file__).resolve().parent
 
 PROJECT = "dazzling-sector-517617-i1"
 STATE_NAMES = ["Sokoto", "Kebbi", "Zamfara", "Katsina", "Jigawa", "Yobe", "Borno"]
@@ -111,6 +115,6 @@ out = {
         key=lambda x: x["adm1_name"],
     ),
 }
-with open("_study_area_spec.json", "w", encoding="utf-8") as fh:
+with open(HERE / "_study_area_spec.json", "w", encoding="utf-8") as fh:
     json.dump(out, fh, indent=2)
 print("\nSaved verified boundary spec -> research/feasibility/scripts/_study_area_spec.json")
