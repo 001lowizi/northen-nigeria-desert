@@ -116,7 +116,7 @@ Because the pilot box cannot answer "does the design capture phenology", the sam
 
 **The seasonal signal is present and correctly signed in both years** where the landscape is not hydrologically confounded. Two conclusions follow:
 
-1. **The compositing design works.** Cloud Score+ + median + ≥3 observations resolves the dry/senescent to wet/green transition at 10 m in sparse Sahelian rangeland. The low absolute NDVI (0.17–0.24) also confirms the composites are not lifted by haze: a hazy composite would show inflated, compressed NDVI here.
+1. **The compositing design works.** Cloud Score+ + median + ≥3 observations resolves the dry/senescent to wet/green transition at 10 m in sparse Sahelian rangeland. The low absolute NDVI (0.17–0.24) is also evidence that the composites are not haze-lifted: residual scattering raises red reflectance and compresses NDVI contrast, which would flatten exactly the seasonal step observed here.
 2. **The floodplain instability in §3.3 is a property of that box, not a defect.** The pilot box was chosen for class diversity; the rainfed box confirms phenology. Together they bracket the study area and neither alone would have been sufficient.
 
 The 2020 contrast (+0.019) is much weaker than 2025 (+0.075). This is consistent with 2020 being the shallowest year for observations (46 scenes, and the core-Sahel box is at the edge of several S2 orbits), and it is a concrete warning for the main study: **the 2020 baseline is the weakest link, and change estimates that depend on 2020 phenology carry more uncertainty than those that depend on 2025.**
