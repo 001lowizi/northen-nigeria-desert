@@ -76,7 +76,7 @@ The observation counts rise steeply between 2020 and 2025 (27 → 44 clear obser
 
 ### 3.2 Masking performance
 
-Cloud Score+ (`cs_cdf ≥ 0.60`) retained 43–61 % of scene-observations per pixel. The eight previews (`figures/pilot_<window>_{rgb,ndvi}.png`) show no residual cloud, no cloud-shadow streaks and no haze veil; the dune ridge, the river channels, the irrigation blocks and individual settlements are all visible and crisp.
+Cloud Score+ (`cs_cdf ≥ 0.60`) retained 42–61 % of scene-observations per pixel. The eight previews (`figures/pilot_<window>_{rgb,ndvi}.png`) show no residual cloud, no cloud-shadow streaks and no haze veil; the dune ridge, the river channels, the irrigation blocks and individual settlements are all visible and crisp.
 
 **The dry-season composites are the strong result.** This is the case the design was most worried about — Harmattan dust over bright sand. The dry 2020 and dry 2025 previews show clean separation of bright dune sand from senescent grass and from the dark floodplain, with no dust wash. If the mask had leaked haze, the dune field would be uniformly pale-blue; it is not.
 
