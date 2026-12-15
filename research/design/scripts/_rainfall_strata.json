@@ -1,0 +1,416 @@
+{
+  "query": "10_rainfall_strata",
+  "source": "UCSB-CHG/CHIRPS/DAILY",
+  "baseline_years": "2016-2025",
+  "spatial_filter": "FAO/GAUL/2025/level1, ISO3_CODE=NGA, 7 study states (union)",
+  "_call_log": [
+    {
+      "label": "MAP stats + histogram (5.6 km)",
+      "status": "ok"
+    },
+    {
+      "label": "threshold areas per state (1 km)",
+      "status": "ok"
+    },
+    {
+      "label": "threshold areas total (1 km)",
+      "status": "ok"
+    },
+    {
+      "label": "MAP mean per state",
+      "status": "ok"
+    },
+    {
+      "label": "MAP mean per state",
+      "status": "ok"
+    },
+    {
+      "label": "MAP inside Sahelian / Sudanian ecoregions",
+      "status": "ok"
+    }
+  ],
+  "map_distribution": {
+    "map_histogram": {
+      "map_mm": {
+        "bucketMeans": [
+          289.71867110147616,
+          320.49971595031155,
+          379.78656481333377,
+          426.1177230395059,
+          476.10472423084553,
+          525.8733787792778,
+          574.3181006278437,
+          624.2656302321861,
+          676.1356862797703,
+          723.6105110671115,
+          774.8146218589914,
+          826.0024294637453,
+          873.724639741698,
+          923.9841078109358,
+          977.8544698218257,
+          1022.6414350677114,
+          1071.9491585229866,
+          1123.886518791277,
+          1172.450990950914,
+          1213.5056469871292,
+          1282.1889022215773,
+          1319.0694126905485,
+          1384.784794607315,
+          1424.4467226715183,
+          1459.2582301079724
+        ],
+        "bucketMin": 250,
+        "bucketWidth": 50,
+        "histogram": [
+          45.87058823529412,
+          63.886274509803926,
+          83.30196078431372,
+          154.96862745098042,
+          355.72941176470584,
+          531.8470588235297,
+          751.4980392156864,
+          759.1098039215686,
+          881.137254901961,
+          927.0941176470589,
+          622.7529411764706,
+          777.3019607843137,
+          593.4156862745098,
+          487.62352941176454,
+          577.792156862745,
+          521.4000000000001,
+          346.4705882352943,
+          189.278431372549,
+          91.05098039215687,
+          14.498039215686273,
+          6.431372549019607,
+          3.5019607843137255,
+          8.145098039215686,
+          5.901960784313725,
+          1.8745098039215686
+        ]
+      }
+    },
+    "map_stats_mm": {
+      "map_mm_max": 1463.549662115617,
+      "map_mm_mean": 759.8562655044419,
+      "map_mm_min": 268.94462630919674,
+      "map_mm_p25": 611.5502100706757,
+      "map_mm_p5": 460.57477777912726,
+      "map_mm_p50": 739.8576661382725,
+      "map_mm_p75": 907.3240000916174,
+      "map_mm_p95": 1076.3391519465401
+    }
+  },
+  "threshold_areas_by_state": {
+    "type": "FeatureCollection",
+    "columns": {},
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "000000000000000001e8",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Jigawa, Nigeria",
+          "FID": 18,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1534,
+          "GAUL1_NAME": "Jigawa",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "below_400": 0,
+          "below_500": 103.86671424169165,
+          "below_600": 5456.516090290921,
+          "below_700": 14640.671819403364,
+          "below_750": 17829.855019995754,
+          "below_800": 19080.213301288375
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "0000000000000000023f",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Borno, Nigeria",
+          "FID": 433,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1524,
+          "GAUL1_NAME": "Borno",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "below_400": 5038.070874536037,
+          "below_500": 10451.75735781309,
+          "below_600": 18046.51198734255,
+          "below_700": 31012.097764639995,
+          "below_750": 41118.90834116048,
+          "below_800": 45015.48799298863
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "00000000000000000244",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Kebbi, Nigeria",
+          "FID": 446,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1538,
+          "GAUL1_NAME": "Kebbi",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "below_400": 0,
+          "below_500": 0,
+          "below_600": 708.5266603156632,
+          "below_700": 5985.43271166741,
+          "below_750": 7442.830251943607,
+          "below_800": 9991.178534708546
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "0000000000000000027c",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Katsina, Nigeria",
+          "FID": 668,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1537,
+          "GAUL1_NAME": "Katsina",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "below_400": 0,
+          "below_500": 0,
+          "below_600": 548.5930247676139,
+          "below_700": 4226.237754589903,
+          "below_750": 7690.654574371554,
+          "below_800": 10015.985027334267
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "000000000000000003bf",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Yobe, Nigeria",
+          "FID": 2397,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1552,
+          "GAUL1_NAME": "Yobe",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "below_400": 748.7453383010985,
+          "below_500": 9965.507592267855,
+          "below_600": 23427.816905343287,
+          "below_700": 28069.536187838796,
+          "below_750": 31407.66796526815,
+          "below_800": 35502.985322596476
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "000000000000000003e3",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Zamfara, Nigeria",
+          "FID": 648,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1553,
+          "GAUL1_NAME": "Zamfara",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "below_400": 0,
+          "below_500": 0,
+          "below_600": 0,
+          "below_700": 2596.6761157910028,
+          "below_750": 4604.305345780008,
+          "below_800": 7574.161337926107
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "000000000000000003fc",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Sokoto, Nigeria",
+          "FID": 2778,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1550,
+          "GAUL1_NAME": "Sokoto",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "below_400": 0,
+          "below_500": 564.161840510836,
+          "below_600": 11665.0642213368,
+          "below_700": 23063.664167619223,
+          "below_750": 27609.868501422916,
+          "below_800": 29279.388751157127
+        }
+      }
+    ]
+  },
+  "threshold_areas_total": {
+    "below_400": 5786.816212837132,
+    "below_500": 21080.817663337424,
+    "below_600": 59802.13611725098,
+    "below_700": 109471.365322749,
+    "below_750": 137545.41849766733,
+    "below_800": 156283.39329737957
+  },
+  "map_mean_by_state_raw": {
+    "type": "FeatureCollection",
+    "columns": {},
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "000000000000000001e8",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Jigawa, Nigeria",
+          "FID": 18,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1534,
+          "GAUL1_NAME": "Jigawa",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "mean": 690.3901642836119
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "0000000000000000023f",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Borno, Nigeria",
+          "FID": 433,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1524,
+          "GAUL1_NAME": "Borno",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "mean": 738.8678476112182
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "00000000000000000244",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Kebbi, Nigeria",
+          "FID": 446,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1538,
+          "GAUL1_NAME": "Kebbi",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "mean": 930.5971656095911
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "0000000000000000027c",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Katsina, Nigeria",
+          "FID": 668,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1537,
+          "GAUL1_NAME": "Katsina",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "mean": 818.8722074071413
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "000000000000000003bf",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Yobe, Nigeria",
+          "FID": 2397,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1552,
+          "GAUL1_NAME": "Yobe",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "mean": 631.2278908144963
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "000000000000000003e3",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Zamfara, Nigeria",
+          "FID": 648,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1553,
+          "GAUL1_NAME": "Zamfara",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "mean": 905.5632575773717
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": null,
+        "id": "000000000000000003fc",
+        "properties": {
+          "CONTINENT": "Africa",
+          "DISP_EN": "Sokoto, Nigeria",
+          "FID": 2778,
+          "GAUL0_CODE": 151,
+          "GAUL0_NAME": "Nigeria",
+          "GAUL1_CODE": 1550,
+          "GAUL1_NAME": "Sokoto",
+          "ISO3_CODE": "NGA",
+          "MAP_CODE": "NGA",
+          "mean": 650.8520131234068
+        }
+      }
+    ]
+  },
+  "map_mean_by_state": {
+    "Jigawa": 690.3901642836119,
+    "Borno": 738.8678476112182,
+    "Kebbi": 930.5971656095911,
+    "Katsina": 818.8722074071413,
+    "Yobe": 631.2278908144963,
+    "Zamfara": 905.5632575773717,
+    "Sokoto": 650.8520131234068
+  },
+  "ecoregion_crosscheck": {
+    "sahelian_acacia": {
+      "area_km2": 36448.74638897584,
+      "map_mean_mm": 580.5451623184862
+    },
+    "west_sudanian": {
+      "area_km2": 223632.29361082622,
+      "map_mean_mm": 799.9697918513762
+    }
+  }
+}

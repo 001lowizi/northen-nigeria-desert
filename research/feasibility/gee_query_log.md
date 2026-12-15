@@ -200,3 +200,131 @@ Cloud deciles give mean scene cloud cover, counts <20 % and <40 % per year witho
 | `scripts/_ancillary_probe_corrected.json` | Corrected band/property metadata for GSW, WorldCover, GHSL |
 | `scripts/_ecoregions_in_study_area.json` | RESOLVE ecoregion overlaps, areas and intersection bounding boxes |
 | `scripts/_ecoregions_postprocessed.json` | Same, with percentage shares computed locally (0 EE calls) |
+
+---
+---
+
+# Earth Engine Query Log — Phase 02
+
+**Phase:** 02 — Research design and pilot validation
+**Date:** 15 December 2026
+**Extends:** the Phase 01 log above. Same project, same authentication, extended rules.
+
+---
+
+## Operating rules in force for Phase 02
+
+Phase 01 forbade pixel-level work entirely. Phase 02 must *justify* a pixel design, so the rules are relaxed in exactly two controlled ways and stay strict everywhere else:
+
+1. **Coarse climate zonation is allowed** (query 10): CHIRPS reduction at its native 5.6 km grid plus 1 km area accounting over the seven states. No 10 m work.
+2. **Pilot-box pixel work is allowed** (queries 11, 11d): two small boxes (1,086 km² and 482 km²), four seasonal composites each, stratified sampling, small reductions. Nothing outside those boxes.
+3. **Still forbidden:** full-scale compositing, any seven-state 10 m reduction, any classification or `.train()`, any `Export.*`, any large raster download. Previews are 640 px `getThumbURL` PNGs, not analysis rasters.
+4. Every `getInfo()` is counted and listed.
+5. Artefacts are JSON; completed questions are skipped on re-run, and a window-spec hash prevents results from different window definitions being mixed.
+
+## Summary of Phase 02 transactions
+
+| # | Script | `getInfo()` calls | Failed calls | Status | Artefact |
+|---|---|---|---|---|---|
+| 10 | `10_rainfall_strata.py` (v1 → v2 resume) | 6 (4 + 2) | 0 | complete | `_rainfall_strata.json` |
+| 11 | `11_pilot_validation.py` (v1 → v3) | 8 in v3, plus 8 in v2 and 7 in v1 | 3 | complete | `_pilot_validation.json` |
+| 11d | `11d_rainfed_reference.py` | 1 | 0 | complete | `_rainfed_reference.json` |
+| 12 | `12_local_figures.py` | 0 | 0 | complete | `figures/fig_*.png` |
+| 13 | `13_separability.py` | 0 | 0 | complete | `_separability.json` |
+
+**Total Phase 02 successful `getInfo()` calls: 30** (6 + 23 + 1), of which 15 were repeats caused by the failures documented below. No Phase 01 question was re-run.
+
+---
+
+## 10 — Rainfall stratification (`10_rainfall_strata.py`)
+
+**Purpose:** supply the rainfall stratum Phase 01 deferred, and cross-check it against the RESOLVE ecoregions.
+
+| # | Question | Operations | `getInfo()` |
+|---|---|---|---|
+| 1 | MAP distribution 2016–2025 | 10 annual CHIRPS sums → mean; `minMax + mean + percentile[5,25,50,75,95]` and `histogram(140,50,1450)` at 5.6 km over the 7-state union | 1 |
+| 2 | Area below 400/500/600/700/750/800 mm per state | 6 `pixelArea().divide(1e6).updateMask(map.lt(t))` bands → `reduceRegions(sum, 1 km)` | 1 |
+| 3 | Same, total | `reduceRegion(sum, 1 km)` over the union | 1 |
+| 4 | Mean MAP per state | `reduceRegions(mean, 5.6 km)` | 1 |
+| 5 | MAP inside RESOLVE Sahelian / West Sudanian polygons | `geometry.intersection(union, ErrorMargin(1000))` then `reduceRegion(mean, 5.6 km)` | 1 |
+
+**v1 failure (client-side only, no EE cost):** all four calls succeeded and were saved, then the script died building `{state: mean}` because `FeatureCollection.getInfo()` returns `{"type","features"}`, not a list — `AttributeError: 'str' object has no attribute 'get'`. **v2** added a `feat_props()` helper and a resume check that skipped the first three questions (all server-side work preserved) and issued only questions 4 and 5.
+
+**Result:** MAP min 268.9 / mean 759.9 / max 1,463.5 mm; `<500` 21,081 km² (7.9 %), `500–700` 88,391 km² (33.0 %), `>700` 158,112 km² (59.1 %). Ecoregion cross-check: Sahelian Acacia 581 mm, West Sudanian 800 mm.
+
+---
+
+## 11 — Pilot validation (`11_pilot_validation.py`)
+
+**Purpose:** one box, four composites, mask comparison, WorldCover proportions, stratified sampling, previews.
+
+| # | Question | Operations | `getInfo()` |
+|---|---|---|---|
+| A | Pilot metadata | `pilot.area(1000)`, states intersecting, CHIRPS MAP at 5.6 km, S2 scene counts per window | 1 |
+| B | Four composites + coverage | per window: `.map(add_cs).map(mask_cs)`, `.median()`, indices; `count()` of clear obs; s2cloudless `probability<40` summed; 6 small `reduceRegion` at 30 m | 4 |
+| C | Over-masking test | clear-obs count per WorldCover class (bare/tree/crop) for the two 2025 windows | 1 |
+| D | WorldCover composition | `frequencyHistogram` at 30 m | 1 |
+| E | Stratified sampling | `stratifiedSample(numPoints=200, classBand="wc")` on a 45-band stack (4 windows × 11 features + `wc`), two class groups | 2 |
+| F | Previews | 8 × `getThumbURL` at 640 px (downloads, not `getInfo`) | 0 |
+
+### Failures and fixes (in order)
+
+| # | Failure | Cause | Fix |
+|---|---|---|---|
+| 1 | `HttpError 400 … Geometry.area: Unable to perform this geometry operation. Please specify a non-zero error margin` | `ee.Geometry.Rectangle.area()` requires an explicit margin | `pilot.area(1000)` |
+| 2 | `Error in map(ID=20201105T…): Image.select: Band pattern 'shadow'` | Cloud Score+ exposes only `cs`/`cs_cdf` for part of the archive; the full 8-band product (with `shadow`) appears later | Mask with `cs_cdf` only. **Now a design decision, not just a fix** — using `shadow` conditionally would create a mid-series method change, the QA60 failure mode |
+| 3 | `Error in map(ID=20250930T…): Image.select: Parameter 'input' is required and may not be null` | `.first()` on an empty Cloud Score+ join: some scenes have no CS+ counterpart | Inner-join on `system:index` via `filter(inList("system:index", cs_ids))`; dropped scenes counted and reported per window |
+| 4 | `sample()` returned **0 points** for bare and water | `Image.sample()` does not stratify — it draws where the masked image has data, so rare classes were missed | Replaced with `stratifiedSample(classBand="wc", classPoints=200)`, issued in two class groups to keep payloads small. Result: 200 points for all 8 classes |
+| 5 | A **16-month "wet 2025" window** (2025-06-01 → 2026-10-01), 292 scenes, 146 clear obs/pixel | Typo in `WINDOWS`: the end date reused 2026 instead of 2025, silently spanning two wet seasons | Corrected to 2025-10-01, plus a hard guard raising if any window exceeds 130 days, plus a window-spec hash so cached results from a different spec are discarded rather than mixed |
+| 6 | v2 re-issued 6 already-answered questions | `results` was re-initialised rather than loaded, so resume checks had nothing to skip | Load the artefact and resume only when the window spec matches (v3) |
+
+**Failure 5 is the one worth remembering.** Nothing raised, the numbers looked plausible, the mask statistics were healthy, and the preview image was believable. It surfaced only when per-class NDVI showed open water at +0.35. A window is now validated against its expected length before any query runs, and the per-class temporal-stability table is a standing check rather than a one-off.
+
+### Measured result (v3, authoritative)
+
+| Window | S2 scenes | With CS+ | Clear obs/pixel (CS+) | Clear obs/pixel (s2cloudless) | ≥3 obs |
+|---|---|---|---|---|---|
+| Dry 2020 | 46 | 46 | 27.4 | 25.2 | 100 % |
+| Wet 2020 | 48 | 48 | 20.8 | 16.1 | 100 % |
+| Dry 2025 | 72 | 72 | 44.0 | 37.7 | 100 % |
+| Wet 2025 | 72 | 71 | 29.5 | 27.2 | 100 % |
+
+---
+
+## 11d — Rainfed reference box (`11d_rainfed_reference.py`)
+
+**Purpose:** answer "does the seasonal design capture phenology" in a landscape where hydrology does not confound it. The floodplain pilot box cannot: its dry/wet NDVI contrast changes sign between years.
+
+- Box `[11.80, 13.00, 12.00, 13.20]`, northern Yobe, 482 km², CHIRPS MAP **481 mm** (core Sahel, S1).
+- One `ee.Dictionary` containing: area, MAP, WorldCover histogram, and per window the scene count plus mean NDVI over all pixels and over rainfed classes only (water/wetland masked out).
+- **1 × `getInfo()`.**
+
+**Result:** wet NDVI > dry NDVI in both years — 0.190 vs 0.171 (2020) and 0.241 vs 0.166 (2025). The seasonal signal is real and the compositing captures it. Composition: grassland 65 %, cropland 32 %, bare 2 %.
+
+---
+
+## 12 / 13 — Local analysis (0 EE calls)
+
+`12_local_figures.py` draws the strata, coverage and mask-comparison figures from the JSON artefacts. `13_separability.py` computes nearest-centroid accuracy, the confusion matrix, Bhattacharyya/JM distances and per-class signatures from the sampled points, in-process. Neither touches Earth Engine.
+
+**Methodological note found in the process:** the Jeffries–Matusita transform `√(2(1−e^−B))` saturates at √2. In the first run, 12 of 28 pairs printed 1.40–1.414, making water-vs-bare indistinguishable from water-vs-wetland. Bhattacharyya distance `B` is now reported alongside JM and is the ranking statistic used in the report.
+
+---
+
+## What was deliberately NOT done in Phase 02
+
+- No `Export.image.*`, `Export.table.*`, `Export.video.*`.
+- No `.classify()`, `.train()`, `.cluster()` — no model was trained, per the brief.
+- No composite for 2021–2024; only 2020 and 2025, as required.
+- No reduction over the seven states at 10 m — the only pixel work is inside the two small boxes.
+- No re-run of any Phase 01 question: boundary, optical counts, SAR, ecoregions all read from the Phase 01 artefacts.
+
+## Phase 02 artefacts
+
+| File | Contents |
+|---|---|
+| `research/design/scripts/_rainfall_strata.json` | CHIRPS MAP distribution, threshold areas by state and total, mean MAP per state, ecoregion cross-check |
+| `research/design/scripts/_pilot_validation.json` | Pilot metadata, four composite statistics, mask comparison, WorldCover histogram, 1,600 stratified samples |
+| `research/design/scripts/_rainfed_reference.json` | Rainfed reference box: MAP, composition, four-window NDVI |
+| `research/design/scripts/_separability.json` | Season tests, confusion matrix, per-class P/R/F1, Bhattacharyya/JM distances, per-class signatures and NDVI |
+| `research/design/figures/*.png` | 8 pilot previews, strata figure, coverage figure, mask-comparison figure |
