@@ -328,3 +328,157 @@ Phase 01 forbade pixel-level work entirely. Phase 02 must *justify* a pixel desi
 | `research/design/scripts/_rainfed_reference.json` | Rainfed reference box: MAP, composition, four-window NDVI |
 | `research/design/scripts/_separability.json` | Season tests, confusion matrix, per-class P/R/F1, Bhattacharyya/JM distances, per-class signatures and NDVI |
 | `research/design/figures/*.png` | 8 pilot previews, strata figure, coverage figure, mask-comparison figure |
+
+---
+
+# Phase 03 — seasonal composites, indices, rainfall, preliminary classification
+
+**Date:** 15 December 2026
+**Scope:** generate the twelve seasonal composites and their index summaries, the CHIRPS rainfall analysis, a separate surface-water product, and a preliminary validated classification. No manuscript, no change claims, no raster exports.
+
+## Operating rules in force for Phase 03
+
+1. No `Export.image.*` / `Export.table.*`; every product is either a JSON summary or a PNG thumbnail fetched from `getThumbURL`.
+2. Phase 02 decisions are reused, never re-derived: Cloud Score+ `cs_cdf >= 0.60`, per-band median, >= 3 clear observations, the 1 Jun–30 Sep / 1 Nov–28 Feb windows, and the rainfall strata from `_rainfall_strata.json`.
+3. No Phase 01 or Phase 02 metadata is re-queried: boundary, state list, bbox and strata thresholds are read from their existing artefacts.
+4. Expensive operations are piloted on one window or one state before scaling.
+5. Every window is evaluated in staged requests of at most 5 aggregations (see the concurrency failure below).
+6. Results are saved after every unit of work and skipped on re-run, so any interruption costs one request, not the phase.
+
+## Summary of Phase 03 transactions
+
+| Query | Purpose | Requests | Exports |
+|---|---|---|---|
+| 20 | 12 seasonal composites, 5 indices, zonal summaries | ~52 | 0 |
+| 21 | CHIRPS seasonal (20 windows) + monthly (72 months) | ~53 | 0 |
+| 22 | Surface-water frequency, 12 windows + JRC reference | ~38 | 0 |
+| 23 | State outlines for cartography (once) | 1 | 0 |
+| 24 | 16 map thumbnails | 16 HTTP | 0 |
+| 25 | Charts and seasonal summary table | 0 | 0 |
+| 26 | Sampling + 15 blocked-CV fold runs | ~34 | 0 |
+| 27 | Accuracy tables, confusion matrices | 0 | 0 |
+| 28 | Class areas, change matrix, 4 classification thumbnails | ~7 | 0 |
+| 29 | Markdown tables | 0 | 0 |
+| 29b | Reference composition (DW, 2 years) | 2 | 0 |
+| 30 | Classification figure | 0 | 0 |
+
+## 20 — Seasonal composites (`20_seasonal_composites.py`)
+
+Twelve windows, each: CS+ inner join, `cs_cdf >= 0.60` mask, per-band median of seven bands, then NDVI/SAVI/EVI/BSI/MNDWI computed **from the composite**. Summaries at 1 km (states, study area) and 2 km (rainfall strata).
+
+**Result:** 2,575–3,887 scenes per window; 13.5–42.2 clear observations per pixel; 99.7–100.0 % of pixels clearing the 3-observation rule. Full coverage table and index table in `research/analysis/seasonal_composite_metadata.md`.
+
+**Failures and fixes (in order).**
+
+1. `reduceRegions(...).map(strip)` with `ee.Feature(None, f.toDictionary())` returned **empty features** after the `getInfo` round trip, so `by_state` came back as `{}`. Replaced with one `reduceRegion` per state geometry; the empty payload was the only symptom, so this was caught by inspecting the saved JSON rather than by trusting the run's "ok".
+2. A single 13-key payload failed **every** window with `Too many concurrent aggregations`. The pilot had passed with the same payload, so this was a project-level limit, not a code error. Windows are now evaluated in four staged requests (`_ee_batch.batched`, size ≤ 5). Cost per window rose from ~6 s to ~20 s; correctness over speed.
+
+## 21 — Rainfall (`21_rainfall_seasonal.py`)
+
+CHIRPS seasonal sums for 2016–2025 (wet and dry labels) and monthly totals for 2020–2025.
+
+**Two bugs found and fixed:**
+
+1. `ee.Dictionary({"by_state": <FeatureCollection>})` silently evaluates to an **empty feature list**, so the per-state rainfall table was `{}`. FeatureCollections are now evaluated in their own request.
+2. `reduceRegions` names its output property `mean`, not the band name, so `by_state` values were `None` even once the features arrived. Read `mean`.
+
+**Result:** wet-season totals 579.6–769.0 mm; study-area anomalies +13.8 %, −7.7 %, +5.8 %, −4.8 %, +13.8 %, +6.5 %. Dry windows contain 0.13–0.72 mm — effectively nil.
+
+## 22 — Surface water (`22_water_extent.py`)
+
+MNDWI > 0 counted across clear observations; `water_any` (>= 1 observation) and `water_persistent` (>= 50 % of clear observations), plus a JRC GSW reference.
+
+**Bug found:** `ImageCollection.gt()` does not exist (operators are Image-level); the scene loop is now `.map(lambda i: i.normalizedDifference(...).gt(0))`.
+
+**Reporting bug found:** JRC GSW masks every never-wet pixel, so the raw mean of `occurrence >= 75` is a fraction of the *ever-wet footprint*, not of the study area — it printed as "67 % of the study area is water". Area fractions are now multiplied by the valid fraction (0.50 % of the area).
+
+**Result:** `water_persistent` 0.30–0.75 % brackets the JRC reference (0.33 %); `water_any` 0.70–4.09 % is seasonally inundated surface, not open water.
+
+## 23 / 24 — Cartography (1 request + thumbnails)
+
+State outlines fetched once, simplified to 500 m, stored as `_state_boundaries.geojson` (100 KB). Map thumbnails are requested at EPSG:4326 so they can be laid out in true lon/lat and overlaid with those outlines. Compositing functions are **imported from `20_seasonal_composites.py`**, so a map cannot disagree with the table beside it.
+
+**Four failures, all on the thumbnail endpoint, all with the same root cause — evaluating a 12-window composite graph over 267,583 km²:**
+
+1. `1500×520` at 10 m: `User memory limit exceeded` (400).
+2. `1800×623`: same. `1400×485`: `503 Earth Engine memory capacity exceeded`.
+3. `1100×381` **without** an explicit grid: succeeds (723 KB).
+4. Adding `.reproject(crs="EPSG:4326", scale=250)` to make it cheaper **made it fail**: asking for an explicit grid forces evaluation of the whole median graph at that grid. Passing only `dimensions` lets Earth Engine derive a resolution from the output size and stay inside the limit. The reproject was removed.
+
+The endpoint also returns transient `502 Bad Gateway` / `503` on requests that later succeed, so `thumb()` retries four times with backoff and fails fast on `400` (a real memory ceiling does not improve with retry). `WIDTH_PX` is 1100.
+
+**Two more lessons, both cost several hours across re-runs:**
+
+* **A failed tile must not abort a 16-panel run.** `thumb()` now returns `None`, the panel is drawn as an annotated blank, and every failure is listed in `data/_maps_status.json`. Nothing is silently dropped, and a re-run requests only what is absent.
+* **`ee.data.setDeadline()` takes milliseconds, not seconds.** Passing `240` produced `read timeout=0.24` and every call failed instantly. The value finally used is `setDeadline(900000)`: 300 s was long enough for the composite tiles but too short for the classification thumbnails, because `getThumbId` blocks until the sub-region has been computed and those need five minutes or more. This matters because several whole-area requests had been *hanging* rather than failing; with a deadline they raise and the retry logic can act.
+* **A failed tile must not abort a 16-panel run or a 6-panel run.** `thumb()` returns `None`, the panel is drawn as an annotated blank, and every failure is listed in `data/_maps_status.json` together with any tile that had to be rendered at a reduced size — measured from the PNGs on disk, so a tile cached from an earlier run is described accurately too. Nothing is silently dropped, and a re-run requests only what is absent.
+* The two dry-season BSI tiles failed at 1100 px (one hard `400`, one timeout) and render at 700 px through the built-in fallback. Only the display size changed.
+
+## 26 — Classification and blocked validation (`26_classification.py`)
+
+**Two failures worth recording, both silent-wrongness traps:**
+
+1. `stratifiedSample` at 10 m over a state makes Earth Engine evaluate the annual Dynamic World mode at full resolution over the whole region; the request timed out twice. Sampling is now two steps: locations at 100 m, features at 10 m via `sampleRegions`.
+2. **Dynamic World label codes follow the EE band order** (`water, trees, grass, flooded_vegetation, crops, shrub_and_scrub, built, bare, snow_and_ice`), i.e. **6 = built and 7 = bare**. The documentation order used first had bare masked out and built mapped to bare: the sample table contained no bare points and no built points at all, which would have silently deleted the exact comparison the query exists for. Verified against `bandNames()` and a histogram over Yobe before proceeding. The mask that removes snow was also still dropping label 7, i.e. all bare ground.
+
+A third bug: the cached-results guard compared `prev["method"] == METHOD`, but JSON turns the integer keys of the DW mapping into strings, so every re-run would have discarded the saved work. Comparison is now through `json.dumps(..., sort_keys=True)`.
+
+**Method:** 13 features (wet and dry index pairs, wet−dry differences, dry-BSI 3×3 texture, GHSL built surface 2020); 250 sample points per class from the DW annual mode; 5-fold **spatially blocked** CV (0.5° blocks); Random Forest (100 trees, min leaf 3). The spectral-only feature set is validated separately so the effect of texture + GHSL is measured, not claimed.
+
+**Result:** 2025 OA 0.625, kappa 0.563 (spectral-only 0.532 / 0.454). Built-up F1 rises 0.49 → 0.90; bare 0.49 → 0.59; cropland remains the weakest class at 0.36. Below the 80 % target, therefore no change claim is made anywhere.
+
+## 27 — Accuracy tables (`27_classification_results.py`, 0 EE calls)
+
+**A label-shift bug that produced a plausible-looking but wrong table.** Earth Engine returns the fold confusion matrices as **8 × 8, ordered 0…7**, although no sample carries class 0 and the legend is 1…7. The spare row and column are empty. Reading them as 1…7 shifted every class by one, which reported `dense_woody` as having zero samples and 0.00 F1 — a result that looks like a legitimate class failure. The pooled function now verifies that row 0 and column 0 are empty before stripping them, and refuses to guess otherwise.
+
+Rows are reference and columns are mapped, as confirmed against the per-class precision/recall.
+
+## 28 — Preliminary class areas (`28_classification_map.py`)
+
+RF trained on all 1,750 points per year, applied to the 13-band stack, areas and apparent 2020→2025 transitions, plus map thumbnails.
+
+Four corrections during the run:
+
+1. **The change matrix at 100 m times out.** Two joint classifications over the whole area exceed the computation limit; it is now 250 m, and the resolution is stated wherever the matrix appears. The matrix is evidence of classifier instability, so the coarser grid costs nothing that matters.
+2. **A whole-area classification thumbnail cannot be rendered** at any resolution, because the 10 m texture term has to be evaluated across the full graph. Two sub-region views (Yobe, Katsina) are rendered instead; class areas are server-side and unaffected.
+3. **The applied model originally used 150 trees while validation used 100.** A map produced by a different model than the one whose accuracy is quoted is not covered by that accuracy, so the applied model is now 100 trees and the cache is invalidated when the RF parameters change.
+4. **The whole-area reduction of the classified image stalls.** It returns neither a result nor an error, at 100 m and at 250 m, repeatedly, and only for some year-and-model combinations — one year would complete and the next would not. Materialising 13 bands over 267,000 km² in a single `reduceRegion` is simply too large a request. Areas are now reduced **one state at a time and summed** (`class_area_by_state`): seven smaller requests, each of which completes in 10–60 s, with the per-state totals stored. As a side effect this produces a per-state class-area breakdown that the phase did not otherwise have.
+
+Because the per-state path and the single-union path count grid-cell edges slightly differently (274,380 vs 274,301 km²), **all classification accounting is now on the same basis**: 250 m, summed over the seven state geometries. The Dynamic World reference composition in query 29b is computed the same way, so the ratio columns compare like with like.
+
+A fifth, non-EE failure: the four sub-region classification thumbnails kept dying on `read operation timed out` / `Remote end closed connection`. Nothing was wrong with the request — each thumbnail recomputes the classification over its sub-region and takes minutes, and the first version had a 300 s socket timeout and no retry. They now retry four times at 600 s and, if the endpoint still refuses, step down to 0.75 then 0.55 of the output size (the same policy as query 24). The class areas never depended on this; the tiles are only the figure.
+
+## 29b — Reference composition (`29b_reference_composition.py`)
+
+The same-area Dynamic World composition in the project's classes, on the same 250 m grid, reduced state by state. This exists to quantify two distortions that would otherwise be invisible: the balanced-training prior (built-up maps to 2.4–2.6× its reference share, open woodland to 0.70–0.81×) and the reference's own instability (DW bare falls 71,428 → 37,346 km² between the epochs). The second is why the apparent cropland increase (+22,113 km²) can coexist with a reference cropland decrease (−7,474 km²) — opposite signs from the same labels.
+
+A first version cached its result under the year alone, so changing the grid silently reused the 100 m numbers. The cache key now includes `scale_m`.
+
+## 29 / 30 — Tables and figures (0 EE calls)
+
+`29_tables.py` emits `data/_tables.md`; `30_classification_figure.py` composes the two sub-region views into `fig_classification_views.png`. Neither touches Earth Engine.
+
+## What was deliberately NOT done in Phase 03
+
+- No raster export of any composite, classification or change layer.
+- No 10 m wall-to-wall accounting: composites are summarised at 1–2 km, classifications at 250 m.
+- No change detection, no trend test, no attribution. Six years, one sub-80 % classifier and a rainfall-confounded signal do not support either.
+- No re-query of Phase 01/02 metadata; no second look at the s2cloudless hypothesis.
+- No MSAVI (SAVI with L = 0.5 was the Phase 02 decision), no SAR, no manuscript.
+
+## Phase 03 artefacts
+
+| File | Contents |
+|---|---|
+| `research/analysis/data/_seasonal_composites.json` | 12 windows: scene counts, observation depth, coverage, 5 indices overall / by state / by stratum |
+| `research/analysis/data/_rainfall_seasonal.json` | 20 seasonal totals + 72 monthly totals, by state; derived anomalies and z-scores |
+| `research/analysis/data/_water_extent.json` | 12 windows of water frequency, JRC reference with area fractions |
+| `research/analysis/data/_seasonal_summary.json` | wet/dry contrast and wet-season NDVI slopes by stratum |
+| `research/analysis/data/_classification.json` | 3,500 sample rows, 15 fold confusion matrices, feature sets |
+| `research/analysis/data/_classification_summary.json` | pooled accuracy, per-class P/R/F1, feature-set comparison |
+| `research/analysis/data/_classification_maps.json` | class areas, apparent transitions, thumbnails |
+| `research/analysis/data/_state_boundaries.geojson` | 7 simplified state outlines |
+| `research/analysis/figures/*.png` | 16 figures: 9 charts, 6 map figures, 1 classification view |
+| `research/analysis/seasonal_composite_metadata.md` | the consolidated metadata document |
+| `research/analysis/phase03_results_report.md` | the Phase 03 results report |
+

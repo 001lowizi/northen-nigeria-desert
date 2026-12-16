@@ -1,0 +1,8 @@
+{
+  "missing_tiles": [],
+  "reduced_resolution": {
+    "bsi_dry2020": 700,
+    "bsi_dry2025": 700
+  },
+  "note": "Tiles that could not be rendered within the Earth Engine memory and timeout limits. A missing tile appears as an annotated blank panel in its figure; nothing is silently dropped. Re-running the script requests only the absent tiles. Tiles listed under reduced_resolution were rendered at a smaller output size than the rest; only display size differs, not the measurement."
+}

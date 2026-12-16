@@ -20,3 +20,7 @@ desktop.ini
 
 # Local scratch output
 *.log
+
+# Phase 03: raw thumbnail tiles are inputs to the composed figures,
+# not deliverables; the figures themselves are committed.
+research/analysis/data/thumbnails/

@@ -1,0 +1,9 @@
+{
+  "fig_indices_timeseries.png": "analysis\\figures\\fig_indices_timeseries.png",
+  "fig_indices_by_state.png": "analysis\\figures\\fig_indices_by_state.png",
+  "fig_rainfall_seasonal.png": "analysis\\figures\\fig_rainfall_seasonal.png",
+  "fig_monthly_rainfall.png": "analysis\\figures\\fig_monthly_rainfall.png",
+  "fig_valid_coverage.png": "analysis\\figures\\fig_valid_coverage.png",
+  "fig_water_extent.png": "analysis\\figures\\fig_water_extent.png",
+  "fig_rainfall_ndvi_relation.png": "analysis\\figures\\fig_rainfall_ndvi_relation.png"
+}

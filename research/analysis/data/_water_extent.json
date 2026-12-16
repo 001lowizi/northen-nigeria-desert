@@ -1,0 +1,311 @@
+{
+  "query": "22_water_extent",
+  "method": {
+    "rule": "MNDWI = (B3-B11)/(B3+B11) > 0 on Cloud Score+ masked scenes",
+    "water_any": "at least one clear observation classified as water",
+    "water_persistent": "water in at least 50% of clear observations, with >= 3 clear observations",
+    "reference": "JRC/GSW1_4/GlobalSurfaceWater occurrence >= 75 (valid to 2021)",
+    "scale_m": 1000,
+    "payload_version": 2
+  },
+  "windows": {
+    "wet2020": {
+      "frac_any_water": 0.03413785921066166,
+      "frac_persistent_water": 0.00745293133254471,
+      "mean_clear_obs": 15.565021924157247,
+      "mean_water_obs": 0.13485019470364198,
+      "scenes_cs": 2754,
+      "by_state_frac_any": {
+        "Katsina": 0.006697527416180111,
+        "Kebbi": 0.08701221428963574,
+        "Sokoto": 0.05902281007355318,
+        "Zamfara": 0.016330344817192803,
+        "Borno": 0.013387412257402692,
+        "Jigawa": 0.0542325350971654,
+        "Yobe": 0.024865865169550114
+      },
+      "start": "2020-06-01",
+      "end": "2020-10-01",
+      "elapsed_s": 11.1
+    },
+    "dry2020": {
+      "frac_any_water": 0.00801932867356454,
+      "frac_persistent_water": 0.004928198744453572,
+      "mean_clear_obs": 33.08965556054384,
+      "mean_water_obs": 0.14031743161690136,
+      "scenes_cs": 2575,
+      "by_state_frac_any": {
+        "Katsina": 0.0030988773760915207,
+        "Kebbi": 0.031136562972797807,
+        "Sokoto": 0.006891191441082462,
+        "Zamfara": 0.002109294185860602,
+        "Borno": 0.004109708273116216,
+        "Jigawa": 0.005656727708255974,
+        "Yobe": 0.004884896283320922
+      },
+      "start": "2020-11-01",
+      "end": "2021-03-01",
+      "elapsed_s": 13.5
+    },
+    "wet2021": {
+      "frac_any_water": 0.025527217514860392,
+      "frac_persistent_water": 0.0035874942408260398,
+      "mean_clear_obs": 18.177018856091475,
+      "mean_water_obs": 0.10533198985280699,
+      "scenes_cs": 2689,
+      "by_state_frac_any": {
+        "Katsina": 0.00532649928213458,
+        "Kebbi": 0.06950522326971642,
+        "Sokoto": 0.03693350881478343,
+        "Zamfara": 0.007639803486074636,
+        "Borno": 0.009034865704337907,
+        "Jigawa": 0.023282362606004667,
+        "Yobe": 0.03407642426612404
+      },
+      "start": "2021-06-01",
+      "end": "2021-10-01",
+      "elapsed_s": 16.8
+    },
+    "dry2021": {
+      "frac_any_water": 0.007005093028671423,
+      "frac_persistent_water": 0.004277106939006518,
+      "mean_clear_obs": 33.87407840695905,
+      "mean_water_obs": 0.12358436792409343,
+      "scenes_cs": 2642,
+      "by_state_frac_any": {
+        "Katsina": 0.002966284628500462,
+        "Kebbi": 0.02490829656929762,
+        "Sokoto": 0.004328877764375126,
+        "Zamfara": 0.0016469831314254015,
+        "Borno": 0.008264695931332078,
+        "Jigawa": 0.001176397685848633,
+        "Yobe": 0.0017201297095140516
+      },
+      "start": "2021-11-01",
+      "end": "2022-03-01",
+      "elapsed_s": 13.6
+    },
+    "wet2022": {
+      "frac_any_water": 0.037850941144683535,
+      "frac_persistent_water": 0.003033734943689811,
+      "mean_clear_obs": 14.275554398211646,
+      "mean_water_obs": 0.10524059574363598,
+      "scenes_cs": 2693,
+      "by_state_frac_any": {
+        "Katsina": 0.010734753467531435,
+        "Kebbi": 0.062235821418140116,
+        "Sokoto": 0.03323875505625182,
+        "Zamfara": 0.009628080954744848,
+        "Borno": 0.027393765343841508,
+        "Jigawa": 0.08831895486832324,
+        "Yobe": 0.04772301337135134
+      },
+      "start": "2022-06-01",
+      "end": "2022-10-01",
+      "elapsed_s": 13.9
+    },
+    "dry2022": {
+      "frac_any_water": 0.008618119638394709,
+      "frac_persistent_water": 0.004809445071052876,
+      "mean_clear_obs": 32.48623198615241,
+      "mean_water_obs": 0.13595240775183465,
+      "scenes_cs": 2611,
+      "by_state_frac_any": {
+        "Katsina": 0.0028853265566539978,
+        "Kebbi": 0.027787315867184012,
+        "Sokoto": 0.0061927001351477495,
+        "Zamfara": 0.0015025109269144012,
+        "Borno": 0.009833138111947344,
+        "Jigawa": 0.005299563417073393,
+        "Yobe": 0.0031151948673982357
+      },
+      "start": "2022-11-01",
+      "end": "2023-03-01",
+      "elapsed_s": 14.6
+    },
+    "wet2023": {
+      "frac_any_water": 0.014410348302992981,
+      "frac_persistent_water": 0.004171904263161004,
+      "mean_clear_obs": 17.89294882213212,
+      "mean_water_obs": 0.06595349211782689,
+      "scenes_cs": 2667,
+      "by_state_frac_any": {
+        "Katsina": 0.00863669634969935,
+        "Kebbi": 0.04433282760263728,
+        "Sokoto": 0.012977555853368926,
+        "Zamfara": 0.005125080635319636,
+        "Borno": 0.007251687878377682,
+        "Jigawa": 0.016514294459838604,
+        "Yobe": 0.01194899198953535
+      },
+      "start": "2023-06-01",
+      "end": "2023-10-01",
+      "elapsed_s": 11.8
+    },
+    "dry2023": {
+      "frac_any_water": 0.009223435687580907,
+      "frac_persistent_water": 0.0044096691790817145,
+      "mean_clear_obs": 32.25116281725326,
+      "mean_water_obs": 0.11656414986435983,
+      "scenes_cs": 2621,
+      "by_state_frac_any": {
+        "Katsina": 0.00290460987691664,
+        "Kebbi": 0.02445364764093376,
+        "Sokoto": 0.020127395383096245,
+        "Zamfara": 0.010945327525286321,
+        "Borno": 0.0054352596454939305,
+        "Jigawa": 0.0013330230102606656,
+        "Yobe": 0.0015311960360320828
+      },
+      "start": "2023-11-01",
+      "end": "2024-03-01",
+      "elapsed_s": 13.9
+    },
+    "wet2024": {
+      "frac_any_water": 0.0409161437711518,
+      "frac_persistent_water": 0.0061407098566475474,
+      "mean_clear_obs": 13.500468454440696,
+      "mean_water_obs": 0.15224047258301712,
+      "scenes_cs": 2710,
+      "by_state_frac_any": {
+        "Katsina": 0.004554369640213088,
+        "Kebbi": 0.08029545185744758,
+        "Sokoto": 0.04301503978512165,
+        "Zamfara": 0.008226039063384982,
+        "Borno": 0.04416820167459134,
+        "Jigawa": 0.045239671714621135,
+        "Yobe": 0.044128256884493934
+      },
+      "start": "2024-06-01",
+      "end": "2024-10-01",
+      "elapsed_s": 14.3
+    },
+    "dry2024": {
+      "frac_any_water": 0.009785480124721838,
+      "frac_persistent_water": 0.005352915912811939,
+      "mean_clear_obs": 33.77152663248954,
+      "mean_water_obs": 0.15158930020101555,
+      "scenes_cs": 2684,
+      "by_state_frac_any": {
+        "Katsina": 0.006752030685021627,
+        "Kebbi": 0.03310289309327871,
+        "Sokoto": 0.006764932506288187,
+        "Zamfara": 0.0029472329720244025,
+        "Borno": 0.010318079275798782,
+        "Jigawa": 0.0023492172230606457,
+        "Yobe": 0.0029885871987147743
+      },
+      "start": "2024-11-01",
+      "end": "2025-03-01",
+      "elapsed_s": 18.5
+    },
+    "wet2025": {
+      "frac_any_water": 0.031419697804455075,
+      "frac_persistent_water": 0.004461154384154098,
+      "mean_clear_obs": 25.7199222301525,
+      "mean_water_obs": 0.17530988498479938,
+      "scenes_cs": 3887,
+      "by_state_frac_any": {
+        "Katsina": 0.022574871475076797,
+        "Kebbi": 0.0754460752457754,
+        "Sokoto": 0.04653048463625636,
+        "Zamfara": 0.014681888635839057,
+        "Borno": 0.01946556563170704,
+        "Jigawa": 0.031705324496607325,
+        "Yobe": 0.021621426745134512
+      },
+      "start": "2025-06-01",
+      "end": "2025-10-01",
+      "elapsed_s": 17.1
+    },
+    "dry2025": {
+      "frac_any_water": 0.008790404760426807,
+      "frac_persistent_water": 0.005157979017675453,
+      "mean_clear_obs": 42.1738653944355,
+      "mean_water_obs": 0.16888340667327822,
+      "scenes_cs": 3543,
+      "by_state_frac_any": {
+        "Katsina": 0.002923893197179282,
+        "Kebbi": 0.031958428343301704,
+        "Sokoto": 0.006373070041996713,
+        "Zamfara": 0.0015025109269144017,
+        "Borno": 0.009802198949738885,
+        "Jigawa": 0.00206491704956923,
+        "Yobe": 0.0023788467070229675
+      },
+      "start": "2025-11-01",
+      "end": "2026-03-01",
+      "elapsed_s": 20.6
+    }
+  },
+  "jrc_reference": {
+    "frac_occ_ge50": 0.7836234633992132,
+    "frac_occ_ge75": 0.6711423903348062,
+    "frac_occ_valid": 0.004961655468707648,
+    "frac_area_occ_ge75": 0.003329977311286214,
+    "frac_area_occ_ge50": 0.0038880696425823333,
+    "note": "JRC GSW reference, epoch 1984-2021; valid only where water was ever observed (0.50 % of the study area); not a study-year observation"
+  },
+  "_call_log": [
+    {
+      "window": "wet2020",
+      "status": "ok",
+      "elapsed_s": 11.1
+    },
+    {
+      "window": "dry2020",
+      "status": "ok",
+      "elapsed_s": 13.5
+    },
+    {
+      "window": "wet2021",
+      "status": "ok",
+      "elapsed_s": 16.8
+    },
+    {
+      "window": "dry2021",
+      "status": "ok",
+      "elapsed_s": 13.6
+    },
+    {
+      "window": "wet2022",
+      "status": "ok",
+      "elapsed_s": 13.9
+    },
+    {
+      "window": "dry2022",
+      "status": "ok",
+      "elapsed_s": 14.6
+    },
+    {
+      "window": "wet2023",
+      "status": "ok",
+      "elapsed_s": 11.8
+    },
+    {
+      "window": "dry2023",
+      "status": "ok",
+      "elapsed_s": 13.9
+    },
+    {
+      "window": "wet2024",
+      "status": "ok",
+      "elapsed_s": 14.3
+    },
+    {
+      "window": "dry2024",
+      "status": "ok",
+      "elapsed_s": 18.5
+    },
+    {
+      "window": "wet2025",
+      "status": "ok",
+      "elapsed_s": 17.1
+    },
+    {
+      "window": "dry2025",
+      "status": "ok",
+      "elapsed_s": 20.6
+    }
+  ]
+}

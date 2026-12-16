@@ -1,0 +1,8 @@
+{
+  "fig_ndvi_wet_maps.png": "analysis\\figures\\fig_ndvi_wet_maps.png",
+  "fig_ndvi_dry_maps.png": "analysis\\figures\\fig_ndvi_dry_maps.png",
+  "fig_bsi_dry_maps.png": "analysis\\figures\\fig_bsi_dry_maps.png",
+  "fig_mndwi_dry_maps.png": "analysis\\figures\\fig_mndwi_dry_maps.png",
+  "fig_ndvi_change_wet.png": "analysis\\figures\\fig_ndvi_change_wet.png",
+  "fig_valid_obs_maps.png": "analysis\\figures\\fig_valid_obs_maps.png"
+}

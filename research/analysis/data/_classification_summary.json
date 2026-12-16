@@ -1,0 +1,488 @@
+{
+  "method": {
+    "reference": "GOOGLE/DYNAMICWORLD/V1 annual mode of label (10 m)",
+    "label_mapping": {
+      "0": 7,
+      "1": 1,
+      "2": 3,
+      "3": 7,
+      "4": 4,
+      "5": 2,
+      "6": 6,
+      "7": 5,
+      "8": null
+    },
+    "features_full": [
+      "wet_NDVI",
+      "wet_SAVI",
+      "wet_EVI",
+      "wet_BSI",
+      "wet_MNDWI",
+      "dry_NDVI",
+      "dry_SAVI",
+      "dry_BSI",
+      "dry_MNDWI",
+      "dNDVI",
+      "dBSI",
+      "dry_BSI_tex",
+      "ghsl_built"
+    ],
+    "features_spectral": [
+      "wet_NDVI",
+      "wet_SAVI",
+      "wet_EVI",
+      "wet_BSI",
+      "wet_MNDWI",
+      "dry_NDVI",
+      "dry_SAVI",
+      "dry_BSI",
+      "dry_MNDWI",
+      "dNDVI",
+      "dBSI"
+    ],
+    "classifier": "smileRandomForest(100, minLeafPopulation=3, bagFraction=0.6, seed=7)",
+    "validation": "5-fold spatially blocked CV, folds = (floor(lon/0.5) + 3*floor(lat/0.5)) mod 5",
+    "points_per_class": 250,
+    "payload_version": 3
+  },
+  "results": {
+    "2025_full": {
+      "tag": "2025_full",
+      "oa": 0.6251,
+      "kappa": 0.5627,
+      "n": 1750,
+      "per_class": [
+        {
+          "class": 1,
+          "name": "dense_woody",
+          "precision": 0.626,
+          "recall": 0.776,
+          "f1": 0.693,
+          "n": 250
+        },
+        {
+          "class": 2,
+          "name": "open_woody",
+          "precision": 0.322,
+          "recall": 0.392,
+          "f1": 0.354,
+          "n": 250
+        },
+        {
+          "class": 3,
+          "name": "grassland",
+          "precision": 0.72,
+          "recall": 0.616,
+          "f1": 0.664,
+          "n": 250
+        },
+        {
+          "class": 4,
+          "name": "cropland",
+          "precision": 0.401,
+          "recall": 0.324,
+          "f1": 0.358,
+          "n": 250
+        },
+        {
+          "class": 5,
+          "name": "bare",
+          "precision": 0.623,
+          "recall": 0.568,
+          "f1": 0.594,
+          "n": 250
+        },
+        {
+          "class": 6,
+          "name": "built",
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1": 0.9,
+          "n": 250
+        },
+        {
+          "class": 7,
+          "name": "water_wetland",
+          "precision": 0.826,
+          "recall": 0.8,
+          "f1": 0.813,
+          "n": 250
+        }
+      ],
+      "matrix": [
+        [
+          194.0,
+          26.0,
+          24.0,
+          5.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          44.0,
+          98.0,
+          3.0,
+          52.0,
+          37.0,
+          14.0,
+          2.0
+        ],
+        [
+          45.0,
+          16.0,
+          154.0,
+          12.0,
+          1.0,
+          1.0,
+          21.0
+        ],
+        [
+          19.0,
+          86.0,
+          6.0,
+          81.0,
+          44.0,
+          5.0,
+          9.0
+        ],
+        [
+          0.0,
+          55.0,
+          0.0,
+          43.0,
+          142.0,
+          5.0,
+          5.0
+        ],
+        [
+          1.0,
+          13.0,
+          1.0,
+          4.0,
+          2.0,
+          225.0,
+          4.0
+        ],
+        [
+          7.0,
+          10.0,
+          26.0,
+          5.0,
+          2.0,
+          0.0,
+          200.0
+        ]
+      ]
+    },
+    "2025_spectral": {
+      "tag": "2025_spectral",
+      "oa": 0.532,
+      "kappa": 0.454,
+      "n": 1750,
+      "per_class": [
+        {
+          "class": 1,
+          "name": "dense_woody",
+          "precision": 0.607,
+          "recall": 0.796,
+          "f1": 0.689,
+          "n": 250
+        },
+        {
+          "class": 2,
+          "name": "open_woody",
+          "precision": 0.284,
+          "recall": 0.38,
+          "f1": 0.325,
+          "n": 250
+        },
+        {
+          "class": 3,
+          "name": "grassland",
+          "precision": 0.68,
+          "recall": 0.612,
+          "f1": 0.644,
+          "n": 250
+        },
+        {
+          "class": 4,
+          "name": "cropland",
+          "precision": 0.348,
+          "recall": 0.284,
+          "f1": 0.313,
+          "n": 250
+        },
+        {
+          "class": 5,
+          "name": "bare",
+          "precision": 0.518,
+          "recall": 0.464,
+          "f1": 0.489,
+          "n": 250
+        },
+        {
+          "class": 6,
+          "name": "built",
+          "precision": 0.559,
+          "recall": 0.436,
+          "f1": 0.49,
+          "n": 250
+        },
+        {
+          "class": 7,
+          "name": "water_wetland",
+          "precision": 0.783,
+          "recall": 0.752,
+          "f1": 0.767,
+          "n": 250
+        }
+      ],
+      "matrix": [
+        [
+          199.0,
+          18.0,
+          23.0,
+          5.0,
+          1.0,
+          2.0,
+          2.0
+        ],
+        [
+          43.0,
+          95.0,
+          4.0,
+          44.0,
+          42.0,
+          21.0,
+          1.0
+        ],
+        [
+          43.0,
+          20.0,
+          153.0,
+          10.0,
+          0.0,
+          0.0,
+          24.0
+        ],
+        [
+          20.0,
+          89.0,
+          8.0,
+          71.0,
+          36.0,
+          20.0,
+          6.0
+        ],
+        [
+          0.0,
+          57.0,
+          1.0,
+          42.0,
+          116.0,
+          29.0,
+          5.0
+        ],
+        [
+          18.0,
+          46.0,
+          6.0,
+          29.0,
+          28.0,
+          109.0,
+          14.0
+        ],
+        [
+          5.0,
+          9.0,
+          30.0,
+          3.0,
+          1.0,
+          14.0,
+          188.0
+        ]
+      ]
+    },
+    "2020_full": {
+      "tag": "2020_full",
+      "oa": 0.6257,
+      "kappa": 0.5633,
+      "n": 1750,
+      "per_class": [
+        {
+          "class": 1,
+          "name": "dense_woody",
+          "precision": 0.619,
+          "recall": 0.716,
+          "f1": 0.664,
+          "n": 250
+        },
+        {
+          "class": 2,
+          "name": "open_woody",
+          "precision": 0.365,
+          "recall": 0.4,
+          "f1": 0.382,
+          "n": 250
+        },
+        {
+          "class": 3,
+          "name": "grassland",
+          "precision": 0.72,
+          "recall": 0.7,
+          "f1": 0.71,
+          "n": 250
+        },
+        {
+          "class": 4,
+          "name": "cropland",
+          "precision": 0.383,
+          "recall": 0.32,
+          "f1": 0.349,
+          "n": 250
+        },
+        {
+          "class": 5,
+          "name": "bare",
+          "precision": 0.58,
+          "recall": 0.596,
+          "f1": 0.588,
+          "n": 250
+        },
+        {
+          "class": 6,
+          "name": "built",
+          "precision": 0.924,
+          "recall": 0.928,
+          "f1": 0.926,
+          "n": 250
+        },
+        {
+          "class": 7,
+          "name": "water_wetland",
+          "precision": 0.793,
+          "recall": 0.72,
+          "f1": 0.755,
+          "n": 250
+        }
+      ],
+      "matrix": [
+        [
+          179.0,
+          29.0,
+          27.0,
+          3.0,
+          2.0,
+          1.0,
+          9.0
+        ],
+        [
+          44.0,
+          100.0,
+          1.0,
+          53.0,
+          39.0,
+          11.0,
+          2.0
+        ],
+        [
+          25.0,
+          8.0,
+          175.0,
+          16.0,
+          2.0,
+          0.0,
+          24.0
+        ],
+        [
+          15.0,
+          79.0,
+          6.0,
+          80.0,
+          62.0,
+          4.0,
+          4.0
+        ],
+        [
+          3.0,
+          41.0,
+          0.0,
+          48.0,
+          149.0,
+          3.0,
+          6.0
+        ],
+        [
+          3.0,
+          9.0,
+          0.0,
+          3.0,
+          1.0,
+          232.0,
+          2.0
+        ],
+        [
+          20.0,
+          8.0,
+          34.0,
+          6.0,
+          2.0,
+          0.0,
+          180.0
+        ]
+      ]
+    }
+  },
+  "feature_set_comparison": [
+    {
+      "class": 1,
+      "name": "dense_woody",
+      "f1_spectral": 0.689,
+      "f1_full": 0.693,
+      "delta": 0.004
+    },
+    {
+      "class": 2,
+      "name": "open_woody",
+      "f1_spectral": 0.325,
+      "f1_full": 0.354,
+      "delta": 0.029
+    },
+    {
+      "class": 3,
+      "name": "grassland",
+      "f1_spectral": 0.644,
+      "f1_full": 0.664,
+      "delta": 0.02
+    },
+    {
+      "class": 4,
+      "name": "cropland",
+      "f1_spectral": 0.313,
+      "f1_full": 0.358,
+      "delta": 0.045
+    },
+    {
+      "class": 5,
+      "name": "bare",
+      "f1_spectral": 0.489,
+      "f1_full": 0.594,
+      "delta": 0.105
+    },
+    {
+      "class": 6,
+      "name": "built",
+      "f1_spectral": 0.49,
+      "f1_full": 0.9,
+      "delta": 0.41
+    },
+    {
+      "class": 7,
+      "name": "water_wetland",
+      "f1_spectral": 0.767,
+      "f1_full": 0.813,
+      "delta": 0.046
+    }
+  ]
+}

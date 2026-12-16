@@ -1,0 +1,363 @@
+{
+  "windows": [
+    {
+      "window": "wet2020",
+      "start": "2020-06-01",
+      "end": "2020-10-01",
+      "scenes": 2754,
+      "obs_per_px": 15.57,
+      "frac_ge3": 0.9978,
+      "NDVI": 0.2981,
+      "SAVI": 0.2262,
+      "EVI": 0.2473,
+      "BSI": 0.0904,
+      "MNDWI": -0.3849,
+      "S1_core_sahel_NDVI": 0.28,
+      "S2_transition_NDVI": 0.2396,
+      "S3_sudanian_NDVI": 0.3338
+    },
+    {
+      "window": "dry2020",
+      "start": "2020-11-01",
+      "end": "2021-03-01",
+      "scenes": 2575,
+      "obs_per_px": 33.09,
+      "frac_ge3": 1,
+      "NDVI": 0.2444,
+      "SAVI": 0.1804,
+      "EVI": 0.1729,
+      "BSI": 0.1788,
+      "MNDWI": -0.4863,
+      "S1_core_sahel_NDVI": 0.2746,
+      "S2_transition_NDVI": 0.2244,
+      "S3_sudanian_NDVI": 0.2515
+    },
+    {
+      "window": "wet2021",
+      "start": "2021-06-01",
+      "end": "2021-10-01",
+      "scenes": 2689,
+      "obs_per_px": 18.18,
+      "frac_ge3": 1.0,
+      "NDVI": 0.3037,
+      "SAVI": 0.2296,
+      "EVI": 0.2434,
+      "BSI": 0.1095,
+      "MNDWI": -0.4167,
+      "S1_core_sahel_NDVI": 0.2835,
+      "S2_transition_NDVI": 0.2551,
+      "S3_sudanian_NDVI": 0.3342
+    },
+    {
+      "window": "dry2021",
+      "start": "2021-11-01",
+      "end": "2022-03-01",
+      "scenes": 2642,
+      "obs_per_px": 33.87,
+      "frac_ge3": 1,
+      "NDVI": 0.2119,
+      "SAVI": 0.1595,
+      "EVI": 0.1529,
+      "BSI": 0.189,
+      "MNDWI": -0.4675,
+      "S1_core_sahel_NDVI": 0.2456,
+      "S2_transition_NDVI": 0.1922,
+      "S3_sudanian_NDVI": 0.2186
+    },
+    {
+      "window": "wet2022",
+      "start": "2022-06-01",
+      "end": "2022-10-01",
+      "scenes": 2693,
+      "obs_per_px": 14.28,
+      "frac_ge3": 0.9995,
+      "NDVI": 0.3325,
+      "SAVI": 0.2516,
+      "EVI": 0.2615,
+      "BSI": 0.0931,
+      "MNDWI": -0.4173,
+      "S1_core_sahel_NDVI": 0.3509,
+      "S2_transition_NDVI": 0.2806,
+      "S3_sudanian_NDVI": 0.3595
+    },
+    {
+      "window": "dry2022",
+      "start": "2022-11-01",
+      "end": "2023-03-01",
+      "scenes": 2611,
+      "obs_per_px": 32.49,
+      "frac_ge3": 1,
+      "NDVI": 0.2406,
+      "SAVI": 0.1796,
+      "EVI": 0.1711,
+      "BSI": 0.1725,
+      "MNDWI": -0.4785,
+      "S1_core_sahel_NDVI": 0.2769,
+      "S2_transition_NDVI": 0.222,
+      "S3_sudanian_NDVI": 0.2462
+    },
+    {
+      "window": "wet2023",
+      "start": "2023-06-01",
+      "end": "2023-10-01",
+      "scenes": 2667,
+      "obs_per_px": 17.89,
+      "frac_ge3": 0.9999,
+      "NDVI": 0.3799,
+      "SAVI": 0.282,
+      "EVI": 0.2968,
+      "BSI": 0.0651,
+      "MNDWI": -0.4259,
+      "S1_core_sahel_NDVI": 0.3204,
+      "S2_transition_NDVI": 0.3164,
+      "S3_sudanian_NDVI": 0.424
+    },
+    {
+      "window": "dry2023",
+      "start": "2023-11-01",
+      "end": "2024-03-01",
+      "scenes": 2621,
+      "obs_per_px": 32.25,
+      "frac_ge3": 1,
+      "NDVI": 0.2338,
+      "SAVI": 0.1747,
+      "EVI": 0.1599,
+      "BSI": 0.1993,
+      "MNDWI": -0.5028,
+      "S1_core_sahel_NDVI": 0.2629,
+      "S2_transition_NDVI": 0.2028,
+      "S3_sudanian_NDVI": 0.2474
+    },
+    {
+      "window": "wet2024",
+      "start": "2024-06-01",
+      "end": "2024-10-01",
+      "scenes": 2710,
+      "obs_per_px": 13.5,
+      "frac_ge3": 0.9975,
+      "NDVI": 0.3457,
+      "SAVI": 0.2608,
+      "EVI": 0.2763,
+      "BSI": 0.0763,
+      "MNDWI": -0.4036,
+      "S1_core_sahel_NDVI": 0.3378,
+      "S2_transition_NDVI": 0.3,
+      "S3_sudanian_NDVI": 0.3727
+    },
+    {
+      "window": "dry2024",
+      "start": "2024-11-01",
+      "end": "2025-03-01",
+      "scenes": 2684,
+      "obs_per_px": 33.77,
+      "frac_ge3": 1,
+      "NDVI": 0.2719,
+      "SAVI": 0.1997,
+      "EVI": 0.1857,
+      "BSI": 0.1713,
+      "MNDWI": -0.5036,
+      "S1_core_sahel_NDVI": 0.2861,
+      "S2_transition_NDVI": 0.2502,
+      "S3_sudanian_NDVI": 0.282
+    },
+    {
+      "window": "wet2025",
+      "start": "2025-06-01",
+      "end": "2025-10-01",
+      "scenes": 3887,
+      "obs_per_px": 25.72,
+      "frac_ge3": 1,
+      "NDVI": 0.3333,
+      "SAVI": 0.2497,
+      "EVI": 0.26,
+      "BSI": 0.0985,
+      "MNDWI": -0.4269,
+      "S1_core_sahel_NDVI": 0.3354,
+      "S2_transition_NDVI": 0.2918,
+      "S3_sudanian_NDVI": 0.3565
+    },
+    {
+      "window": "dry2025",
+      "start": "2025-11-01",
+      "end": "2026-03-01",
+      "scenes": 3543,
+      "obs_per_px": 42.17,
+      "frac_ge3": 1,
+      "NDVI": 0.2512,
+      "SAVI": 0.1844,
+      "EVI": 0.1721,
+      "BSI": 0.1837,
+      "MNDWI": -0.4988,
+      "S1_core_sahel_NDVI": 0.2645,
+      "S2_transition_NDVI": 0.2306,
+      "S3_sudanian_NDVI": 0.2606
+    }
+  ],
+  "wet_dry_contrast": [
+    {
+      "stratum": "S1_core_sahel",
+      "year": 2020,
+      "ndvi_wet": 0.28,
+      "ndvi_dry": 0.2746,
+      "wet_minus_dry": 0.0054,
+      "wet_rainfall_mm": 769.0
+    },
+    {
+      "stratum": "S1_core_sahel",
+      "year": 2021,
+      "ndvi_wet": 0.2835,
+      "ndvi_dry": 0.2456,
+      "wet_minus_dry": 0.0379,
+      "wet_rainfall_mm": 623.5
+    },
+    {
+      "stratum": "S1_core_sahel",
+      "year": 2022,
+      "ndvi_wet": 0.3509,
+      "ndvi_dry": 0.2769,
+      "wet_minus_dry": 0.074,
+      "wet_rainfall_mm": 714.4
+    },
+    {
+      "stratum": "S1_core_sahel",
+      "year": 2023,
+      "ndvi_wet": 0.3204,
+      "ndvi_dry": 0.2629,
+      "wet_minus_dry": 0.0575,
+      "wet_rainfall_mm": 643.3
+    },
+    {
+      "stratum": "S1_core_sahel",
+      "year": 2024,
+      "ndvi_wet": 0.3378,
+      "ndvi_dry": 0.2861,
+      "wet_minus_dry": 0.0517,
+      "wet_rainfall_mm": 769.0
+    },
+    {
+      "stratum": "S1_core_sahel",
+      "year": 2025,
+      "ndvi_wet": 0.3354,
+      "ndvi_dry": 0.2645,
+      "wet_minus_dry": 0.0709,
+      "wet_rainfall_mm": 719.7
+    },
+    {
+      "stratum": "S2_transition",
+      "year": 2020,
+      "ndvi_wet": 0.2396,
+      "ndvi_dry": 0.2244,
+      "wet_minus_dry": 0.0152,
+      "wet_rainfall_mm": 769.0
+    },
+    {
+      "stratum": "S2_transition",
+      "year": 2021,
+      "ndvi_wet": 0.2551,
+      "ndvi_dry": 0.1922,
+      "wet_minus_dry": 0.0629,
+      "wet_rainfall_mm": 623.5
+    },
+    {
+      "stratum": "S2_transition",
+      "year": 2022,
+      "ndvi_wet": 0.2806,
+      "ndvi_dry": 0.222,
+      "wet_minus_dry": 0.0586,
+      "wet_rainfall_mm": 714.4
+    },
+    {
+      "stratum": "S2_transition",
+      "year": 2023,
+      "ndvi_wet": 0.3164,
+      "ndvi_dry": 0.2028,
+      "wet_minus_dry": 0.1136,
+      "wet_rainfall_mm": 643.3
+    },
+    {
+      "stratum": "S2_transition",
+      "year": 2024,
+      "ndvi_wet": 0.3,
+      "ndvi_dry": 0.2502,
+      "wet_minus_dry": 0.0498,
+      "wet_rainfall_mm": 769.0
+    },
+    {
+      "stratum": "S2_transition",
+      "year": 2025,
+      "ndvi_wet": 0.2918,
+      "ndvi_dry": 0.2306,
+      "wet_minus_dry": 0.0612,
+      "wet_rainfall_mm": 719.7
+    },
+    {
+      "stratum": "S3_sudanian",
+      "year": 2020,
+      "ndvi_wet": 0.3338,
+      "ndvi_dry": 0.2515,
+      "wet_minus_dry": 0.0823,
+      "wet_rainfall_mm": 769.0
+    },
+    {
+      "stratum": "S3_sudanian",
+      "year": 2021,
+      "ndvi_wet": 0.3342,
+      "ndvi_dry": 0.2186,
+      "wet_minus_dry": 0.1156,
+      "wet_rainfall_mm": 623.5
+    },
+    {
+      "stratum": "S3_sudanian",
+      "year": 2022,
+      "ndvi_wet": 0.3595,
+      "ndvi_dry": 0.2462,
+      "wet_minus_dry": 0.1132,
+      "wet_rainfall_mm": 714.4
+    },
+    {
+      "stratum": "S3_sudanian",
+      "year": 2023,
+      "ndvi_wet": 0.424,
+      "ndvi_dry": 0.2474,
+      "wet_minus_dry": 0.1766,
+      "wet_rainfall_mm": 643.3
+    },
+    {
+      "stratum": "S3_sudanian",
+      "year": 2024,
+      "ndvi_wet": 0.3727,
+      "ndvi_dry": 0.282,
+      "wet_minus_dry": 0.0907,
+      "wet_rainfall_mm": 769.0
+    },
+    {
+      "stratum": "S3_sudanian",
+      "year": 2025,
+      "ndvi_wet": 0.3565,
+      "ndvi_dry": 0.2606,
+      "wet_minus_dry": 0.0959,
+      "wet_rainfall_mm": 719.7
+    }
+  ],
+  "wet_ndvi_slopes": {
+    "S1_core_sahel": {
+      "wet_ndvi_ols_slope_per_year": 0.01169,
+      "first": 0.28,
+      "last": 0.3354,
+      "range": 0.0709
+    },
+    "S2_transition": {
+      "wet_ndvi_ols_slope_per_year": 0.01233,
+      "first": 0.2396,
+      "last": 0.2918,
+      "range": 0.0769
+    },
+    "S3_sudanian": {
+      "wet_ndvi_ols_slope_per_year": 0.00838,
+      "first": 0.3338,
+      "last": 0.3565,
+      "range": 0.0902
+    }
+  },
+  "note": "Descriptive only. n = 6; no significance testing. Wet-season NDVI is NOT rainfall-limited at these totals (r = -0.27 to +0.23 by stratum), whereas dry-season NDVI tracks antecedent wet-season rainfall strongly (r = +0.84). See fig_rainfall_ndvi_relation."
+}
