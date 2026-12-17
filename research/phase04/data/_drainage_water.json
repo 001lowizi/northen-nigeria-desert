@@ -1,0 +1,373 @@
+{
+  "query": "49_drainage_water",
+  "method": {
+    "hydrography": "WWF/HydroSHEDS/v1/FreeFlowingRivers - the HydroRIVERS reach network with free-flowing attributes; LENGTH_KM, DIS_AV_CMS, RIV_ORD",
+    "observed_water": "JRC/GSW1_4/GlobalSurfaceWater occurrence (30 m, epoch 1984-2021)",
+    "phase03_water": "MNDWI frequency rule from Phase 03 query 22 (cache read, not recomputed)",
+    "permanent": "occurrence >= 75 %",
+    "seasonal": "25 % <= occurrence < 75 %",
+    "major_discharge_m3s": 100,
+    "area_scale_m": 250,
+    "payload_version": 2
+  },
+  "hydrography": {
+    "by_state": {
+      "Sokoto": {
+        "length_km": 6802.6,
+        "major_km": 164.6,
+        "minor_km": 6638.0
+      },
+      "Kebbi": {
+        "length_km": 7954.5,
+        "major_km": 499.8,
+        "minor_km": 7454.7
+      },
+      "Zamfara": {
+        "length_km": 7354.4,
+        "major_km": 0.0,
+        "minor_km": 7354.4
+      },
+      "Katsina": {
+        "length_km": 5233.6,
+        "major_km": 0.0,
+        "minor_km": 5233.6
+      },
+      "Jigawa": {
+        "length_km": 6674.1,
+        "major_km": 0.0,
+        "minor_km": 6674.1
+      },
+      "Yobe": {
+        "length_km": 11067.4,
+        "major_km": 39.2,
+        "minor_km": 11028.2
+      },
+      "Borno": {
+        "length_km": 18249.6,
+        "major_km": 124.2,
+        "minor_km": 18125.4
+      }
+    },
+    "total_km": 117131.7,
+    "sum_of_states_km": 63336.2,
+    "n_features": 24233,
+    "note": "filterBounds counts a boundary-crossing segment in both states; sum_of_states is an upper bound on the total"
+  },
+  "observed_water": {
+    "by_state": {
+      "Sokoto": {
+        "permanent": 0.00211,
+        "seasonal": 0.00134,
+        "ever": 0.00873
+      },
+      "Kebbi": {
+        "permanent": 0.01902,
+        "seasonal": 0.00203,
+        "ever": 0.03433
+      },
+      "Zamfara": {
+        "permanent": 0.00089,
+        "seasonal": 0.00041,
+        "ever": 0.00257
+      },
+      "Katsina": {
+        "permanent": 0.00207,
+        "seasonal": 0.00044,
+        "ever": 0.00398
+      },
+      "Jigawa": {
+        "permanent": 0.00036,
+        "seasonal": 0.00077,
+        "ever": 0.01012
+      },
+      "Yobe": {
+        "permanent": 0.00049,
+        "seasonal": 0.00037,
+        "ever": 0.00488
+      },
+      "Borno": {
+        "permanent": 0.00083,
+        "seasonal": 0.00149,
+        "ever": 0.02978
+      }
+    },
+    "study_area": {
+      "permanent": 0.00568,
+      "seasonal": 0.00161,
+      "ever": 0.02007
+    },
+    "note": "fractions of the 250 m cell area where the 30 m occurrence class applies; JRC epoch ends 2021"
+  },
+  "phase03_water": {
+    "windows": {
+      "wet2020": {
+        "frac_any_water": 0.03414,
+        "frac_persistent_water": 0.00745,
+        "mean_clear_obs": 15.57,
+        "by_state_frac_any": {
+          "Katsina": 0.0067,
+          "Kebbi": 0.08701,
+          "Sokoto": 0.05902,
+          "Zamfara": 0.01633,
+          "Borno": 0.01339,
+          "Jigawa": 0.05423,
+          "Yobe": 0.02487
+        }
+      },
+      "dry2020": {
+        "frac_any_water": 0.00802,
+        "frac_persistent_water": 0.00493,
+        "mean_clear_obs": 33.09,
+        "by_state_frac_any": {
+          "Katsina": 0.0031,
+          "Kebbi": 0.03114,
+          "Sokoto": 0.00689,
+          "Zamfara": 0.00211,
+          "Borno": 0.00411,
+          "Jigawa": 0.00566,
+          "Yobe": 0.00488
+        }
+      },
+      "wet2021": {
+        "frac_any_water": 0.02553,
+        "frac_persistent_water": 0.00359,
+        "mean_clear_obs": 18.18,
+        "by_state_frac_any": {
+          "Katsina": 0.00533,
+          "Kebbi": 0.06951,
+          "Sokoto": 0.03693,
+          "Zamfara": 0.00764,
+          "Borno": 0.00903,
+          "Jigawa": 0.02328,
+          "Yobe": 0.03408
+        }
+      },
+      "dry2021": {
+        "frac_any_water": 0.00701,
+        "frac_persistent_water": 0.00428,
+        "mean_clear_obs": 33.87,
+        "by_state_frac_any": {
+          "Katsina": 0.00297,
+          "Kebbi": 0.02491,
+          "Sokoto": 0.00433,
+          "Zamfara": 0.00165,
+          "Borno": 0.00826,
+          "Jigawa": 0.00118,
+          "Yobe": 0.00172
+        }
+      },
+      "wet2022": {
+        "frac_any_water": 0.03785,
+        "frac_persistent_water": 0.00303,
+        "mean_clear_obs": 14.28,
+        "by_state_frac_any": {
+          "Katsina": 0.01073,
+          "Kebbi": 0.06224,
+          "Sokoto": 0.03324,
+          "Zamfara": 0.00963,
+          "Borno": 0.02739,
+          "Jigawa": 0.08832,
+          "Yobe": 0.04772
+        }
+      },
+      "dry2022": {
+        "frac_any_water": 0.00862,
+        "frac_persistent_water": 0.00481,
+        "mean_clear_obs": 32.49,
+        "by_state_frac_any": {
+          "Katsina": 0.00289,
+          "Kebbi": 0.02779,
+          "Sokoto": 0.00619,
+          "Zamfara": 0.0015,
+          "Borno": 0.00983,
+          "Jigawa": 0.0053,
+          "Yobe": 0.00312
+        }
+      },
+      "wet2023": {
+        "frac_any_water": 0.01441,
+        "frac_persistent_water": 0.00417,
+        "mean_clear_obs": 17.89,
+        "by_state_frac_any": {
+          "Katsina": 0.00864,
+          "Kebbi": 0.04433,
+          "Sokoto": 0.01298,
+          "Zamfara": 0.00513,
+          "Borno": 0.00725,
+          "Jigawa": 0.01651,
+          "Yobe": 0.01195
+        }
+      },
+      "dry2023": {
+        "frac_any_water": 0.00922,
+        "frac_persistent_water": 0.00441,
+        "mean_clear_obs": 32.25,
+        "by_state_frac_any": {
+          "Katsina": 0.0029,
+          "Kebbi": 0.02445,
+          "Sokoto": 0.02013,
+          "Zamfara": 0.01095,
+          "Borno": 0.00544,
+          "Jigawa": 0.00133,
+          "Yobe": 0.00153
+        }
+      },
+      "wet2024": {
+        "frac_any_water": 0.04092,
+        "frac_persistent_water": 0.00614,
+        "mean_clear_obs": 13.5,
+        "by_state_frac_any": {
+          "Katsina": 0.00455,
+          "Kebbi": 0.0803,
+          "Sokoto": 0.04302,
+          "Zamfara": 0.00823,
+          "Borno": 0.04417,
+          "Jigawa": 0.04524,
+          "Yobe": 0.04413
+        }
+      },
+      "dry2024": {
+        "frac_any_water": 0.00979,
+        "frac_persistent_water": 0.00535,
+        "mean_clear_obs": 33.77,
+        "by_state_frac_any": {
+          "Katsina": 0.00675,
+          "Kebbi": 0.0331,
+          "Sokoto": 0.00676,
+          "Zamfara": 0.00295,
+          "Borno": 0.01032,
+          "Jigawa": 0.00235,
+          "Yobe": 0.00299
+        }
+      },
+      "wet2025": {
+        "frac_any_water": 0.03142,
+        "frac_persistent_water": 0.00446,
+        "mean_clear_obs": 25.72,
+        "by_state_frac_any": {
+          "Katsina": 0.02257,
+          "Kebbi": 0.07545,
+          "Sokoto": 0.04653,
+          "Zamfara": 0.01468,
+          "Borno": 0.01947,
+          "Jigawa": 0.03171,
+          "Yobe": 0.02162
+        }
+      },
+      "dry2025": {
+        "frac_any_water": 0.00879,
+        "frac_persistent_water": 0.00516,
+        "mean_clear_obs": 42.17,
+        "by_state_frac_any": {
+          "Katsina": 0.00292,
+          "Kebbi": 0.03196,
+          "Sokoto": 0.00637,
+          "Zamfara": 0.0015,
+          "Borno": 0.0098,
+          "Jigawa": 0.00206,
+          "Yobe": 0.00238
+        }
+      }
+    },
+    "jrc_reference": {
+      "frac_occ_ge50": 0.7836234633992132,
+      "frac_occ_ge75": 0.6711423903348062,
+      "frac_occ_valid": 0.004961655468707648,
+      "frac_area_occ_ge75": 0.003329977311286214,
+      "frac_area_occ_ge50": 0.0038880696425823333,
+      "note": "JRC GSW reference, epoch 1984-2021; valid only where water was ever observed (0.50 % of the study area); not a study-year observation"
+    }
+  },
+  "associations": {
+    "by_state": [
+      {
+        "state": "Sokoto",
+        "drainage_km": 6802.6,
+        "drainage_density_km_per_1000km2": 204.5,
+        "seasonal_water_share": 0.00134,
+        "permanent_water_share": 0.00211,
+        "bare_share_change": -0.1924
+      },
+      {
+        "state": "Kebbi",
+        "drainage_km": 7954.5,
+        "drainage_density_km_per_1000km2": 215.0,
+        "seasonal_water_share": 0.00203,
+        "permanent_water_share": 0.01902,
+        "bare_share_change": -0.0875
+      },
+      {
+        "state": "Zamfara",
+        "drainage_km": 7354.4,
+        "drainage_density_km_per_1000km2": 212.5,
+        "seasonal_water_share": 0.00041,
+        "permanent_water_share": 0.00089,
+        "bare_share_change": -0.1309
+      },
+      {
+        "state": "Katsina",
+        "drainage_km": 5233.6,
+        "drainage_density_km_per_1000km2": 212.7,
+        "seasonal_water_share": 0.00044,
+        "permanent_water_share": 0.00207,
+        "bare_share_change": -0.1293
+      },
+      {
+        "state": "Jigawa",
+        "drainage_km": 6674.1,
+        "drainage_density_km_per_1000km2": 276.8,
+        "seasonal_water_share": 0.00077,
+        "permanent_water_share": 0.00036,
+        "bare_share_change": -0.1878
+      },
+      {
+        "state": "Yobe",
+        "drainage_km": 11067.4,
+        "drainage_density_km_per_1000km2": 240.0,
+        "seasonal_water_share": 0.00037,
+        "permanent_water_share": 0.00049,
+        "bare_share_change": -0.2327
+      },
+      {
+        "state": "Borno",
+        "drainage_km": 18249.6,
+        "drainage_density_km_per_1000km2": 244.4,
+        "seasonal_water_share": 0.00149,
+        "permanent_water_share": 0.00083,
+        "bare_share_change": -0.0561
+      }
+    ],
+    "drainage_vs_bare_change": {
+      "r": -0.1837,
+      "fisher_ci95": [
+        -0.8229,
+        0.6608
+      ],
+      "spearman": 0.1786,
+      "n": 7
+    },
+    "drainage_vs_seasonal_water": {
+      "r": -0.1418,
+      "fisher_ci95": [
+        -0.8085,
+        0.6844
+      ],
+      "spearman": 0.1071,
+      "n": 7
+    },
+    "note": "Seven states, one realisation each. These are descriptive associations, not tests: n=7 cannot separate drainage from rainfall, soils or population."
+  },
+  "_call_log": [],
+  "map": {
+    "path": "C:\\Users\\louis\\OneDrive\\Desktop\\northen_nigeria_desert_analysis\\research\\phase04\\figures\\fig_drainage_water_base.png",
+    "version": 3,
+    "legend": [
+      "no mapped water",
+      "seasonal water (25-75 %)",
+      "permanent water (>=75 %)",
+      "minor channel (<100 m3/s)",
+      "major channel (>=100 m3/s)"
+    ],
+    "note": "channels are mapped hydrography, not observed flow"
+  }
+}

@@ -111,11 +111,17 @@ def add_cs(img):
         ee.Image(cs.filter(ee.Filter.eq("system:index", idx)).first()).select(["cs_cdf"]))
 
 
-def masked_collection(start, end):
+def masked_collection(start, end, thr=0.60):
+    """Cloud Score+ masked collection.
+
+    `thr` exists so Phase 04 can test a stricter mask (Harmattan sensitivity)
+    against the adopted 0.60 without duplicating this logic. The default is the
+    Phase 02 value, so every Phase 03 call is unchanged.
+    """
     cs_ids = cs.filterDate(start, end).filterBounds(bbox).aggregate_array("system:index")
     return (s2.filterDate(start, end).filterBounds(bbox)
             .filter(ee.Filter.inList("system:index", cs_ids))
-            .map(add_cs).map(lambda i: i.updateMask(i.select("cs_cdf").gte(0.60))))
+            .map(add_cs).map(lambda i: i.updateMask(i.select("cs_cdf").gte(thr))))
 
 
 def indices(img):

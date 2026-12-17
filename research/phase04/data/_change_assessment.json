@@ -1,0 +1,772 @@
+{
+  "query": "45_change_assessment",
+  "_note": [],
+  "design_based_areas": {
+    "2020": {
+      "1": 69521.0,
+      "2": 199994.2,
+      "3": 3064.3,
+      "4": 1800.1
+    },
+    "2025": {
+      "1": 34537.0,
+      "2": 234062.0,
+      "3": 3430.6,
+      "4": 2351.2
+    },
+    "ci_2020": {
+      "1": [
+        63691.4,
+        75449.2
+      ],
+      "2": [
+        194078.1,
+        205734.4
+      ],
+      "3": [
+        2294.9,
+        4284.5
+      ],
+      "4": [
+        1521.8,
+        2087.5
+      ]
+    },
+    "ci_2025": {
+      "1": [
+        30819.7,
+        38511.2
+      ],
+      "2": [
+        229828.6,
+        237982.6
+      ],
+      "3": [
+        2575.3,
+        4798.5
+      ],
+      "4": [
+        2009.6,
+        2711.2
+      ]
+    }
+  },
+  "design_based_change": {
+    "1": {
+      "2020": 69521.0,
+      "2025": 34537.0,
+      "delta_km2": -34984.0,
+      "delta_ci95": [
+        -42009.0,
+        -27959.0
+      ],
+      "significant_at_95": true
+    },
+    "2": {
+      "2020": 199994.2,
+      "2025": 234062.0,
+      "delta_km2": 34067.8,
+      "delta_ci95": [
+        26955.2,
+        41180.4
+      ],
+      "significant_at_95": true
+    },
+    "3": {
+      "2020": 3064.3,
+      "2025": 3430.6,
+      "delta_km2": 366.3,
+      "delta_ci95": [
+        -1125.4,
+        1858.0
+      ],
+      "significant_at_95": false
+    },
+    "4": {
+      "2020": 1800.1,
+      "2025": 2351.2,
+      "delta_km2": 551.1,
+      "delta_ci95": [
+        100.5,
+        1001.7
+      ],
+      "significant_at_95": true
+    }
+  },
+  "design_based_transition": {
+    "pairs_km2": {
+      "1->1": 28169.4,
+      "2->1": 6312.2,
+      "1->2": 41430.7,
+      "2->2": 192243.1,
+      "3->3": 2913.7,
+      "3->2": 179.7,
+      "2->3": 332.1,
+      "1->3": 184.8,
+      "3->1": 35.5,
+      "4->4": 1607.2,
+      "4->1": 19.9,
+      "1->4": 154.9,
+      "4->2": 208.5,
+      "2->4": 589.0
+    },
+    "pairs_ci95": {
+      "1->1": [
+        24939.5,
+        31802.0
+      ],
+      "1->2": [
+        35865.8,
+        47450.5
+      ],
+      "1->3": [
+        92.6,
+        293.6
+      ],
+      "1->4": [
+        67.3,
+        250.2
+      ],
+      "2->1": [
+        4314.8,
+        8657.4
+      ],
+      "2->2": [
+        185788.7,
+        198850.5
+      ],
+      "2->3": [
+        223.0,
+        455.1
+      ],
+      "2->4": [
+        387.5,
+        802.3
+      ],
+      "3->1": [
+        8.6,
+        71.9
+      ],
+      "3->2": [
+        106.9,
+        267.4
+      ],
+      "3->3": [
+        2055.3,
+        4311.3
+      ],
+      "4->1": [
+        0.0,
+        52.1
+      ],
+      "4->2": [
+        96.6,
+        345.3
+      ],
+      "4->4": [
+        1312.9,
+        1916.9
+      ]
+    },
+    "stable_km2": 224933.4,
+    "total_km2": 274380.7
+  },
+  "map_based": {
+    "areas": {
+      "2020": {
+        "2": 183312.6,
+        "1": 75769.8,
+        "3": 6564.5,
+        "4": 8732.7
+      },
+      "2025": {
+        "2": 218020.6,
+        "1": 38966.7,
+        "3": 7562.7,
+        "4": 9830.7
+      }
+    },
+    "transition": {
+      "2->2": 167227.8,
+      "2->1": 11687.3,
+      "2->3": 757.5,
+      "2->4": 3639.6,
+      "1->2": 47528.0,
+      "1->1": 27139.6,
+      "1->3": 294.3,
+      "1->4": 808.0,
+      "3->2": 71.3,
+      "3->1": 0.9,
+      "3->3": 6492.2,
+      "3->4": 0.3,
+      "4->2": 3192.6,
+      "4->1": 139.1,
+      "4->3": 18.6,
+      "4->4": 5382.5
+    },
+    "stable_fraction": 0.7512,
+    "raster_change_fraction": 0.2488,
+    "changed_pixels": 228520,
+    "mask_pixels": 918567
+  },
+  "rainfall_context": {
+    "wet2020_mm": 769.0,
+    "wet2025_mm": 719.7,
+    "pct_difference": -6.41,
+    "dry_ndvi_2020": 0.2444,
+    "dry_ndvi_2025": 0.2512,
+    "dry_ndvi_change": 0.0068,
+    "ols_slope_ndvi_per_mm": 0.0002718,
+    "implied_ndvi_change_per_100mm": 0.0272,
+    "rainfall_explained_ndvi_change": -0.0134,
+    "note": "Bounded sensitivity only: the slope is fitted to the same six years the change is measured over, so it cannot separate rainfall from trend. Reported to show the size of the competing explanation, not to correct the change."
+  },
+  "hotspots": {
+    "top": [
+      {
+        "lon": 6.605,
+        "lat": 12.524,
+        "n_px": 2601,
+        "changed_px": 1974,
+        "changed_frac": 0.7589,
+        "changed_ci": [
+          0.7421,
+          0.775
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 9.864,
+        "lat": 12.774,
+        "n_px": 2600,
+        "changed_px": 1884,
+        "changed_frac": 0.7246,
+        "changed_ci": [
+          0.7071,
+          0.7414
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 6.605,
+        "lat": 12.774,
+        "n_px": 2601,
+        "changed_px": 1756,
+        "changed_frac": 0.6751,
+        "changed_ci": [
+          0.6569,
+          0.6929
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 12.621,
+        "lat": 12.774,
+        "n_px": 2601,
+        "changed_px": 1645,
+        "changed_frac": 0.6324,
+        "changed_ci": [
+          0.6137,
+          0.6508
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 9.362,
+        "lat": 12.774,
+        "n_px": 1774,
+        "changed_px": 1093,
+        "changed_frac": 0.6161,
+        "changed_ci": [
+          0.5933,
+          0.6385
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 6.354,
+        "lat": 13.776,
+        "n_px": 275,
+        "changed_px": 169,
+        "changed_frac": 0.6145,
+        "changed_ci": [
+          0.5558,
+          0.6701
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 11.117,
+        "lat": 12.023,
+        "n_px": 2601,
+        "changed_px": 1550,
+        "changed_frac": 0.5959,
+        "changed_ci": [
+          0.5769,
+          0.6146
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 10.114,
+        "lat": 12.774,
+        "n_px": 2601,
+        "changed_px": 1548,
+        "changed_frac": 0.5952,
+        "changed_ci": [
+          0.5762,
+          0.6139
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 12.621,
+        "lat": 13.025,
+        "n_px": 2600,
+        "changed_px": 1542,
+        "changed_frac": 0.5931,
+        "changed_ci": [
+          0.5741,
+          0.6118
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 13.373,
+        "lat": 13.525,
+        "n_px": 2586,
+        "changed_px": 1497,
+        "changed_frac": 0.5789,
+        "changed_ci": [
+          0.5598,
+          0.5978
+        ],
+        "dominant_transition": "2->4",
+        "dominant_name": "vegetation -> water"
+      },
+      {
+        "lon": 3.847,
+        "lat": 12.774,
+        "n_px": 475,
+        "changed_px": 273,
+        "changed_frac": 0.5747,
+        "changed_ci": [
+          0.5299,
+          0.6184
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 12.37,
+        "lat": 13.025,
+        "n_px": 1981,
+        "changed_px": 1135,
+        "changed_frac": 0.5729,
+        "changed_ci": [
+          0.551,
+          0.5946
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 4.098,
+        "lat": 12.774,
+        "n_px": 2471,
+        "changed_px": 1411,
+        "changed_frac": 0.571,
+        "changed_ci": [
+          0.5514,
+          0.5904
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 6.103,
+        "lat": 13.776,
+        "n_px": 677,
+        "changed_px": 381,
+        "changed_frac": 0.5628,
+        "changed_ci": [
+          0.5252,
+          0.5997
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 13.373,
+        "lat": 13.776,
+        "n_px": 522,
+        "changed_px": 293,
+        "changed_frac": 0.5613,
+        "changed_ci": [
+          0.5184,
+          0.6033
+        ],
+        "dominant_transition": "2->4",
+        "dominant_name": "vegetation -> water"
+      },
+      {
+        "lon": 12.621,
+        "lat": 13.275,
+        "n_px": 1236,
+        "changed_px": 691,
+        "changed_frac": 0.5591,
+        "changed_ci": [
+          0.5312,
+          0.5865
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 12.12,
+        "lat": 12.524,
+        "n_px": 2601,
+        "changed_px": 1452,
+        "changed_frac": 0.5582,
+        "changed_ci": [
+          0.5391,
+          0.5772
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 5.602,
+        "lat": 13.525,
+        "n_px": 2601,
+        "changed_px": 1428,
+        "changed_frac": 0.549,
+        "changed_ci": [
+          0.5298,
+          0.5681
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 12.12,
+        "lat": 12.774,
+        "n_px": 2601,
+        "changed_px": 1423,
+        "changed_frac": 0.5471,
+        "changed_ci": [
+          0.5279,
+          0.5661
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 4.85,
+        "lat": 13.776,
+        "n_px": 1162,
+        "changed_px": 633,
+        "changed_frac": 0.5448,
+        "changed_ci": [
+          0.516,
+          0.5732
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 9.864,
+        "lat": 12.524,
+        "n_px": 2601,
+        "changed_px": 1411,
+        "changed_frac": 0.5425,
+        "changed_ci": [
+          0.5233,
+          0.5616
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 9.613,
+        "lat": 12.774,
+        "n_px": 1814,
+        "changed_px": 974,
+        "changed_frac": 0.5369,
+        "changed_ci": [
+          0.5139,
+          0.5598
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 11.869,
+        "lat": 12.524,
+        "n_px": 2601,
+        "changed_px": 1392,
+        "changed_frac": 0.5352,
+        "changed_ci": [
+          0.516,
+          0.5543
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 10.866,
+        "lat": 12.524,
+        "n_px": 2601,
+        "changed_px": 1388,
+        "changed_frac": 0.5336,
+        "changed_ci": [
+          0.5144,
+          0.5527
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 10.866,
+        "lat": 12.023,
+        "n_px": 2177,
+        "changed_px": 1155,
+        "changed_frac": 0.5305,
+        "changed_ci": [
+          0.5095,
+          0.5514
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 9.111,
+        "lat": 12.524,
+        "n_px": 2601,
+        "changed_px": 1376,
+        "changed_frac": 0.529,
+        "changed_ci": [
+          0.5098,
+          0.5482
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 9.613,
+        "lat": 12.524,
+        "n_px": 2601,
+        "changed_px": 1371,
+        "changed_frac": 0.5271,
+        "changed_ci": [
+          0.5079,
+          0.5462
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 10.114,
+        "lat": 12.524,
+        "n_px": 2601,
+        "changed_px": 1366,
+        "changed_frac": 0.5252,
+        "changed_ci": [
+          0.506,
+          0.5443
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 12.872,
+        "lat": 12.774,
+        "n_px": 2601,
+        "changed_px": 1363,
+        "changed_frac": 0.524,
+        "changed_ci": [
+          0.5048,
+          0.5432
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 6.605,
+        "lat": 12.273,
+        "n_px": 2601,
+        "changed_px": 1362,
+        "changed_frac": 0.5236,
+        "changed_ci": [
+          0.5044,
+          0.5428
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 13.122,
+        "lat": 12.774,
+        "n_px": 2601,
+        "changed_px": 1360,
+        "changed_frac": 0.5229,
+        "changed_ci": [
+          0.5037,
+          0.542
+        ],
+        "dominant_transition": "2->1",
+        "dominant_name": "vegetation -> bare"
+      },
+      {
+        "lon": 5.101,
+        "lat": 13.525,
+        "n_px": 2601,
+        "changed_px": 1352,
+        "changed_frac": 0.5198,
+        "changed_ci": [
+          0.5006,
+          0.539
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 4.098,
+        "lat": 13.025,
+        "n_px": 1316,
+        "changed_px": 683,
+        "changed_frac": 0.519,
+        "changed_ci": [
+          0.492,
+          0.5459
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 10.866,
+        "lat": 12.774,
+        "n_px": 2601,
+        "changed_px": 1348,
+        "changed_frac": 0.5183,
+        "changed_ci": [
+          0.499,
+          0.5374
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 4.85,
+        "lat": 13.525,
+        "n_px": 2601,
+        "changed_px": 1345,
+        "changed_frac": 0.5171,
+        "changed_ci": [
+          0.4979,
+          0.5363
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 11.869,
+        "lat": 12.774,
+        "n_px": 2601,
+        "changed_px": 1344,
+        "changed_frac": 0.5167,
+        "changed_ci": [
+          0.4975,
+          0.5359
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 13.373,
+        "lat": 12.774,
+        "n_px": 2601,
+        "changed_px": 1325,
+        "changed_frac": 0.5094,
+        "changed_ci": [
+          0.4902,
+          0.5286
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 11.117,
+        "lat": 12.273,
+        "n_px": 2601,
+        "changed_px": 1323,
+        "changed_frac": 0.5087,
+        "changed_ci": [
+          0.4894,
+          0.5278
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 10.365,
+        "lat": 12.774,
+        "n_px": 2600,
+        "changed_px": 1307,
+        "changed_frac": 0.5027,
+        "changed_ci": [
+          0.4835,
+          0.5219
+        ],
+        "dominant_transition": "1->2",
+        "dominant_name": "bare -> vegetation"
+      },
+      {
+        "lon": 12.872,
+        "lat": 13.525,
+        "n_px": 718,
+        "changed_px": 357,
+        "changed_frac": 0.4972,
+        "changed_ci": [
+          0.4608,
+          0.5337
+        ],
+        "dominant_transition": "4->2",
+        "dominant_name": "water -> vegetation"
+      }
+    ],
+    "n_blocks": 365,
+    "meta": {
+      "block_px": [
+        51,
+        51
+      ],
+      "block_deg": [
+        0.2507,
+        0.2504
+      ],
+      "mask_pixels": 918567,
+      "note": "blocks are counted inside the seven-state outline only; the tile bounding box includes parts of Niger, Benin, Cameroon and Chad"
+    },
+    "threshold_changed_px": 50
+  },
+  "hotspot_summary": {
+    "blocks_with_change": 365,
+    "top40_mean_changed_frac": 0.5606,
+    "dominant_transitions_top40": {
+      "bare -> vegetation": 36,
+      "vegetation -> bare": 1,
+      "vegetation -> water": 2,
+      "water -> vegetation": 1
+    }
+  }
+}

@@ -1,0 +1,573 @@
+{
+  "query": "44_harmattan",
+  "method": {
+    "masks": "Cloud Score+ cs_cdf >= 0.60 (adopted) vs >= 0.80 (strict)",
+    "windows": {
+      "dry2020": [
+        "2020-11-01",
+        "2021-03-01"
+      ],
+      "dry2025": [
+        "2025-11-01",
+        "2026-03-01"
+      ]
+    },
+    "zonal": "reduceRegions over GAUL 2025 states + study area, 1 km",
+    "payload_version": 3,
+    "study_area_population": "union of the seven GAUL 2025 states (query 44c); the earlier bounding-rectangle row is kept as bbox_mean"
+  },
+  "mask_comparison": {
+    "dry2020": {
+      "0.60": {
+        "by_state": {
+          "Jigawa": {
+            "NDVI": 0.2482,
+            "EVI": 0.1935,
+            "SAVI": 0.1968,
+            "BSI": 0.1711,
+            "MNDWI": -0.4708,
+            "n": 28.0943
+          },
+          "Borno": {
+            "NDVI": 0.2692,
+            "EVI": 0.1717,
+            "SAVI": 0.1776,
+            "BSI": 0.1644,
+            "MNDWI": -0.4921,
+            "n": 34.6555
+          },
+          "Kebbi": {
+            "NDVI": 0.2421,
+            "EVI": 0.1726,
+            "SAVI": 0.1817,
+            "BSI": 0.1813,
+            "MNDWI": -0.4812,
+            "n": 29.94
+          },
+          "Katsina": {
+            "NDVI": 0.2284,
+            "EVI": 0.1709,
+            "SAVI": 0.1797,
+            "BSI": 0.1862,
+            "MNDWI": -0.4788,
+            "n": 28.7079
+          },
+          "Yobe": {
+            "NDVI": 0.2018,
+            "EVI": 0.1582,
+            "SAVI": 0.1658,
+            "BSI": 0.1987,
+            "MNDWI": -0.4763,
+            "n": 31.3309
+          },
+          "Zamfara": {
+            "NDVI": 0.27,
+            "EVI": 0.1865,
+            "SAVI": 0.1932,
+            "BSI": 0.1694,
+            "MNDWI": -0.4984,
+            "n": 42.6171
+          },
+          "Sokoto": {
+            "NDVI": 0.2333,
+            "EVI": 0.1689,
+            "SAVI": 0.1812,
+            "BSI": 0.1903,
+            "MNDWI": -0.4972,
+            "n": 32.4737
+          },
+          "STUDY_AREA": {
+            "NDVI": 0.2444,
+            "EVI": 0.1729,
+            "SAVI": 0.1804,
+            "BSI": 0.1788,
+            "MNDWI": -0.4863,
+            "n": 33.0897
+          },
+          "bbox_mean": {
+            "NDVI": 0.2418,
+            "EVI": 0.1719,
+            "SAVI": 0.179,
+            "BSI": 0.1782,
+            "MNDWI": -0.4813,
+            "n": 32.3507
+          }
+        },
+        "seconds": 42.4
+      },
+      "0.80": {
+        "by_state": {
+          "Jigawa": {
+            "NDVI": 0.254,
+            "EVI": 0.1974,
+            "SAVI": 0.2005,
+            "BSI": 0.1694,
+            "MNDWI": -0.4732,
+            "n": 25.8505
+          },
+          "Borno": {
+            "NDVI": 0.27,
+            "EVI": 0.1719,
+            "SAVI": 0.1779,
+            "BSI": 0.1649,
+            "MNDWI": -0.4934,
+            "n": 33.8644
+          },
+          "Kebbi": {
+            "NDVI": 0.2423,
+            "EVI": 0.1724,
+            "SAVI": 0.1817,
+            "BSI": 0.1823,
+            "MNDWI": -0.4827,
+            "n": 29.2967
+          },
+          "Katsina": {
+            "NDVI": 0.23,
+            "EVI": 0.1717,
+            "SAVI": 0.1808,
+            "BSI": 0.1871,
+            "MNDWI": -0.4819,
+            "n": 27.4175
+          },
+          "Yobe": {
+            "NDVI": 0.2037,
+            "EVI": 0.159,
+            "SAVI": 0.1669,
+            "BSI": 0.1995,
+            "MNDWI": -0.4788,
+            "n": 29.6634
+          },
+          "Zamfara": {
+            "NDVI": 0.2711,
+            "EVI": 0.1867,
+            "SAVI": 0.1936,
+            "BSI": 0.1703,
+            "MNDWI": -0.5006,
+            "n": 41.1317
+          },
+          "Sokoto": {
+            "NDVI": 0.2338,
+            "EVI": 0.1691,
+            "SAVI": 0.1814,
+            "BSI": 0.1904,
+            "MNDWI": -0.4975,
+            "n": 31.8644
+          },
+          "STUDY_AREA": {
+            "NDVI": 0.2458,
+            "EVI": 0.1735,
+            "SAVI": 0.1812,
+            "BSI": 0.1792,
+            "MNDWI": -0.4881,
+            "n": 31.933
+          },
+          "bbox_mean": {
+            "NDVI": 0.2433,
+            "EVI": 0.1725,
+            "SAVI": 0.1798,
+            "BSI": 0.179,
+            "MNDWI": -0.4837,
+            "n": 31.028
+          }
+        },
+        "seconds": 29.5
+      }
+    },
+    "dry2025": {
+      "0.60": {
+        "by_state": {
+          "Jigawa": {
+            "NDVI": 0.2298,
+            "EVI": 0.1778,
+            "SAVI": 0.1861,
+            "BSI": 0.1833,
+            "MNDWI": -0.4744,
+            "n": 42.161
+          },
+          "Borno": {
+            "NDVI": 0.2708,
+            "EVI": 0.1715,
+            "SAVI": 0.18,
+            "BSI": 0.1688,
+            "MNDWI": -0.4975,
+            "n": 45.4966
+          },
+          "Kebbi": {
+            "NDVI": 0.2439,
+            "EVI": 0.1691,
+            "SAVI": 0.1852,
+            "BSI": 0.1936,
+            "MNDWI": -0.4993,
+            "n": 36.8358
+          },
+          "Katsina": {
+            "NDVI": 0.2383,
+            "EVI": 0.1715,
+            "SAVI": 0.1851,
+            "BSI": 0.1872,
+            "MNDWI": -0.493,
+            "n": 33.3076
+          },
+          "Yobe": {
+            "NDVI": 0.2056,
+            "EVI": 0.1579,
+            "SAVI": 0.169,
+            "BSI": 0.2013,
+            "MNDWI": -0.484,
+            "n": 43.2772
+          },
+          "Zamfara": {
+            "NDVI": 0.2933,
+            "EVI": 0.188,
+            "SAVI": 0.2036,
+            "BSI": 0.1747,
+            "MNDWI": -0.5242,
+            "n": 47.9605
+          },
+          "Sokoto": {
+            "NDVI": 0.2601,
+            "EVI": 0.1767,
+            "SAVI": 0.1934,
+            "BSI": 0.1891,
+            "MNDWI": -0.5177,
+            "n": 39.6672
+          },
+          "STUDY_AREA": {
+            "NDVI": 0.2512,
+            "EVI": 0.1721,
+            "SAVI": 0.1844,
+            "BSI": 0.1837,
+            "MNDWI": -0.4988,
+            "n": 42.1739
+          },
+          "bbox_mean": {
+            "NDVI": 0.2436,
+            "EVI": 0.1698,
+            "SAVI": 0.1817,
+            "BSI": 0.1852,
+            "MNDWI": -0.4917,
+            "n": 42.0515
+          }
+        },
+        "seconds": 54.4
+      },
+      "0.80": {
+        "by_state": {
+          "Jigawa": {
+            "NDVI": 0.2324,
+            "EVI": 0.1784,
+            "SAVI": 0.1875,
+            "BSI": 0.1851,
+            "MNDWI": -0.4794,
+            "n": 39.7555
+          },
+          "Borno": {
+            "NDVI": 0.2729,
+            "EVI": 0.1721,
+            "SAVI": 0.1808,
+            "BSI": 0.1703,
+            "MNDWI": -0.5007,
+            "n": 42.6123
+          },
+          "Kebbi": {
+            "NDVI": 0.2468,
+            "EVI": 0.1707,
+            "SAVI": 0.1872,
+            "BSI": 0.1952,
+            "MNDWI": -0.5042,
+            "n": 33.9872
+          },
+          "Katsina": {
+            "NDVI": 0.2414,
+            "EVI": 0.1722,
+            "SAVI": 0.1867,
+            "BSI": 0.1895,
+            "MNDWI": -0.4982,
+            "n": 29.8428
+          },
+          "Yobe": {
+            "NDVI": 0.2065,
+            "EVI": 0.158,
+            "SAVI": 0.1695,
+            "BSI": 0.2027,
+            "MNDWI": -0.4865,
+            "n": 41.0995
+          },
+          "Zamfara": {
+            "NDVI": 0.2981,
+            "EVI": 0.1888,
+            "SAVI": 0.2056,
+            "BSI": 0.1783,
+            "MNDWI": -0.5328,
+            "n": 43.2516
+          },
+          "Sokoto": {
+            "NDVI": 0.2636,
+            "EVI": 0.1781,
+            "SAVI": 0.1952,
+            "BSI": 0.1902,
+            "MNDWI": -0.5228,
+            "n": 36.8259
+          },
+          "STUDY_AREA": {
+            "NDVI": 0.2539,
+            "EVI": 0.1729,
+            "SAVI": 0.1858,
+            "BSI": 0.1855,
+            "MNDWI": -0.5034,
+            "n": 39.1787
+          },
+          "bbox_mean": {
+            "NDVI": 0.246,
+            "EVI": 0.1704,
+            "SAVI": 0.1828,
+            "BSI": 0.1869,
+            "MNDWI": -0.4957,
+            "n": 39.1908
+          }
+        },
+        "seconds": 15.5
+      }
+    }
+  },
+  "pattern_check": {
+    "dry2020_NDVI": {
+      "pearson_r_state_means": 0.9968,
+      "spearman_rho_state_ranks": 1.0,
+      "n_states": 7,
+      "delta_mean": 0.0017
+    },
+    "dry2020_BSI": {
+      "pearson_r_state_means": 0.9974,
+      "spearman_rho_state_ranks": 0.9643,
+      "n_states": 7,
+      "delta_mean": 0.0004
+    },
+    "dry2020_EVI": {
+      "pearson_r_state_means": 0.9961,
+      "spearman_rho_state_ranks": 1.0,
+      "n_states": 7,
+      "delta_mean": 0.0008
+    },
+    "dry2025_NDVI": {
+      "pearson_r_state_means": 0.9997,
+      "spearman_rho_state_ranks": 1.0,
+      "n_states": 7,
+      "delta_mean": 0.0028
+    },
+    "dry2025_BSI": {
+      "pearson_r_state_means": 0.9975,
+      "spearman_rho_state_ranks": 1.0,
+      "n_states": 7,
+      "delta_mean": 0.0019
+    },
+    "dry2025_EVI": {
+      "pearson_r_state_means": 0.9987,
+      "spearman_rho_state_ranks": 0.991,
+      "n_states": 7,
+      "delta_mean": 0.0008
+    },
+    "change_NDVI_0.60": 0.0068,
+    "change_NDVI_0.80": 0.0081,
+    "change_BSI_0.60": 0.0049,
+    "change_BSI_0.80": 0.0063,
+    "obs_retention_dry2020": {
+      "Sokoto": 0.981,
+      "Kebbi": 0.979,
+      "Zamfara": 0.965,
+      "Katsina": 0.955,
+      "Jigawa": 0.92,
+      "Yobe": 0.947,
+      "Borno": 0.977,
+      "STUDY_AREA": 0.965
+    },
+    "obs_retention_dry2025": {
+      "Sokoto": 0.928,
+      "Kebbi": 0.923,
+      "Zamfara": 0.902,
+      "Katsina": 0.896,
+      "Jigawa": 0.943,
+      "Yobe": 0.95,
+      "Borno": 0.937,
+      "STUDY_AREA": 0.929
+    }
+  },
+  "_call_log": [
+    {
+      "op": "union mean dry2020@0.60",
+      "value": {
+        "NDVI": 0.2444,
+        "EVI": 0.1729,
+        "SAVI": 0.1804,
+        "BSI": 0.1788,
+        "MNDWI": -0.4863,
+        "n": 33.0897
+      },
+      "seconds": 13.4
+    },
+    {
+      "op": "union mean dry2020@0.80",
+      "value": {
+        "NDVI": 0.2458,
+        "EVI": 0.1735,
+        "SAVI": 0.1812,
+        "BSI": 0.1792,
+        "MNDWI": -0.4881,
+        "n": 31.933
+      },
+      "seconds": 19.0
+    },
+    {
+      "op": "union mean dry2025@0.60",
+      "value": {
+        "NDVI": 0.2512,
+        "EVI": 0.1721,
+        "SAVI": 0.1844,
+        "BSI": 0.1837,
+        "MNDWI": -0.4988,
+        "n": 42.1739
+      },
+      "seconds": 24.0
+    },
+    {
+      "op": "union mean dry2025@0.80",
+      "value": {
+        "NDVI": 0.2539,
+        "EVI": 0.1729,
+        "SAVI": 0.1858,
+        "BSI": 0.1855,
+        "MNDWI": -0.5034,
+        "n": 39.1787
+      },
+      "seconds": 20.9
+    }
+  ],
+  "aerosol": {
+    "source": "COPERNICUS/S5P/OFFL/L3_AER_AI, 3.5 km, no cloud screening",
+    "statistics": [
+      "seasonal mean",
+      "90th percentile of daily AAI",
+      "frequency of days with AAI > 1"
+    ],
+    "windows": {
+      "dry2020": {
+        "Sokoto": {
+          "aai_mean": -0.6705,
+          "aai_p90": 0.0817,
+          "dust_freq": 0.0174
+        },
+        "Kebbi": {
+          "aai_mean": -0.701,
+          "aai_p90": 0.0232,
+          "dust_freq": 0.0024
+        },
+        "Zamfara": {
+          "aai_mean": -0.7027,
+          "aai_p90": 0.1424,
+          "dust_freq": 0.0182
+        },
+        "Katsina": {
+          "aai_mean": -0.5439,
+          "aai_p90": 0.3252,
+          "dust_freq": 0.0364
+        },
+        "Jigawa": {
+          "aai_mean": -0.4375,
+          "aai_p90": 0.5786,
+          "dust_freq": 0.0535
+        },
+        "Yobe": {
+          "aai_mean": -0.5657,
+          "aai_p90": 0.156,
+          "dust_freq": 0.0058
+        },
+        "Borno": {
+          "aai_mean": -0.7995,
+          "aai_p90": -0.1053,
+          "dust_freq": 0.0004
+        },
+        "STUDY_AREA": {
+          "aai_mean": -0.6408,
+          "aai_p90": 0.1291,
+          "dust_freq": 0.0143
+        }
+      },
+      "dry2025": {
+        "Sokoto": {
+          "aai_mean": 0.772,
+          "aai_p90": 1.565,
+          "dust_freq": 0.375
+        },
+        "Kebbi": {
+          "aai_mean": 0.8442,
+          "aai_p90": 1.7165,
+          "dust_freq": 0.423
+        },
+        "Zamfara": {
+          "aai_mean": 0.7624,
+          "aai_p90": 1.7144,
+          "dust_freq": 0.3917
+        },
+        "Katsina": {
+          "aai_mean": 0.8488,
+          "aai_p90": 1.7632,
+          "dust_freq": 0.4028
+        },
+        "Jigawa": {
+          "aai_mean": 0.9911,
+          "aai_p90": 1.8889,
+          "dust_freq": 0.4677
+        },
+        "Yobe": {
+          "aai_mean": 0.9206,
+          "aai_p90": 1.7008,
+          "dust_freq": 0.4487
+        },
+        "Borno": {
+          "aai_mean": 0.7289,
+          "aai_p90": 1.4797,
+          "dust_freq": 0.3436
+        },
+        "STUDY_AREA": {
+          "aai_mean": 0.8399,
+          "aai_p90": 1.6784,
+          "dust_freq": 0.4097
+        }
+      },
+      "month_Nov": {
+        "STUDY_AREA": {
+          "aai_mean": 0.3645,
+          "aai_p90": 0.9757,
+          "dust_freq": 0.1083
+        }
+      },
+      "month_Dec": {
+        "STUDY_AREA": {
+          "aai_mean": 0.3734,
+          "aai_p90": 1.1119,
+          "dust_freq": 0.1624
+        }
+      },
+      "month_Jan": {
+        "STUDY_AREA": {
+          "aai_mean": 0.6488,
+          "aai_p90": 1.5422,
+          "dust_freq": 0.3333
+        }
+      },
+      "month_Feb": {
+        "STUDY_AREA": {
+          "aai_mean": 0.9095,
+          "aai_p90": 1.8063,
+          "dust_freq": 0.511
+        }
+      }
+    },
+    "contrast_2020_to_2025": {
+      "aai_mean": 1.4807,
+      "aai_p90": 1.5493,
+      "dust_freq": 0.3954
+    },
+    "note": "AAI is not a dust concentration. A seasonal mean mixes dust with cloud and non-absorbing aerosol and can be negative; the 90th percentile and the dust-day frequency are the interpretable quantities, and only contrasts between windows are used."
+  }
+}

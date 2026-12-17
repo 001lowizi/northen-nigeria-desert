@@ -24,3 +24,8 @@ desktop.ini
 # Phase 03: raw thumbnail tiles are inputs to the composed figures,
 # not deliverables; the figures themselves are committed.
 research/analysis/data/thumbnails/
+
+# Phase 04: whole-area composite tiles and the drainage base render are
+# inputs to the composed figures, not deliverables.
+research/phase04/figures/cc_*.png
+research/phase04/figures/fig_drainage_water_base.png

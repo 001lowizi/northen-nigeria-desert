@@ -1,0 +1,84 @@
+{
+  "query": "52_transition_evidence",
+  "method": {
+    "source": "Phase 03 composites, independent of Dynamic World",
+    "scale_m": 250,
+    "deadband_ndvi": 0.02,
+    "groups": "reference label 2020 -> reference label 2025"
+  },
+  "groups": {
+    "1->1": {
+      "label": "bare stable",
+      "n": 425,
+      "dNDVI_dry_mean": -0.0004,
+      "dNDVI_dry_median": -0.0,
+      "dNDVI_wet_mean": 0.0237,
+      "dBSI_dry_mean": 0.0026,
+      "share_both_positive": 0.1129,
+      "share_both_negative": 0.08,
+      "share_within_deadband": 0.1388
+    },
+    "1->2": {
+      "label": "bare -> vegetation",
+      "n": 435,
+      "dNDVI_dry_mean": 0.0156,
+      "dNDVI_dry_median": 0.0046,
+      "dNDVI_wet_mean": 0.0497,
+      "dBSI_dry_mean": -0.0026,
+      "share_both_positive": 0.2299,
+      "share_both_negative": 0.0529,
+      "share_within_deadband": 0.0897
+    },
+    "2->1": {
+      "label": "vegetation -> bare",
+      "n": 92,
+      "dNDVI_dry_mean": -0.0161,
+      "dNDVI_dry_median": -0.01,
+      "dNDVI_wet_mean": -0.0146,
+      "dBSI_dry_mean": 0.0072,
+      "share_both_positive": 0.0326,
+      "share_both_negative": 0.1957,
+      "share_within_deadband": 0.1087
+    },
+    "2->2": {
+      "label": "vegetation stable",
+      "n": 1655,
+      "dNDVI_dry_mean": 0.006,
+      "dNDVI_dry_median": 0.0039,
+      "dNDVI_wet_mean": 0.0185,
+      "dBSI_dry_mean": 0.0046,
+      "share_both_positive": 0.1891,
+      "share_both_negative": 0.1124,
+      "share_within_deadband": 0.0719
+    },
+    "3->3": {
+      "label": "built stable",
+      "n": 233,
+      "dNDVI_dry_mean": 0.0058,
+      "dNDVI_dry_median": 0.0059,
+      "dNDVI_wet_mean": 0.0036,
+      "dBSI_dry_mean": 0.0001,
+      "share_both_positive": 0.1288,
+      "share_both_negative": 0.0558,
+      "share_within_deadband": 0.2275
+    },
+    "4->4": {
+      "label": "water stable",
+      "n": 107,
+      "dNDVI_dry_mean": -0.025,
+      "dNDVI_dry_median": -0.064,
+      "dNDVI_wet_mean": -0.0434,
+      "dBSI_dry_mean": 0.0295,
+      "share_both_positive": 0.1402,
+      "share_both_negative": 0.4766,
+      "share_within_deadband": 0.0
+    }
+  },
+  "bare_to_vegetation_verdict": {
+    "expected_for_real_transition": "both seasonal NDVI up, BSI down",
+    "observed": "dry +0.016, wet +0.050, BSI -0.003",
+    "supports_spectral_change": true
+  },
+  "n_points": 3079,
+  "note": "If a reference transition is accompanied by no spectral change, the transition belongs to the label product, not to the landscape. Reported as evidence, not as proof: two dates cannot establish a trajectory in either direction."
+}

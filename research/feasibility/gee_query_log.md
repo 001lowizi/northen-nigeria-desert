@@ -482,3 +482,43 @@ A first version cached its result under the year alone, so changing the grid sil
 | `research/analysis/seasonal_composite_metadata.md` | the consolidated metadata document |
 | `research/analysis/phase03_results_report.md` | the Phase 03 results report |
 
+
+## Phase 04 - four classes, probability sampling, change and water
+
+Phase 04 reused the Phase 03 caches wherever possible and limited new Earth Engine work to the four-class validation, the probability sample, the strict-mask test, the condition-change composites and the drainage/water layers.
+
+## 40 / 46 / 47 - Does collapsing the seven classes work? (`40_fourclass_cv.py`, `46_aggregation.py`, `47_sub4_cv.py`)
+
+The Phase 03 sample rows are re-used; no new sampling. Three scores are compared on the same blocked folds: the 7-class model scored as 7 classes, the same predictions collapsed through `SEVEN_TO4`, and a RF retrained on 4 classes. The collapse raises OA from 0.626/0.625 to 0.801/0.818. Retraining does not beat it (0.787/0.812 at 400/class; 0.821/0.822 subtype-balanced, at the cost of bare recall falling to 0.50-0.54). Decision: the mapped product is the collapsed 7-class model. `t_aggregation.md`.
+
+## 41 - Four-class maps (`41_fourclass_maps.py`)
+
+Areas and transitions are read from the Phase 03 `_classification_maps.json` and collapsed, then checked against a fresh 2020 per-state count (agreement 0.2 km2; local check 0.0). The 2025 Borno fresh reduction stalled for over 15 minutes and the cache was adopted; that is recorded in `_fourclass_maps.json`. Full-area tiles are three by two at 760 px, stitched locally, with a 532 px fallback upsampled NEAREST and recorded in `tiles_resampled`. Decode quality: 0.012 % off-palette (2020), 0.0 % (2025).
+
+## 42 - Probability sample (`42_probability_sample.py`)
+
+Strata are state x map class (28), 110 points per stratum, seed 2024, reference read at 10 m. A single all-state `sampleRegions` at 10 m hung for over 10 minutes; the sample is drawn **state by state**, so a stall costs one state. 3,079 points survive in each year; zero fall within 100 m of a training point. The 2025 Borno state read was the slow one and completed on a later attempt. A first version printed overall accuracy as an area because the weighted correct count was not divided by A; the estimator was corrected before the stored estimates were finalised.
+
+## 44 / 44b / 44c - Harmattan (`44_harmattan.py`, `44b_aerosol.py`, `44c_union_zonal.py`)
+
+Only dry2020 and dry2025 are rebuilt, at cs_cdf 0.80 as well as the adopted 0.60. A first pass reduced the study-area row over the bounding rectangle; 44c recomputed it over the seven-state union and kept the rectangle row as `bbox_mean`. After the correction the values match the Phase 03 cache exactly (0.2444 / 0.2512 NDVI). 44b reads Sentinel-5P AER_AI for the two windows and for November-February.
+
+## 48 / 48b - Condition change (`48_condition_change.py`, `48b_union_zonal.py`)
+
+Four whole-area change images (dry/wet NDVI/EVI) and a +/-0.02 persistence screen. Whole-area 1200 px renders sat on the server for over 15 minutes; the renderer now uses six 760 px tiles with explicit `urlopen(timeout=240)`. The persistence tiles timed out on every attempt and the numeric screen was completed without them. The first study-area means were over the bounding rectangle; 48b recomputed them over the state union (dry NDVI +0.0019 -> +0.0068, wet +0.0168 -> +0.0352) and kept `bbox_mean`.
+
+## 49 - Drainage and water (`49_drainage_water.py`)
+
+`WWF/HydroRIVERS/HYDRO_RIVERS_v10` is not resolvable in this project (`Collection.loadTable: asset not found`). The same reach network is served as `WWF/HydroSHEDS/v1/FreeFlowingRivers` and is used instead; 24,233 features. JRC GSW occurrence is reduced as area fractions at 250 m. The base map was re-rendered at 1600 px with minor channels in light grey and major channels in red after the first version was too noisy to read.
+
+## 45 / 50 / 51 / 52 - Local products (0 EE calls)
+
+`45_change_assessment.py` combines the design-based areas, transitions, rainfall context and 25 km hotspot blocks; the first hotspot pass counted pixels outside the states and was corrected with a raster state mask. `50_figures.py` and `51_tables.py` are local. `52_transition_evidence.py` reads NDVI/BSI at the 3,079 probability points from the Phase 03 composites; the first version rebuilt the composite for every group and was changed to cache the four composites.
+
+## What was deliberately NOT done in Phase 04
+
+- No wall-to-wall 10 m export; the probability sample is point-referenced at 10 m.
+- No reflectance-based dust screen (it would delete bare ground).
+- No regeneration of all twelve Phase 03 composites.
+- No independent ground reference: every accuracy and area number is agreement with Dynamic World.
+- No manuscript.

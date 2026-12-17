@@ -1,0 +1,246 @@
+{
+  "query": "48_condition_change",
+  "method": {
+    "index_source": "per-window median composite (Phase 03 method, cs_cdf >= 0.60)",
+    "windows": {
+      "dry": "1 Nov - 28/29 Feb",
+      "wet": "1 Jun - 30 Sep"
+    },
+    "dead_band_ndvi": 0.02,
+    "change": "2025 minus 2020",
+    "thumbnail_px": 760,
+    "payload_version": 2,
+    "study_area_population": "union of the seven GAUL 2025 states (query 48b); the earlier bounding-rectangle mean is kept as bbox_mean"
+  },
+  "windows": {},
+  "change": {
+    "dry_NDVI": {
+      "thumb": true,
+      "seconds": 985.5
+    },
+    "dry_EVI": {
+      "thumb": true,
+      "seconds": 324.5
+    },
+    "wet_NDVI": {
+      "thumb": true,
+      "seconds": 381.3
+    },
+    "wet_EVI": {
+      "thumb": true,
+      "seconds": 743.5
+    }
+  },
+  "zonal": {
+    "dry_NDVI": {
+      "STUDY_AREA": 0.0068,
+      "Sokoto": 0.0268,
+      "Kebbi": 0.0018,
+      "Zamfara": 0.0234,
+      "Katsina": 0.01,
+      "Jigawa": -0.0183,
+      "Yobe": 0.0038,
+      "Borno": 0.0015,
+      "bbox_mean": 0.0019
+    },
+    "dry_EVI": {
+      "STUDY_AREA": -0.0008,
+      "Sokoto": 0.0078,
+      "Kebbi": -0.0035,
+      "Zamfara": 0.0015,
+      "Katsina": 0.0006,
+      "Jigawa": -0.0157,
+      "Yobe": -0.0003,
+      "Borno": -0.0001,
+      "bbox_mean": -0.0021
+    },
+    "wet_NDVI": {
+      "STUDY_AREA": 0.0352,
+      "Sokoto": 0.0196,
+      "Kebbi": -0.0379,
+      "Zamfara": 0.0399,
+      "Katsina": 0.0334,
+      "Jigawa": 0.024,
+      "Yobe": 0.0581,
+      "Borno": 0.0662,
+      "bbox_mean": 0.0168
+    },
+    "wet_EVI": {
+      "STUDY_AREA": 0.0127,
+      "Sokoto": 0.0055,
+      "Kebbi": -0.0393,
+      "Zamfara": 0.0121,
+      "Katsina": 0.019,
+      "Jigawa": 0.0113,
+      "Yobe": 0.0357,
+      "Borno": 0.0261,
+      "bbox_mean": 0.0007
+    }
+  },
+  "thumbnails": {},
+  "_call_log": [
+    {
+      "op": "union mean dry_NDVI",
+      "value": 0.0068,
+      "seconds": 25.2
+    },
+    {
+      "op": "union mean dry_EVI",
+      "value": -0.0008,
+      "seconds": 9.0
+    },
+    {
+      "op": "union mean wet_NDVI",
+      "value": 0.0352,
+      "seconds": 31.0
+    },
+    {
+      "op": "union mean wet_EVI",
+      "value": 0.0127,
+      "seconds": 35.1
+    },
+    {
+      "op": "persistence histogram STUDY_AREA_union",
+      "value": {
+        "decline in both seasons": 0.0758,
+        "mixed or within dead band": 0.7195,
+        "increase in both seasons": 0.2047
+      },
+      "seconds": 22.5
+    },
+    {
+      "op": "persistence histogram Sokoto",
+      "value": {
+        "decline in both seasons": 0.0528,
+        "mixed or within dead band": 0.6229,
+        "increase in both seasons": 0.3243
+      },
+      "seconds": 10.5
+    },
+    {
+      "op": "persistence histogram Kebbi",
+      "value": {
+        "decline in both seasons": 0.1707,
+        "mixed or within dead band": 0.7214,
+        "increase in both seasons": 0.108
+      },
+      "seconds": 37.8
+    },
+    {
+      "op": "persistence histogram Zamfara",
+      "value": {
+        "decline in both seasons": 0.0584,
+        "mixed or within dead band": 0.6037,
+        "increase in both seasons": 0.3379
+      },
+      "seconds": 15.1
+    },
+    {
+      "op": "persistence histogram Katsina",
+      "value": {
+        "decline in both seasons": 0.0507,
+        "mixed or within dead band": 0.7366,
+        "increase in both seasons": 0.2126
+      },
+      "seconds": 7.1
+    },
+    {
+      "op": "persistence histogram Jigawa",
+      "value": {
+        "decline in both seasons": 0.1282,
+        "mixed or within dead band": 0.8423,
+        "increase in both seasons": 0.0295
+      },
+      "seconds": 25.2
+    },
+    {
+      "op": "persistence histogram Yobe",
+      "value": {
+        "decline in both seasons": 0.0209,
+        "mixed or within dead band": 0.8316,
+        "increase in both seasons": 0.1475
+      },
+      "seconds": 14.1
+    },
+    {
+      "op": "persistence histogram Borno",
+      "value": {
+        "decline in both seasons": 0.0722,
+        "mixed or within dead band": 0.7007,
+        "increase in both seasons": 0.2271
+      },
+      "seconds": 10.8
+    },
+    {
+      "op": "persistence histogram bbox_mean",
+      "value": {
+        "decline in both seasons": 0.0,
+        "mixed or within dead band": 0.0,
+        "increase in both seasons": 0.0
+      },
+      "seconds": 28.7
+    }
+  ],
+  "persistence": {
+    "dead_band": 0.02,
+    "fractions": {
+      "STUDY_AREA_union": {
+        "decline in both seasons": 0.0758,
+        "mixed or within dead band": 0.7195,
+        "increase in both seasons": 0.2047
+      },
+      "Sokoto": {
+        "decline in both seasons": 0.0528,
+        "mixed or within dead band": 0.6229,
+        "increase in both seasons": 0.3243
+      },
+      "Kebbi": {
+        "decline in both seasons": 0.1707,
+        "mixed or within dead band": 0.7214,
+        "increase in both seasons": 0.108
+      },
+      "Zamfara": {
+        "decline in both seasons": 0.0584,
+        "mixed or within dead band": 0.6037,
+        "increase in both seasons": 0.3379
+      },
+      "Katsina": {
+        "decline in both seasons": 0.0507,
+        "mixed or within dead band": 0.7366,
+        "increase in both seasons": 0.2126
+      },
+      "Jigawa": {
+        "decline in both seasons": 0.1282,
+        "mixed or within dead band": 0.8423,
+        "increase in both seasons": 0.0295
+      },
+      "Yobe": {
+        "decline in both seasons": 0.0209,
+        "mixed or within dead band": 0.8316,
+        "increase in both seasons": 0.1475
+      },
+      "Borno": {
+        "decline in both seasons": 0.0722,
+        "mixed or within dead band": 0.7007,
+        "increase in both seasons": 0.2271
+      }
+    },
+    "populations": {
+      "STUDY_AREA_union": "union of the seven GAUL states",
+      "states": "each GAUL state"
+    },
+    "map_omitted": "the 760 px persistence tile render timed out on every tile; the numeric screen is complete and the change maps carry the spatial pattern"
+  },
+  "index_agreement": {
+    "dry": {
+      "ndvi_change": 0.0068,
+      "evi_change": -0.0008,
+      "same_sign": false
+    },
+    "wet": {
+      "ndvi_change": 0.0352,
+      "evi_change": 0.0127,
+      "same_sign": true
+    }
+  }
+}

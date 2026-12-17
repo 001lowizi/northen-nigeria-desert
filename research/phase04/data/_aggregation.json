@@ -1,0 +1,630 @@
+{
+  "query": "46_aggregation",
+  "years": {
+    "2020": {
+      "n_test": 1750,
+      "seven_class": {
+        "n": 1750,
+        "overall_accuracy": 0.6257,
+        "kappa": 0.5633,
+        "per_class": {
+          "dense_woody": {
+            "n_ref": 250,
+            "n_pred": 289,
+            "precision": 0.6194,
+            "recall": 0.716,
+            "f1": 0.6642
+          },
+          "open_woody": {
+            "n_ref": 250,
+            "n_pred": 274,
+            "precision": 0.365,
+            "recall": 0.4,
+            "f1": 0.3817
+          },
+          "grassland": {
+            "n_ref": 250,
+            "n_pred": 243,
+            "precision": 0.7202,
+            "recall": 0.7,
+            "f1": 0.7099
+          },
+          "cropland": {
+            "n_ref": 250,
+            "n_pred": 209,
+            "precision": 0.3828,
+            "recall": 0.32,
+            "f1": 0.3486
+          },
+          "bare": {
+            "n_ref": 250,
+            "n_pred": 257,
+            "precision": 0.5798,
+            "recall": 0.596,
+            "f1": 0.5878
+          },
+          "built": {
+            "n_ref": 250,
+            "n_pred": 251,
+            "precision": 0.9243,
+            "recall": 0.928,
+            "f1": 0.9261
+          },
+          "water_wetland": {
+            "n_ref": 250,
+            "n_pred": 227,
+            "precision": 0.793,
+            "recall": 0.72,
+            "f1": 0.7547
+          }
+        },
+        "matrix": [
+          [
+            179,
+            29,
+            27,
+            3,
+            2,
+            1,
+            9
+          ],
+          [
+            44,
+            100,
+            1,
+            53,
+            39,
+            11,
+            2
+          ],
+          [
+            25,
+            8,
+            175,
+            16,
+            2,
+            0,
+            24
+          ],
+          [
+            15,
+            79,
+            6,
+            80,
+            62,
+            4,
+            4
+          ],
+          [
+            3,
+            41,
+            0,
+            48,
+            149,
+            3,
+            6
+          ],
+          [
+            3,
+            9,
+            0,
+            3,
+            1,
+            232,
+            2
+          ],
+          [
+            20,
+            8,
+            34,
+            6,
+            2,
+            0,
+            180
+          ]
+        ]
+      },
+      "collapsed_four": {
+        "n": 1750,
+        "overall_accuracy": 0.8006,
+        "kappa": 0.6723,
+        "per_class": {
+          "bare": {
+            "n_ref": 250,
+            "n_pred": 257,
+            "precision": 0.5798,
+            "recall": 0.596,
+            "f1": 0.5878
+          },
+          "vegetation": {
+            "n_ref": 1000,
+            "n_pred": 1015,
+            "precision": 0.8276,
+            "recall": 0.84,
+            "f1": 0.8337
+          },
+          "built": {
+            "n_ref": 250,
+            "n_pred": 251,
+            "precision": 0.9243,
+            "recall": 0.928,
+            "f1": 0.9261
+          },
+          "water": {
+            "n_ref": 250,
+            "n_pred": 227,
+            "precision": 0.793,
+            "recall": 0.72,
+            "f1": 0.7547
+          }
+        },
+        "matrix": [
+          [
+            149,
+            92,
+            3,
+            6
+          ],
+          [
+            105,
+            840,
+            16,
+            39
+          ],
+          [
+            1,
+            15,
+            232,
+            2
+          ],
+          [
+            2,
+            68,
+            0,
+            180
+          ]
+        ]
+      },
+      "retrained_four": {
+        "n": 1600,
+        "overall_accuracy": 0.7875,
+        "kappa": 0.7167,
+        "per_class": {
+          "bare": {
+            "n_ref": 400,
+            "n_pred": 476,
+            "precision": 0.6408,
+            "recall": 0.7625,
+            "f1": 0.6963
+          },
+          "vegetation": {
+            "n_ref": 400,
+            "n_pred": 355,
+            "precision": 0.6394,
+            "recall": 0.5675,
+            "f1": 0.6013
+          },
+          "built": {
+            "n_ref": 400,
+            "n_pred": 388,
+            "precision": 0.9485,
+            "recall": 0.92,
+            "f1": 0.934
+          },
+          "water": {
+            "n_ref": 400,
+            "n_pred": 381,
+            "precision": 0.9449,
+            "recall": 0.9,
+            "f1": 0.9219
+          }
+        },
+        "matrix": [
+          [
+            305,
+            85,
+            5,
+            5
+          ],
+          [
+            144,
+            227,
+            14,
+            15
+          ],
+          [
+            13,
+            18,
+            368,
+            1
+          ],
+          [
+            14,
+            25,
+            1,
+            360
+          ]
+        ]
+      },
+      "retrained_four_subtype": {
+        "n": 1750,
+        "overall_accuracy": 0.812,
+        "kappa": 0.6805,
+        "per_class": {
+          "bare": {
+            "n_ref": 250,
+            "n_pred": 209,
+            "precision": 0.6459,
+            "recall": 0.54,
+            "f1": 0.5882
+          },
+          "vegetation": {
+            "n_ref": 1000,
+            "n_pred": 1097,
+            "precision": 0.8122,
+            "recall": 0.891,
+            "f1": 0.8498
+          },
+          "built": {
+            "n_ref": 250,
+            "n_pred": 247,
+            "precision": 0.9231,
+            "recall": 0.912,
+            "f1": 0.9175
+          },
+          "water": {
+            "n_ref": 250,
+            "n_pred": 197,
+            "precision": 0.8477,
+            "recall": 0.668,
+            "f1": 0.7472
+          }
+        },
+        "matrix": [
+          [
+            135,
+            107,
+            3,
+            5
+          ],
+          [
+            70,
+            891,
+            16,
+            23
+          ],
+          [
+            0,
+            20,
+            228,
+            2
+          ],
+          [
+            4,
+            79,
+            0,
+            167
+          ]
+        ]
+      },
+      "gain_from_collapse_only": 0.1749,
+      "gain_from_retrain_over_collapse": -0.0131,
+      "gain_from_subtype_retrain_over_collapse": 0.0114
+    },
+    "2025": {
+      "n_test": 1750,
+      "seven_class": {
+        "n": 1750,
+        "overall_accuracy": 0.6251,
+        "kappa": 0.5627,
+        "per_class": {
+          "dense_woody": {
+            "n_ref": 250,
+            "n_pred": 310,
+            "precision": 0.6258,
+            "recall": 0.776,
+            "f1": 0.6929
+          },
+          "open_woody": {
+            "n_ref": 250,
+            "n_pred": 304,
+            "precision": 0.3224,
+            "recall": 0.392,
+            "f1": 0.3538
+          },
+          "grassland": {
+            "n_ref": 250,
+            "n_pred": 214,
+            "precision": 0.7196,
+            "recall": 0.616,
+            "f1": 0.6638
+          },
+          "cropland": {
+            "n_ref": 250,
+            "n_pred": 202,
+            "precision": 0.401,
+            "recall": 0.324,
+            "f1": 0.3584
+          },
+          "bare": {
+            "n_ref": 250,
+            "n_pred": 228,
+            "precision": 0.6228,
+            "recall": 0.568,
+            "f1": 0.5941
+          },
+          "built": {
+            "n_ref": 250,
+            "n_pred": 250,
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9
+          },
+          "water_wetland": {
+            "n_ref": 250,
+            "n_pred": 242,
+            "precision": 0.8264,
+            "recall": 0.8,
+            "f1": 0.813
+          }
+        },
+        "matrix": [
+          [
+            194,
+            26,
+            24,
+            5,
+            0,
+            0,
+            1
+          ],
+          [
+            44,
+            98,
+            3,
+            52,
+            37,
+            14,
+            2
+          ],
+          [
+            45,
+            16,
+            154,
+            12,
+            1,
+            1,
+            21
+          ],
+          [
+            19,
+            86,
+            6,
+            81,
+            44,
+            5,
+            9
+          ],
+          [
+            0,
+            55,
+            0,
+            43,
+            142,
+            5,
+            5
+          ],
+          [
+            1,
+            13,
+            1,
+            4,
+            2,
+            225,
+            4
+          ],
+          [
+            7,
+            10,
+            26,
+            5,
+            2,
+            0,
+            200
+          ]
+        ]
+      },
+      "collapsed_four": {
+        "n": 1750,
+        "overall_accuracy": 0.8183,
+        "kappa": 0.6996,
+        "per_class": {
+          "bare": {
+            "n_ref": 250,
+            "n_pred": 228,
+            "precision": 0.6228,
+            "recall": 0.568,
+            "f1": 0.5941
+          },
+          "vegetation": {
+            "n_ref": 1000,
+            "n_pred": 1030,
+            "precision": 0.8398,
+            "recall": 0.865,
+            "f1": 0.8522
+          },
+          "built": {
+            "n_ref": 250,
+            "n_pred": 250,
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9
+          },
+          "water": {
+            "n_ref": 250,
+            "n_pred": 242,
+            "precision": 0.8264,
+            "recall": 0.8,
+            "f1": 0.813
+          }
+        },
+        "matrix": [
+          [
+            142,
+            98,
+            5,
+            5
+          ],
+          [
+            82,
+            865,
+            20,
+            33
+          ],
+          [
+            2,
+            19,
+            225,
+            4
+          ],
+          [
+            2,
+            48,
+            0,
+            200
+          ]
+        ]
+      },
+      "retrained_four": {
+        "n": 1600,
+        "overall_accuracy": 0.8206,
+        "kappa": 0.7608,
+        "per_class": {
+          "bare": {
+            "n_ref": 400,
+            "n_pred": 456,
+            "precision": 0.693,
+            "recall": 0.79,
+            "f1": 0.7383
+          },
+          "vegetation": {
+            "n_ref": 400,
+            "n_pred": 373,
+            "precision": 0.7078,
+            "recall": 0.66,
+            "f1": 0.6831
+          },
+          "built": {
+            "n_ref": 400,
+            "n_pred": 387,
+            "precision": 0.9432,
+            "recall": 0.9125,
+            "f1": 0.9276
+          },
+          "water": {
+            "n_ref": 400,
+            "n_pred": 384,
+            "precision": 0.9583,
+            "recall": 0.92,
+            "f1": 0.9388
+          }
+        },
+        "matrix": [
+          [
+            316,
+            74,
+            5,
+            5
+          ],
+          [
+            112,
+            264,
+            16,
+            8
+          ],
+          [
+            19,
+            13,
+            365,
+            3
+          ],
+          [
+            9,
+            22,
+            1,
+            368
+          ]
+        ]
+      },
+      "retrained_four_subtype": {
+        "n": 1750,
+        "overall_accuracy": 0.8223,
+        "kappa": 0.698,
+        "per_class": {
+          "bare": {
+            "n_ref": 250,
+            "n_pred": 189,
+            "precision": 0.6667,
+            "recall": 0.504,
+            "f1": 0.574
+          },
+          "vegetation": {
+            "n_ref": 1000,
+            "n_pred": 1097,
+            "precision": 0.8213,
+            "recall": 0.901,
+            "f1": 0.8593
+          },
+          "built": {
+            "n_ref": 250,
+            "n_pred": 240,
+            "precision": 0.9125,
+            "recall": 0.876,
+            "f1": 0.8939
+          },
+          "water": {
+            "n_ref": 250,
+            "n_pred": 224,
+            "precision": 0.8616,
+            "recall": 0.772,
+            "f1": 0.8143
+          }
+        },
+        "matrix": [
+          [
+            126,
+            116,
+            3,
+            5
+          ],
+          [
+            59,
+            901,
+            18,
+            22
+          ],
+          [
+            2,
+            25,
+            219,
+            4
+          ],
+          [
+            2,
+            55,
+            0,
+            193
+          ]
+        ]
+      },
+      "gain_from_collapse_only": 0.1932,
+      "gain_from_retrain_over_collapse": 0.0023,
+      "gain_from_subtype_retrain_over_collapse": 0.004
+    }
+  },
+  "_note": [
+    "rows = reference, columns = prediction",
+    "per-class precision is the user's accuracy, recall the producer's",
+    "all comparisons use the same spatially blocked 5-fold splits"
+  ]
+}
