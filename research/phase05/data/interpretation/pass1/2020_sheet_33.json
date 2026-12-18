@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0291", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR uniform grey-green vegetation; wet S2 dark green at cross"},
+  {"sample_id": "2020_0292", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR cultivated fields and crop rows at cross; wet S2 mixed"},
+  {"sample_id": "2020_0293", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR grey-green grass and scattered shrubs; wet S2 olive-brown"},
+  {"sample_id": "2020_0294", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare soil between shrubs; wet S2 orange-tan"},
+  {"sample_id": "2020_0295", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dense green vegetation; wet S2 adjacent orange and dark green"},
+  {"sample_id": "2020_0296", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR patchwork of cultivated fields; wet S2 olive-green at cross"},
+  {"sample_id": "2020_0297", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR uniform grey-green grass or shrub cover; wet S2 mottled"},
+  {"sample_id": "2020_0298", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale sand or mud bar beside dark water; wet S2 tan-olive"},
+  {"sample_id": "2020_0299", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense urban roofs and roads at cross; wet S2 built texture"}
+]

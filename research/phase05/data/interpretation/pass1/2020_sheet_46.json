@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0408",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR tan fallow field; wet S2 brown at cross"
+  },
+  {
+    "sample_id": "2020_0409",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "dense dark green canopy in HR and S2"
+  },
+  {
+    "sample_id": "2020_0410",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pink bare soil, sparse shrubs; S2 green-brown mottled"
+  },
+  {
+    "sample_id": "2020_0411",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR green field and trees; wet S2 mixed tan-green"
+  },
+  {
+    "sample_id": "2020_0412",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "cross on bare ground; roofs nearby but not at point"
+  },
+  {
+    "sample_id": "2020_0413",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR bare soil at cross amid compounds and trees"
+  },
+  {
+    "sample_id": "2020_0414",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR planted field rows; wet S2 greenish at cross"
+  },
+  {
+    "sample_id": "2020_0415",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-brown bare field; wet S2 tan at cross"
+  },
+  {
+    "sample_id": "2020_0416",
+    "class": 4,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "wet S2 dark smooth water at cross; HR pale mudflat"
+  }
+]

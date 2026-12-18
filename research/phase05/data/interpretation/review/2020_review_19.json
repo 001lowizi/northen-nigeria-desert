@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2020_0312",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR rippled bare sand; wet S2 and Landsat tan-orange, no vegetation"
+  },
+  {
+    "sample_id": "2020_0360",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale fallow field amid green plots; wet S2 and Landsat tan at cross"
+  },
+  {
+    "sample_id": "2020_0382",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR uniform rippled sand; wet S2 tan; Landsat bright sandy yellow"
+  },
+  {
+    "sample_id": "2020_0398",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR mottled grass and shrubs; wet S2 green patch at cross"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0298", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR parkland field with scattered trees; wet S2 orange-green edge"},
+  {"sample_id": "2025_0299", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark green marsh vegetation amid pale sand; wet S2 green edge"},
+  {"sample_id": "2025_0300", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dry fields with trees; wet S2 dark olive-green at cross"},
+  {"sample_id": "2025_0301", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense rooftops and sandy streets at cross; wet S2 built-up"},
+  {"sample_id": "2025_0302", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense urban roofs and street grid at cross; wet S2 town"},
+  {"sample_id": "2025_0303", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR dense dark green tree canopy at cross; wet S2 green"},
+  {"sample_id": "2025_0304", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR tan bare soil with sparse shrubs; wet S2 orange-tan at cross"},
+  {"sample_id": "2025_0305", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR grey-brown mottled sparse cover; wet S2 dark olive ambiguous"},
+  {"sample_id": "2025_0306", "class": 3, "confidence": "low", "uncertain": true, "evidence": "HR compound walls and road near cross; cross on open ground"}
+]

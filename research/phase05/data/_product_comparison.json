@@ -1,0 +1,1929 @@
+{
+  "query": "55_product_comparison",
+  "method": {
+    "sample": "Phase 04 probability sample, 3,079 points/year, 28 state x RF-map-class strata",
+    "weights": "Phase 04 N_hs/n_hs; weighted RF class areas equal the map counts",
+    "worldcover": {
+      "2020": "ESA/WorldCover/v100",
+      "2021": "ESA/WorldCover/v200",
+      "2025": "not available in Earth Engine"
+    },
+    "note": "agreement between products is not accuracy",
+    "bootstrap": 2000
+  },
+  "pairs": {
+    "RF_vs_DW": {
+      "2020": {
+        "weighted_agreement": 0.7256,
+        "unweighted_agreement": 0.4709,
+        "unweighted_kappa": 0.2945,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            39822.0,
+            35947.8,
+            0.0,
+            0.0
+          ],
+          [
+            27609.9,
+            155048.6,
+            654.1,
+            0.0
+          ],
+          [
+            879.8,
+            3278.9,
+            2405.7,
+            0.0
+          ],
+          [
+            1209.3,
+            5718.8,
+            4.5,
+            1800.1
+          ]
+        ],
+        "count_matrix": [
+          [
+            368,
+            402,
+            0,
+            0
+          ],
+          [
+            129,
+            639,
+            2,
+            0
+          ],
+          [
+            108,
+            378,
+            284,
+            0
+          ],
+          [
+            120,
+            488,
+            2,
+            159
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 75769.8,
+            "area_f2_km2": 69521.0,
+            "area_both_km2": 39822.0,
+            "f1_recall_vs_f2": 0.5256,
+            "f2_recall_vs_f1": 0.5728,
+            "point_count_f1": 770,
+            "point_count_f2": 725,
+            "point_agree": 368
+          },
+          "2": {
+            "area_f1_km2": 183312.6,
+            "area_f2_km2": 199994.2,
+            "area_both_km2": 155048.6,
+            "f1_recall_vs_f2": 0.8458,
+            "f2_recall_vs_f1": 0.7753,
+            "point_count_f1": 770,
+            "point_count_f2": 1907,
+            "point_agree": 639
+          },
+          "3": {
+            "area_f1_km2": 6564.5,
+            "area_f2_km2": 3064.3,
+            "area_both_km2": 2405.7,
+            "f1_recall_vs_f2": 0.3665,
+            "f2_recall_vs_f1": 0.7851,
+            "point_count_f1": 770,
+            "point_count_f2": 288,
+            "point_agree": 284
+          },
+          "4": {
+            "area_f1_km2": 8732.7,
+            "area_f2_km2": 1800.1,
+            "area_both_km2": 1800.1,
+            "f1_recall_vs_f2": 0.2061,
+            "f2_recall_vs_f1": 1.0,
+            "point_count_f1": 769,
+            "point_count_f2": 159,
+            "point_agree": 159
+          }
+        },
+        "agreement_ci": [
+          0.7033,
+          0.7461
+        ],
+        "area_ci": {
+          "A": {
+            "1": [
+              75769.8,
+              75769.8
+            ],
+            "2": [
+              183312.6,
+              183312.6
+            ],
+            "3": [
+              6564.5,
+              6564.5
+            ],
+            "4": [
+              8732.7,
+              8732.7
+            ]
+          },
+          "B": {
+            "1": [
+              63556.4,
+              75287.8
+            ],
+            "2": [
+              194061.9,
+              206039.3
+            ],
+            "3": [
+              2305.0,
+              4276.0
+            ],
+            "4": [
+              1524.4,
+              2093.8
+            ]
+          }
+        }
+      },
+      "2025": {
+        "weighted_agreement": 0.8439,
+        "unweighted_agreement": 0.4855,
+        "unweighted_kappa": 0.314,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            21356.2,
+            17531.8,
+            68.9,
+            9.8
+          ],
+          [
+            12001.0,
+            205292.4,
+            727.2,
+            0.0
+          ],
+          [
+            583.9,
+            4404.6,
+            2565.3,
+            9.0
+          ],
+          [
+            596.0,
+            6833.2,
+            69.1,
+            2332.4
+          ]
+        ],
+        "count_matrix": [
+          [
+            355,
+            411,
+            3,
+            1
+          ],
+          [
+            49,
+            719,
+            2,
+            0
+          ],
+          [
+            59,
+            437,
+            273,
+            1
+          ],
+          [
+            61,
+            554,
+            6,
+            148
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 38966.7,
+            "area_f2_km2": 34537.0,
+            "area_both_km2": 21356.2,
+            "f1_recall_vs_f2": 0.5481,
+            "f2_recall_vs_f1": 0.6184,
+            "point_count_f1": 770,
+            "point_count_f2": 524,
+            "point_agree": 355
+          },
+          "2": {
+            "area_f1_km2": 218020.6,
+            "area_f2_km2": 234062.0,
+            "area_both_km2": 205292.4,
+            "f1_recall_vs_f2": 0.9416,
+            "f2_recall_vs_f1": 0.8771,
+            "point_count_f1": 770,
+            "point_count_f2": 2121,
+            "point_agree": 719
+          },
+          "3": {
+            "area_f1_km2": 7562.7,
+            "area_f2_km2": 3430.6,
+            "area_both_km2": 2565.3,
+            "f1_recall_vs_f2": 0.3392,
+            "f2_recall_vs_f1": 0.7478,
+            "point_count_f1": 770,
+            "point_count_f2": 284,
+            "point_agree": 273
+          },
+          "4": {
+            "area_f1_km2": 9830.7,
+            "area_f2_km2": 2351.2,
+            "area_both_km2": 2332.4,
+            "f1_recall_vs_f2": 0.2373,
+            "f2_recall_vs_f1": 0.992,
+            "point_count_f1": 769,
+            "point_count_f2": 150,
+            "point_agree": 148
+          }
+        },
+        "agreement_ci": [
+          0.8293,
+          0.8579
+        ],
+        "area_ci": {
+          "A": {
+            "1": [
+              38966.7,
+              38966.7
+            ],
+            "2": [
+              218020.6,
+              218020.6
+            ],
+            "3": [
+              7562.7,
+              7562.7
+            ],
+            "4": [
+              9830.7,
+              9830.7
+            ]
+          },
+          "B": {
+            "1": [
+              30875.9,
+              38386.9
+            ],
+            "2": [
+              230110.5,
+              237852.3
+            ],
+            "3": [
+              2577.2,
+              4837.7
+            ],
+            "4": [
+              2005.3,
+              2703.3
+            ]
+          }
+        }
+      }
+    },
+    "RF_vs_WC": {
+      "2020": {
+        "weighted_agreement": 0.6798,
+        "unweighted_agreement": 0.3599,
+        "unweighted_kappa": 0.1464,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            1638.1,
+            74009.7,
+            122.0,
+            0.0
+          ],
+          [
+            797.9,
+            181987.7,
+            527.0,
+            0.0
+          ],
+          [
+            318.0,
+            4384.0,
+            1862.6,
+            0.0
+          ],
+          [
+            291.5,
+            7393.8,
+            10.4,
+            1037.0
+          ]
+        ],
+        "count_matrix": [
+          [
+            16,
+            752,
+            2,
+            0
+          ],
+          [
+            4,
+            765,
+            1,
+            0
+          ],
+          [
+            39,
+            511,
+            220,
+            0
+          ],
+          [
+            37,
+            621,
+            4,
+            107
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 75769.8,
+            "area_f2_km2": 3045.4,
+            "area_both_km2": 1638.1,
+            "f1_recall_vs_f2": 0.0216,
+            "f2_recall_vs_f1": 0.5379,
+            "point_count_f1": 770,
+            "point_count_f2": 96,
+            "point_agree": 16
+          },
+          "2": {
+            "area_f1_km2": 183312.6,
+            "area_f2_km2": 267775.2,
+            "area_both_km2": 181987.7,
+            "f1_recall_vs_f2": 0.9928,
+            "f2_recall_vs_f1": 0.6796,
+            "point_count_f1": 770,
+            "point_count_f2": 2649,
+            "point_agree": 765
+          },
+          "3": {
+            "area_f1_km2": 6564.5,
+            "area_f2_km2": 2522.0,
+            "area_both_km2": 1862.6,
+            "f1_recall_vs_f2": 0.2837,
+            "f2_recall_vs_f1": 0.7385,
+            "point_count_f1": 770,
+            "point_count_f2": 227,
+            "point_agree": 220
+          },
+          "4": {
+            "area_f1_km2": 8732.7,
+            "area_f2_km2": 1037.0,
+            "area_both_km2": 1037.0,
+            "f1_recall_vs_f2": 0.1188,
+            "f2_recall_vs_f1": 1.0,
+            "point_count_f1": 769,
+            "point_count_f2": 107,
+            "point_agree": 107
+          }
+        },
+        "agreement_ci": [
+          0.6733,
+          0.6855
+        ],
+        "area_ci": {
+          "A": {
+            "1": [
+              75769.8,
+              75769.8
+            ],
+            "2": [
+              183312.6,
+              183312.6
+            ],
+            "3": [
+              6564.5,
+              6564.5
+            ],
+            "4": [
+              8732.7,
+              8732.7
+            ]
+          },
+          "B": {
+            "1": [
+              1881.4,
+              4286.2
+            ],
+            "2": [
+              266108.0,
+              269298.4
+            ],
+            "3": [
+              1808.9,
+              3741.7
+            ],
+            "4": [
+              799.1,
+              1274.4
+            ]
+          }
+        }
+      },
+      "2025": {
+        "weighted_agreement": 0.8056,
+        "unweighted_agreement": 0.3563,
+        "unweighted_kappa": 0.1416,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            1114.2,
+            37803.1,
+            49.4,
+            0.0
+          ],
+          [
+            766.5,
+            216694.7,
+            559.4,
+            0.0
+          ],
+          [
+            59.4,
+            5544.0,
+            1959.4,
+            0.0
+          ],
+          [
+            211.4,
+            8337.0,
+            3.8,
+            1278.6
+          ]
+        ],
+        "count_matrix": [
+          [
+            32,
+            736,
+            2,
+            0
+          ],
+          [
+            3,
+            766,
+            1,
+            0
+          ],
+          [
+            5,
+            554,
+            211,
+            0
+          ],
+          [
+            25,
+            655,
+            1,
+            88
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 38966.7,
+            "area_f2_km2": 2151.5,
+            "area_both_km2": 1114.2,
+            "f1_recall_vs_f2": 0.0286,
+            "f2_recall_vs_f1": 0.5179,
+            "point_count_f1": 770,
+            "point_count_f2": 65,
+            "point_agree": 32
+          },
+          "2": {
+            "area_f1_km2": 218020.6,
+            "area_f2_km2": 268378.7,
+            "area_both_km2": 216694.7,
+            "f1_recall_vs_f2": 0.9939,
+            "f2_recall_vs_f1": 0.8074,
+            "point_count_f1": 770,
+            "point_count_f2": 2711,
+            "point_agree": 766
+          },
+          "3": {
+            "area_f1_km2": 7562.7,
+            "area_f2_km2": 2572.0,
+            "area_both_km2": 1959.4,
+            "f1_recall_vs_f2": 0.2591,
+            "f2_recall_vs_f1": 0.7618,
+            "point_count_f1": 770,
+            "point_count_f2": 215,
+            "point_agree": 211
+          },
+          "4": {
+            "area_f1_km2": 9830.7,
+            "area_f2_km2": 1278.6,
+            "area_both_km2": 1278.6,
+            "f1_recall_vs_f2": 0.1301,
+            "f2_recall_vs_f1": 1.0,
+            "point_count_f1": 769,
+            "point_count_f2": 88,
+            "point_agree": 88
+          }
+        },
+        "agreement_ci": [
+          0.7997,
+          0.8106
+        ],
+        "area_ci": {
+          "A": {
+            "1": [
+              38966.7,
+              38966.7
+            ],
+            "2": [
+              218020.6,
+              218020.6
+            ],
+            "3": [
+              7562.7,
+              7562.7
+            ],
+            "4": [
+              9830.7,
+              9830.7
+            ]
+          },
+          "B": {
+            "1": [
+              1204.8,
+              3215.7
+            ],
+            "2": [
+              266708.2,
+              269758.7
+            ],
+            "3": [
+              1836.1,
+              3931.1
+            ],
+            "4": [
+              1020.7,
+              1563.1
+            ]
+          }
+        }
+      }
+    },
+    "RF2020_vs_WC2021": {
+      "2020": {
+        "weighted_agreement": 0.685,
+        "unweighted_agreement": 0.3738,
+        "unweighted_kappa": 0.165,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            1881.2,
+            73817.6,
+            71.0,
+            0.0
+          ],
+          [
+            0.0,
+            182785.6,
+            527.0,
+            0.0
+          ],
+          [
+            52.1,
+            4448.6,
+            2063.8,
+            0.0
+          ],
+          [
+            155.6,
+            7356.8,
+            7.4,
+            1212.9
+          ]
+        ],
+        "count_matrix": [
+          [
+            19,
+            750,
+            1,
+            0
+          ],
+          [
+            0,
+            769,
+            1,
+            0
+          ],
+          [
+            5,
+            517,
+            248,
+            0
+          ],
+          [
+            25,
+            626,
+            3,
+            115
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 75769.8,
+            "area_f2_km2": 2088.9,
+            "area_both_km2": 1881.2,
+            "f1_recall_vs_f2": 0.0248,
+            "f2_recall_vs_f1": 0.9006,
+            "point_count_f1": 770,
+            "point_count_f2": 49,
+            "point_agree": 19
+          },
+          "2": {
+            "area_f1_km2": 183312.6,
+            "area_f2_km2": 268408.6,
+            "area_both_km2": 182785.6,
+            "f1_recall_vs_f2": 0.9971,
+            "f2_recall_vs_f1": 0.681,
+            "point_count_f1": 770,
+            "point_count_f2": 2662,
+            "point_agree": 769
+          },
+          "3": {
+            "area_f1_km2": 6564.5,
+            "area_f2_km2": 2669.2,
+            "area_both_km2": 2063.8,
+            "f1_recall_vs_f2": 0.3144,
+            "f2_recall_vs_f1": 0.7732,
+            "point_count_f1": 770,
+            "point_count_f2": 253,
+            "point_agree": 248
+          },
+          "4": {
+            "area_f1_km2": 8732.7,
+            "area_f2_km2": 1212.9,
+            "area_both_km2": 1212.9,
+            "f1_recall_vs_f2": 0.1389,
+            "f2_recall_vs_f1": 1.0,
+            "point_count_f1": 769,
+            "point_count_f2": 115,
+            "point_agree": 115
+          }
+        }
+      }
+    },
+    "RF2025_vs_WC2020": {
+      "2025": {
+        "weighted_agreement": 0.8036,
+        "unweighted_agreement": 0.3465,
+        "unweighted_kappa": 0.1286,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            1187.4,
+            37754.6,
+            24.7,
+            0.0
+          ],
+          [
+            841.6,
+            216438.1,
+            740.8,
+            0.0
+          ],
+          [
+            350.5,
+            5457.6,
+            1754.6,
+            0.0
+          ],
+          [
+            347.8,
+            8373.6,
+            3.8,
+            1105.5
+          ]
+        ],
+        "count_matrix": [
+          [
+            34,
+            735,
+            1,
+            0
+          ],
+          [
+            3,
+            765,
+            2,
+            0
+          ],
+          [
+            38,
+            546,
+            186,
+            0
+          ],
+          [
+            37,
+            649,
+            1,
+            82
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 38966.7,
+            "area_f2_km2": 2727.3,
+            "area_both_km2": 1187.4,
+            "f1_recall_vs_f2": 0.0305,
+            "f2_recall_vs_f1": 0.4354,
+            "point_count_f1": 770,
+            "point_count_f2": 112,
+            "point_agree": 34
+          },
+          "2": {
+            "area_f1_km2": 218020.6,
+            "area_f2_km2": 268023.9,
+            "area_both_km2": 216438.1,
+            "f1_recall_vs_f2": 0.9927,
+            "f2_recall_vs_f1": 0.8075,
+            "point_count_f1": 770,
+            "point_count_f2": 2695,
+            "point_agree": 765
+          },
+          "3": {
+            "area_f1_km2": 7562.7,
+            "area_f2_km2": 2523.9,
+            "area_both_km2": 1754.6,
+            "f1_recall_vs_f2": 0.232,
+            "f2_recall_vs_f1": 0.6952,
+            "point_count_f1": 770,
+            "point_count_f2": 190,
+            "point_agree": 186
+          },
+          "4": {
+            "area_f1_km2": 9830.7,
+            "area_f2_km2": 1105.5,
+            "area_both_km2": 1105.5,
+            "f1_recall_vs_f2": 0.1125,
+            "f2_recall_vs_f1": 1.0,
+            "point_count_f1": 769,
+            "point_count_f2": 82,
+            "point_agree": 82
+          }
+        }
+      }
+    },
+    "DW_vs_WC": {
+      "2020": {
+        "weighted_agreement": 0.7416,
+        "unweighted_agreement": 0.709,
+        "unweighted_kappa": 0.3549,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            1682.6,
+            67783.3,
+            40.3,
+            14.8
+          ],
+          [
+            1140.7,
+            198579.2,
+            274.3,
+            0.0
+          ],
+          [
+            127.0,
+            729.9,
+            2207.4,
+            0.0
+          ],
+          [
+            95.1,
+            682.8,
+            0.0,
+            1022.3
+          ]
+        ],
+        "count_matrix": [
+          [
+            32,
+            686,
+            4,
+            3
+          ],
+          [
+            39,
+            1846,
+            22,
+            0
+          ],
+          [
+            16,
+            71,
+            201,
+            0
+          ],
+          [
+            9,
+            46,
+            0,
+            104
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 69521.0,
+            "area_f2_km2": 3045.4,
+            "area_both_km2": 1682.6,
+            "f1_recall_vs_f2": 0.0242,
+            "f2_recall_vs_f1": 0.5525,
+            "point_count_f1": 725,
+            "point_count_f2": 96,
+            "point_agree": 32
+          },
+          "2": {
+            "area_f1_km2": 199994.2,
+            "area_f2_km2": 267775.2,
+            "area_both_km2": 198579.2,
+            "f1_recall_vs_f2": 0.9929,
+            "f2_recall_vs_f1": 0.7416,
+            "point_count_f1": 1907,
+            "point_count_f2": 2649,
+            "point_agree": 1846
+          },
+          "3": {
+            "area_f1_km2": 3064.3,
+            "area_f2_km2": 2522.0,
+            "area_both_km2": 2207.4,
+            "f1_recall_vs_f2": 0.7204,
+            "f2_recall_vs_f1": 0.8753,
+            "point_count_f1": 288,
+            "point_count_f2": 227,
+            "point_agree": 201
+          },
+          "4": {
+            "area_f1_km2": 1800.1,
+            "area_f2_km2": 1037.0,
+            "area_both_km2": 1022.3,
+            "f1_recall_vs_f2": 0.5679,
+            "f2_recall_vs_f1": 0.9858,
+            "point_count_f1": 159,
+            "point_count_f2": 107,
+            "point_agree": 104
+          }
+        }
+      },
+      "2025": {
+        "weighted_agreement": 0.8679,
+        "unweighted_agreement": 0.7847,
+        "unweighted_kappa": 0.4364,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            1338.8,
+            33153.0,
+            41.4,
+            3.8
+          ],
+          [
+            716.9,
+            233163.6,
+            175.6,
+            5.8
+          ],
+          [
+            17.1,
+            1058.5,
+            2354.9,
+            0.0
+          ],
+          [
+            78.7,
+            1003.5,
+            0.0,
+            1268.9
+          ]
+        ],
+        "count_matrix": [
+          [
+            47,
+            472,
+            4,
+            1
+          ],
+          [
+            10,
+            2091,
+            19,
+            1
+          ],
+          [
+            2,
+            90,
+            192,
+            0
+          ],
+          [
+            6,
+            58,
+            0,
+            86
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 34537.0,
+            "area_f2_km2": 2151.5,
+            "area_both_km2": 1338.8,
+            "f1_recall_vs_f2": 0.0388,
+            "f2_recall_vs_f1": 0.6223,
+            "point_count_f1": 524,
+            "point_count_f2": 65,
+            "point_agree": 47
+          },
+          "2": {
+            "area_f1_km2": 234062.0,
+            "area_f2_km2": 268378.7,
+            "area_both_km2": 233163.6,
+            "f1_recall_vs_f2": 0.9962,
+            "f2_recall_vs_f1": 0.8688,
+            "point_count_f1": 2121,
+            "point_count_f2": 2711,
+            "point_agree": 2091
+          },
+          "3": {
+            "area_f1_km2": 3430.6,
+            "area_f2_km2": 2572.0,
+            "area_both_km2": 2354.9,
+            "f1_recall_vs_f2": 0.6864,
+            "f2_recall_vs_f1": 0.9156,
+            "point_count_f1": 284,
+            "point_count_f2": 215,
+            "point_agree": 192
+          },
+          "4": {
+            "area_f1_km2": 2351.2,
+            "area_f2_km2": 1278.6,
+            "area_both_km2": 1268.9,
+            "f1_recall_vs_f2": 0.5397,
+            "f2_recall_vs_f1": 0.9925,
+            "point_count_f1": 150,
+            "point_count_f2": 88,
+            "point_agree": 86
+          }
+        }
+      }
+    },
+    "DW_vs_RF": {
+      "2020": {
+        "weighted_agreement": 0.7256,
+        "unweighted_agreement": 0.4709,
+        "unweighted_kappa": 0.2945,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            39822.0,
+            27609.9,
+            879.8,
+            1209.3
+          ],
+          [
+            35947.8,
+            155048.6,
+            3278.9,
+            5718.8
+          ],
+          [
+            0.0,
+            654.1,
+            2405.7,
+            4.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1800.1
+          ]
+        ],
+        "count_matrix": [
+          [
+            368,
+            129,
+            108,
+            120
+          ],
+          [
+            402,
+            639,
+            378,
+            488
+          ],
+          [
+            0,
+            2,
+            284,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            159
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 69521.0,
+            "area_f2_km2": 75769.8,
+            "area_both_km2": 39822.0,
+            "f1_recall_vs_f2": 0.5728,
+            "f2_recall_vs_f1": 0.5256,
+            "point_count_f1": 725,
+            "point_count_f2": 770,
+            "point_agree": 368
+          },
+          "2": {
+            "area_f1_km2": 199994.2,
+            "area_f2_km2": 183312.6,
+            "area_both_km2": 155048.6,
+            "f1_recall_vs_f2": 0.7753,
+            "f2_recall_vs_f1": 0.8458,
+            "point_count_f1": 1907,
+            "point_count_f2": 770,
+            "point_agree": 639
+          },
+          "3": {
+            "area_f1_km2": 3064.3,
+            "area_f2_km2": 6564.5,
+            "area_both_km2": 2405.7,
+            "f1_recall_vs_f2": 0.7851,
+            "f2_recall_vs_f1": 0.3665,
+            "point_count_f1": 288,
+            "point_count_f2": 770,
+            "point_agree": 284
+          },
+          "4": {
+            "area_f1_km2": 1800.1,
+            "area_f2_km2": 8732.7,
+            "area_both_km2": 1800.1,
+            "f1_recall_vs_f2": 1.0,
+            "f2_recall_vs_f1": 0.2061,
+            "point_count_f1": 159,
+            "point_count_f2": 769,
+            "point_agree": 159
+          }
+        }
+      },
+      "2025": {
+        "weighted_agreement": 0.8439,
+        "unweighted_agreement": 0.4855,
+        "unweighted_kappa": 0.314,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            21356.2,
+            12001.0,
+            583.9,
+            596.0
+          ],
+          [
+            17531.8,
+            205292.4,
+            4404.6,
+            6833.2
+          ],
+          [
+            68.9,
+            727.2,
+            2565.3,
+            69.1
+          ],
+          [
+            9.8,
+            0.0,
+            9.0,
+            2332.4
+          ]
+        ],
+        "count_matrix": [
+          [
+            355,
+            49,
+            59,
+            61
+          ],
+          [
+            411,
+            719,
+            437,
+            554
+          ],
+          [
+            3,
+            2,
+            273,
+            6
+          ],
+          [
+            1,
+            0,
+            1,
+            148
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 34537.0,
+            "area_f2_km2": 38966.7,
+            "area_both_km2": 21356.2,
+            "f1_recall_vs_f2": 0.6184,
+            "f2_recall_vs_f1": 0.5481,
+            "point_count_f1": 524,
+            "point_count_f2": 770,
+            "point_agree": 355
+          },
+          "2": {
+            "area_f1_km2": 234062.0,
+            "area_f2_km2": 218020.6,
+            "area_both_km2": 205292.4,
+            "f1_recall_vs_f2": 0.8771,
+            "f2_recall_vs_f1": 0.9416,
+            "point_count_f1": 2121,
+            "point_count_f2": 770,
+            "point_agree": 719
+          },
+          "3": {
+            "area_f1_km2": 3430.6,
+            "area_f2_km2": 7562.7,
+            "area_both_km2": 2565.3,
+            "f1_recall_vs_f2": 0.7478,
+            "f2_recall_vs_f1": 0.3392,
+            "point_count_f1": 284,
+            "point_count_f2": 770,
+            "point_agree": 273
+          },
+          "4": {
+            "area_f1_km2": 2351.2,
+            "area_f2_km2": 9830.7,
+            "area_both_km2": 2332.4,
+            "f1_recall_vs_f2": 0.992,
+            "f2_recall_vs_f1": 0.2373,
+            "point_count_f1": 150,
+            "point_count_f2": 769,
+            "point_agree": 148
+          }
+        }
+      }
+    },
+    "WC_vs_RF": {
+      "2020": {
+        "weighted_agreement": 0.6798,
+        "unweighted_agreement": 0.3599,
+        "unweighted_kappa": 0.1464,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            1638.1,
+            797.9,
+            318.0,
+            291.5
+          ],
+          [
+            74009.7,
+            181987.7,
+            4384.0,
+            7393.8
+          ],
+          [
+            122.0,
+            527.0,
+            1862.6,
+            10.4
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1037.0
+          ]
+        ],
+        "count_matrix": [
+          [
+            16,
+            4,
+            39,
+            37
+          ],
+          [
+            752,
+            765,
+            511,
+            621
+          ],
+          [
+            2,
+            1,
+            220,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            107
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 3045.4,
+            "area_f2_km2": 75769.8,
+            "area_both_km2": 1638.1,
+            "f1_recall_vs_f2": 0.5379,
+            "f2_recall_vs_f1": 0.0216,
+            "point_count_f1": 96,
+            "point_count_f2": 770,
+            "point_agree": 16
+          },
+          "2": {
+            "area_f1_km2": 267775.2,
+            "area_f2_km2": 183312.6,
+            "area_both_km2": 181987.7,
+            "f1_recall_vs_f2": 0.6796,
+            "f2_recall_vs_f1": 0.9928,
+            "point_count_f1": 2649,
+            "point_count_f2": 770,
+            "point_agree": 765
+          },
+          "3": {
+            "area_f1_km2": 2522.0,
+            "area_f2_km2": 6564.5,
+            "area_both_km2": 1862.6,
+            "f1_recall_vs_f2": 0.7385,
+            "f2_recall_vs_f1": 0.2837,
+            "point_count_f1": 227,
+            "point_count_f2": 770,
+            "point_agree": 220
+          },
+          "4": {
+            "area_f1_km2": 1037.0,
+            "area_f2_km2": 8732.7,
+            "area_both_km2": 1037.0,
+            "f1_recall_vs_f2": 1.0,
+            "f2_recall_vs_f1": 0.1188,
+            "point_count_f1": 107,
+            "point_count_f2": 769,
+            "point_agree": 107
+          }
+        }
+      },
+      "2025": {
+        "weighted_agreement": 0.8056,
+        "unweighted_agreement": 0.3563,
+        "unweighted_kappa": 0.1416,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            1114.2,
+            766.5,
+            59.4,
+            211.4
+          ],
+          [
+            37803.1,
+            216694.7,
+            5544.0,
+            8337.0
+          ],
+          [
+            49.4,
+            559.4,
+            1959.4,
+            3.8
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1278.6
+          ]
+        ],
+        "count_matrix": [
+          [
+            32,
+            3,
+            5,
+            25
+          ],
+          [
+            736,
+            766,
+            554,
+            655
+          ],
+          [
+            2,
+            1,
+            211,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            88
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 2151.5,
+            "area_f2_km2": 38966.7,
+            "area_both_km2": 1114.2,
+            "f1_recall_vs_f2": 0.5179,
+            "f2_recall_vs_f1": 0.0286,
+            "point_count_f1": 65,
+            "point_count_f2": 770,
+            "point_agree": 32
+          },
+          "2": {
+            "area_f1_km2": 268378.7,
+            "area_f2_km2": 218020.6,
+            "area_both_km2": 216694.7,
+            "f1_recall_vs_f2": 0.8074,
+            "f2_recall_vs_f1": 0.9939,
+            "point_count_f1": 2711,
+            "point_count_f2": 770,
+            "point_agree": 766
+          },
+          "3": {
+            "area_f1_km2": 2572.0,
+            "area_f2_km2": 7562.7,
+            "area_both_km2": 1959.4,
+            "f1_recall_vs_f2": 0.7618,
+            "f2_recall_vs_f1": 0.2591,
+            "point_count_f1": 215,
+            "point_count_f2": 770,
+            "point_agree": 211
+          },
+          "4": {
+            "area_f1_km2": 1278.6,
+            "area_f2_km2": 9830.7,
+            "area_both_km2": 1278.6,
+            "f1_recall_vs_f2": 1.0,
+            "f2_recall_vs_f1": 0.1301,
+            "point_count_f1": 88,
+            "point_count_f2": 769,
+            "point_agree": 88
+          }
+        }
+      }
+    },
+    "WC2020_vs_WC2021": {
+      "2020": {
+        "weighted_agreement": 0.9911,
+        "unweighted_agreement": 0.9568,
+        "unweighted_kappa": 0.826,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            1636.1,
+            1244.5,
+            147.2,
+            17.6
+          ],
+          [
+            404.6,
+            266973.8,
+            158.9,
+            237.8
+          ],
+          [
+            14.0,
+            144.9,
+            2363.1,
+            0.0
+          ],
+          [
+            34.2,
+            45.4,
+            0.0,
+            957.4
+          ]
+        ],
+        "count_matrix": [
+          [
+            30,
+            43,
+            20,
+            3
+          ],
+          [
+            14,
+            2603,
+            19,
+            13
+          ],
+          [
+            1,
+            12,
+            214,
+            0
+          ],
+          [
+            4,
+            4,
+            0,
+            99
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 3045.4,
+            "area_f2_km2": 2088.9,
+            "area_both_km2": 1636.1,
+            "f1_recall_vs_f2": 0.5372,
+            "f2_recall_vs_f1": 0.7832,
+            "point_count_f1": 96,
+            "point_count_f2": 49,
+            "point_agree": 30
+          },
+          "2": {
+            "area_f1_km2": 267775.2,
+            "area_f2_km2": 268408.6,
+            "area_both_km2": 266973.8,
+            "f1_recall_vs_f2": 0.997,
+            "f2_recall_vs_f1": 0.9947,
+            "point_count_f1": 2649,
+            "point_count_f2": 2662,
+            "point_agree": 2603
+          },
+          "3": {
+            "area_f1_km2": 2522.0,
+            "area_f2_km2": 2669.2,
+            "area_both_km2": 2363.1,
+            "f1_recall_vs_f2": 0.937,
+            "f2_recall_vs_f1": 0.8853,
+            "point_count_f1": 227,
+            "point_count_f2": 253,
+            "point_agree": 214
+          },
+          "4": {
+            "area_f1_km2": 1037.0,
+            "area_f2_km2": 1212.9,
+            "area_both_km2": 957.4,
+            "f1_recall_vs_f2": 0.9232,
+            "f2_recall_vs_f1": 0.7894,
+            "point_count_f1": 107,
+            "point_count_f2": 115,
+            "point_agree": 99
+          }
+        }
+      }
+    },
+    "DW_vs_DW_change": {
+      "2020": {
+        "weighted_agreement": 0.8214,
+        "unweighted_agreement": 0.8006,
+        "unweighted_kappa": 0.6088,
+        "n": 3079,
+        "weighted_matrix_km2": [
+          [
+            28288.4,
+            40827.3,
+            275.9,
+            129.4
+          ],
+          [
+            6365.1,
+            192717.0,
+            692.7,
+            219.3
+          ],
+          [
+            46.1,
+            175.8,
+            2842.4,
+            0.0
+          ],
+          [
+            14.7,
+            252.6,
+            0.0,
+            1532.8
+          ]
+        ],
+        "count_matrix": [
+          [
+            284,
+            413,
+            15,
+            13
+          ],
+          [
+            74,
+            1783,
+            35,
+            15
+          ],
+          [
+            5,
+            21,
+            262,
+            0
+          ],
+          [
+            3,
+            20,
+            0,
+            136
+          ]
+        ],
+        "per_class": {
+          "1": {
+            "area_f1_km2": 69521.0,
+            "area_f2_km2": 34714.4,
+            "area_both_km2": 28288.4,
+            "f1_recall_vs_f2": 0.4069,
+            "f2_recall_vs_f1": 0.8149,
+            "point_count_f1": 725,
+            "point_count_f2": 366,
+            "point_agree": 284
+          },
+          "2": {
+            "area_f1_km2": 199994.2,
+            "area_f2_km2": 233972.7,
+            "area_both_km2": 192717.0,
+            "f1_recall_vs_f2": 0.9636,
+            "f2_recall_vs_f1": 0.8237,
+            "point_count_f1": 1907,
+            "point_count_f2": 2237,
+            "point_agree": 1783
+          },
+          "3": {
+            "area_f1_km2": 3064.3,
+            "area_f2_km2": 3811.0,
+            "area_both_km2": 2842.4,
+            "f1_recall_vs_f2": 0.9276,
+            "f2_recall_vs_f1": 0.7458,
+            "point_count_f1": 288,
+            "point_count_f2": 312,
+            "point_agree": 262
+          },
+          "4": {
+            "area_f1_km2": 1800.1,
+            "area_f2_km2": 1881.5,
+            "area_both_km2": 1532.8,
+            "f1_recall_vs_f2": 0.8515,
+            "f2_recall_vs_f1": 0.8147,
+            "point_count_f1": 159,
+            "point_count_f2": 164,
+            "point_agree": 136
+          }
+        }
+      }
+    },
+    "RF_vs_RF_change": {}
+  },
+  "area_estimates": {
+    "2020": {
+      "RF": {
+        "area_km2": {
+          "1": 75769.8,
+          "2": 183312.6,
+          "3": 6564.5,
+          "4": 8732.7
+        },
+        "share": {
+          "1": 0.2761,
+          "2": 0.6681,
+          "3": 0.0239,
+          "4": 0.0318
+        },
+        "ci95_km2": {
+          "1": [
+            75769.8,
+            75769.8
+          ],
+          "2": [
+            183312.6,
+            183312.6
+          ],
+          "3": [
+            6564.5,
+            6564.5
+          ],
+          "4": [
+            8732.7,
+            8732.7
+          ]
+        }
+      },
+      "DW20": {
+        "area_km2": {
+          "1": 69521.0,
+          "2": 199994.2,
+          "3": 3064.3,
+          "4": 1800.1
+        },
+        "share": {
+          "1": 0.2534,
+          "2": 0.7289,
+          "3": 0.0112,
+          "4": 0.0066
+        },
+        "ci95_km2": {
+          "1": [
+            63556.4,
+            75287.8
+          ],
+          "2": [
+            194061.9,
+            206039.3
+          ],
+          "3": [
+            2305.0,
+            4276.0
+          ],
+          "4": [
+            1524.4,
+            2093.8
+          ]
+        }
+      },
+      "DW25": {
+        "area_km2": {
+          "1": 34714.4,
+          "2": 233972.7,
+          "3": 3811.0,
+          "4": 1881.5
+        },
+        "share": {
+          "1": 0.1265,
+          "2": 0.8527,
+          "3": 0.0139,
+          "4": 0.0069
+        },
+        "ci95_km2": {
+          "1": [
+            30393.7,
+            39410.2
+          ],
+          "2": [
+            229152.6,
+            238287.8
+          ],
+          "3": [
+            2772.1,
+            5223.2
+          ],
+          "4": [
+            1587.6,
+            2185.9
+          ]
+        }
+      },
+      "WC20": {
+        "area_km2": {
+          "1": 3045.4,
+          "2": 267775.2,
+          "3": 2522.0,
+          "4": 1037.0
+        },
+        "share": {
+          "1": 0.0111,
+          "2": 0.9759,
+          "3": 0.0092,
+          "4": 0.0038
+        },
+        "ci95_km2": {
+          "1": [
+            1881.4,
+            4286.2
+          ],
+          "2": [
+            266108.0,
+            269298.4
+          ],
+          "3": [
+            1808.9,
+            3741.7
+          ],
+          "4": [
+            799.1,
+            1274.4
+          ]
+        }
+      },
+      "WC21": {
+        "area_km2": {
+          "1": 2088.9,
+          "2": 268408.6,
+          "3": 2669.2,
+          "4": 1212.9
+        },
+        "share": {
+          "1": 0.0076,
+          "2": 0.9782,
+          "3": 0.0097,
+          "4": 0.0044
+        },
+        "ci95_km2": {
+          "1": [
+            1208.9,
+            3066.4
+          ],
+          "2": [
+            266908.6,
+            269661.7
+          ],
+          "3": [
+            1960.6,
+            3865.4
+          ],
+          "4": [
+            959.9,
+            1482.5
+          ]
+        }
+      }
+    },
+    "2025": {
+      "RF": {
+        "area_km2": {
+          "1": 38966.7,
+          "2": 218020.6,
+          "3": 7562.7,
+          "4": 9830.7
+        },
+        "share": {
+          "1": 0.142,
+          "2": 0.7946,
+          "3": 0.0276,
+          "4": 0.0358
+        },
+        "ci95_km2": {
+          "1": [
+            38966.7,
+            38966.7
+          ],
+          "2": [
+            218020.6,
+            218020.6
+          ],
+          "3": [
+            7562.7,
+            7562.7
+          ],
+          "4": [
+            9830.7,
+            9830.7
+          ]
+        }
+      },
+      "DW20": {
+        "area_km2": {
+          "1": 69939.8,
+          "2": 199476.4,
+          "3": 3129.0,
+          "4": 1835.6
+        },
+        "share": {
+          "1": 0.2549,
+          "2": 0.727,
+          "3": 0.0114,
+          "4": 0.0067
+        },
+        "ci95_km2": {
+          "1": [
+            63893.1,
+            76152.0
+          ],
+          "2": [
+            193173.2,
+            205704.7
+          ],
+          "3": [
+            2287.3,
+            4521.5
+          ],
+          "4": [
+            1537.4,
+            2147.3
+          ]
+        }
+      },
+      "DW25": {
+        "area_km2": {
+          "1": 34537.0,
+          "2": 234062.0,
+          "3": 3430.6,
+          "4": 2351.2
+        },
+        "share": {
+          "1": 0.1259,
+          "2": 0.8531,
+          "3": 0.0125,
+          "4": 0.0086
+        },
+        "ci95_km2": {
+          "1": [
+            30875.9,
+            38386.9
+          ],
+          "2": [
+            230110.5,
+            237852.3
+          ],
+          "3": [
+            2577.2,
+            4837.7
+          ],
+          "4": [
+            2005.3,
+            2703.3
+          ]
+        }
+      },
+      "WC20": {
+        "area_km2": {
+          "1": 2727.3,
+          "2": 268023.9,
+          "3": 2523.9,
+          "4": 1105.5
+        },
+        "share": {
+          "1": 0.0099,
+          "2": 0.9768,
+          "3": 0.0092,
+          "4": 0.004
+        },
+        "ci95_km2": {
+          "1": [
+            1774.9,
+            3940.2
+          ],
+          "2": [
+            266150.1,
+            269516.6
+          ],
+          "3": [
+            1677.2,
+            3957.6
+          ],
+          "4": [
+            866.5,
+            1373.9
+          ]
+        }
+      },
+      "WC21": {
+        "area_km2": {
+          "1": 2151.5,
+          "2": 268378.7,
+          "3": 2572.0,
+          "4": 1278.6
+        },
+        "share": {
+          "1": 0.0078,
+          "2": 0.9781,
+          "3": 0.0094,
+          "4": 0.0047
+        },
+        "ci95_km2": {
+          "1": [
+            1204.8,
+            3215.7
+          ],
+          "2": [
+            266708.2,
+            269758.7
+          ],
+          "3": [
+            1836.1,
+            3931.1
+          ],
+          "4": [
+            1020.7,
+            1563.1
+          ]
+        }
+      }
+    }
+  }
+}

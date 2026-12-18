@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0343",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR rowed cropland with scattered trees; wet S2 green-brown at cross"
+  },
+  {
+    "sample_id": "2025_0344",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Dark rough rock surface in HR; dark brown-black bare S2 patch"
+  },
+  {
+    "sample_id": "2025_0345",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Pale ground with sparse shrubs in HR; wet S2 tan-brown patch"
+  },
+  {
+    "sample_id": "2025_0346",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse shrubs on grey soil; wet S2 dark olive-green at cross"
+  },
+  {
+    "sample_id": "2025_0347",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR rectilinear fields and scattered trees; wet S2 green-brown cropland"
+  },
+  {
+    "sample_id": "2025_0348",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Dense dark green canopy in HR; wet S2 dark green at cross"
+  },
+  {
+    "sample_id": "2025_0349",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Pale sandbar amid braided dark channels; wet S2 tan riverbed"
+  },
+  {
+    "sample_id": "2025_0350",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Bright green marsh vegetation at cross; dark water nearby below"
+  },
+  {
+    "sample_id": "2025_0351",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Village roofs and compound yards at cross; fields adjacent left"
+  }
+]

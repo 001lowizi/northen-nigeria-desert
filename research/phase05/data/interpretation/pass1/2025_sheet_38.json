@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0334",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Tan bare soil with scattered shrubs; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0335",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR green-bare boundary; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0336",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Pale sandy bank in HR beside dark channel; S2 mixed brown-olive"
+  },
+  {
+    "sample_id": "2025_0337",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Pale bare clearing between dark green fields; S2 brown at cross"
+  },
+  {
+    "sample_id": "2025_0338",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Pale sandy plain with sparse shrubs; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0339",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Tan bare soil with scattered shrubs; wet S2 orange-tan at cross"
+  },
+  {
+    "sample_id": "2025_0340",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Pale sandy ground with sparse shrubs; wet S2 tan-orange at cross"
+  },
+  {
+    "sample_id": "2025_0341",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Sparse tufts on grey-brown HR plain; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0342",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR rowed field with trees; wet S2 dark green-brown at cross"
+  }
+]

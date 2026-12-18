@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0379", "class": 1, "confidence": "high", "uncertain": false, "evidence": "wet and dry S2 orange-red bare soil at cross; sparse HR trees"},
+  {"sample_id": "2020_0386", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR fields and tree line near channel; wet S2 dark green"},
+  {"sample_id": "2020_0404", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR tan bare soil at cross beside trees; wet S2 dark olive"},
+  {"sample_id": "2020_0406", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR rectangular fields, cross on pale fallow plot; wet S2 grey-tan"}
+]

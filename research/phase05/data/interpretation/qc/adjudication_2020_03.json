@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2020_0097",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR pale soil with scattered shrubs; wet S2 dark olive-green"
+  },
+  {
+    "sample_id": "2020_0108",
+    "class": 4,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR blank; smooth basin pale wet, dark green dry in S2"
+  },
+  {
+    "sample_id": "2020_0135",
+    "class": 4,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "Smooth tan channel through marsh; possible turbid open water"
+  },
+  {
+    "sample_id": "2020_0136",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense shrubs on pale sand; wet S2 dark olive-green"
+  }
+]

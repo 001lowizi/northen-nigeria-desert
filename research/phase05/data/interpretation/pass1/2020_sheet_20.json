@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0172",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale sandy dry channel at cross; wet S2 orange-brown bare"
+  },
+  {
+    "sample_id": "2020_0173",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR tan soil with scattered shrubs; wet S2 orange-tan bare"
+  },
+  {
+    "sample_id": "2020_0174",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-green ground with sparse shrubs; wet S2 orange-red at cross"
+  },
+  {
+    "sample_id": "2020_0175",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale sandy field with sparse specks; wet S2 brownish fallow patch"
+  },
+  {
+    "sample_id": "2020_0176",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR dark green gridded cropped plots; wet S2 dark brown-olive at cross"
+  },
+  {
+    "sample_id": "2020_0177",
+    "class": 4,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR smooth olive turbid water with shore at right; S2 dark patch"
+  },
+  {
+    "sample_id": "2020_0178",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense town street grid and roofs covering point"
+  },
+  {
+    "sample_id": "2020_0179",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green fields beside pale drainage strip; wet S2 dark green at cross"
+  },
+  {
+    "sample_id": "2020_0180",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR dark smooth area beside pale bare patches; wet S2 tan-orange plain"
+  }
+]

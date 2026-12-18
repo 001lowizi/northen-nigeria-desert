@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2025_0385",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR and wet S2 uniformly brown bare ground"
+  },
+  {
+    "sample_id": "2025_0386",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR bare tan soil, scattered trees; wet S2 brown at cross"
+  },
+  {
+    "sample_id": "2025_0397",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR cultivated green field rows; wet S2 green at cross"
+  },
+  {
+    "sample_id": "2025_0402",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR tan soil, sparse shrubs; wet S2 orange-brown bare"
+  }
+]

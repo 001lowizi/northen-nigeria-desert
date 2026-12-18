@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0370", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR sand bar at cross between dark river channels"},
+  {"sample_id": "2025_0371", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare tan sand; wet S2 tan patch at cross"},
+  {"sample_id": "2025_0372", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR scattered shrubs; wet S2 dark green at cross"},
+  {"sample_id": "2025_0373", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR scattered shrubs on sand; wet S2 olive-green at cross"},
+  {"sample_id": "2025_0374", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR grey-tan bare soil; wet S2 tan-orange at cross"},
+  {"sample_id": "2025_0375", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR bare tan sand with sparse shrubs; wet S2 orange at cross"},
+  {"sample_id": "2025_0376", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale sandy field with sparse shrubs; wet S2 tan at cross"},
+  {"sample_id": "2025_0377", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR tan bare soil with scattered trees; wet S2 olive-tan at cross"},
+  {"sample_id": "2025_0378", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense town buildings and roads at cross"}
+]

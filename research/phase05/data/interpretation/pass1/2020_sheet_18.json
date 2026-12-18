@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0154",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark grey-green shrub cover at cross; wet S2 dark green-brown"
+  },
+  {
+    "sample_id": "2020_0155",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green cultivated plots at cross; wet S2 patchy tan-green"
+  },
+  {
+    "sample_id": "2020_0156",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale tan field at cross; wet S2 orange-brown bare ground"
+  },
+  {
+    "sample_id": "2020_0157",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR dark vegetated strip between green field and sand; S2 pale edge"
+  },
+  {
+    "sample_id": "2020_0158",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse bushes on brown ground; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2020_0159",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR grey-green herb cover; wet S2 brown gap between green patches"
+  },
+  {
+    "sample_id": "2020_0160",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale sand with scattered shrubs; wet S2 orange-tan bare at cross"
+  },
+  {
+    "sample_id": "2020_0161",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark green patch at cross; wet S2 dark band across tan plain"
+  },
+  {
+    "sample_id": "2020_0162",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR village compounds and roofs surrounding cross yard"
+  }
+]

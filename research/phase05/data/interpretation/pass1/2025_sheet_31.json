@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0271", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR tan bare ground with sparse shrubs; wet S2 brown at cross"},
+  {"sample_id": "2025_0272", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR bare sand with isolated shrubs; wet S2 green patch at cross"},
+  {"sample_id": "2025_0273", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR mottled scrub and soil; wet S2 orange-brown at cross"},
+  {"sample_id": "2025_0274", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR scattered trees on pale dry ground; wet S2 brownish at cross"},
+  {"sample_id": "2025_0275", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR cultivated striped fields at cross; wet S2 mixed green/orange"},
+  {"sample_id": "2025_0276", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR dense shrub speckle; wet S2 dark green at cross"},
+  {"sample_id": "2025_0277", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR cultivated field plots at cross; wet S2 reddish-green fields"},
+  {"sample_id": "2025_0278", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare soil with sparse shrubs; wet S2 brown at cross"},
+  {"sample_id": "2025_0279", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense settlement roofs and streets at cross; wet S2 grey built-up"}
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "sample_id": "2020_0001",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR cross on boundary of green cultivated field and tan fallow; wet S2 tan-brown parcel at cross"
+  },
+  {
+    "sample_id": "2020_0002",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR shows cultivated field with crop rows at cross; wet S2 dark green-brown at cross"
+  },
+  {
+    "sample_id": "2020_0003",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-green grass/shrub patch at cross within sandy plain; wet S2 dark olive-green at cross"
+  },
+  {
+    "sample_id": "2020_0004",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense settlement grid of compounds and roads at cross; wet S2 built-up texture"
+  },
+  {
+    "sample_id": "2020_0005",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dark green-brown shrub/tree mottled cover; wet S2 uniformly dark green"
+  },
+  {
+    "sample_id": "2020_0006",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense dark green shrub/tree clump at cross; wet S2 dark green at cross"
+  },
+  {
+    "sample_id": "2020_0007",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR orange sand plain with sparse scattered shrubs at cross; wet S2 orange-tan at cross"
+  },
+  {
+    "sample_id": "2020_0008",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR green-grey shrub/grass cover at cross; wet S2 very dark green across panel"
+  },
+  {
+    "sample_id": "2020_0009",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green riparian grass at cross beside sand streak; wet S2 olive-green in drainage corridor"
+  },
+  {
+    "sample_id": "2020_0010",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green grass/field at cross beside compound walls; wet S2 olive-tan mixed with green"
+  },
+  {
+    "sample_id": "2020_0011",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense green-grey shrub/grass cover at cross; wet S2 dark olive-green at cross"
+  },
+  {
+    "sample_id": "2020_0012",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR cross on grey compound yard/enclosure within village cluster; wet S2 dark grey-brown settlement footprint"
+  },
+  {
+    "sample_id": "2020_0013",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR orange sand with sparse scattered shrubs at cross; wet S2 bright orange-tan at cross"
+  },
+  {
+    "sample_id": "2020_0014",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense village compounds and roofs at cross; wet S2 grey-brown settlement texture"
+  },
+  {
+    "sample_id": "2020_0015",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green shrub/grass cover at cross on sandy soil; wet S2 olive-green and tan mosaic"
+  },
+  {
+    "sample_id": "2020_0016",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-green grassy fallow field at cross near compounds; wet S2 dark olive-green-brown at cross"
+  }
+]

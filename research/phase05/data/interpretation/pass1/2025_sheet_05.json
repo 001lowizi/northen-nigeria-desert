@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0037",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered trees on greenish ground; wet S2 dark green-brown"
+  },
+  {
+    "sample_id": "2025_0038",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark green shrub clump at cross; wet S2 orange-brown nearby"
+  },
+  {
+    "sample_id": "2025_0039",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR compounds and roofs surrounding open yard at cross"
+  },
+  {
+    "sample_id": "2025_0040",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale grey rocky ground with sparse shrubs; wet S2 tan-green"
+  },
+  {
+    "sample_id": "2025_0041",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale uniform bare ground at cross; wet S2 tan-orange"
+  },
+  {
+    "sample_id": "2025_0042",
+    "class": 4,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Wet S2 dark black smooth open water at cross; HR dark surface"
+  },
+  {
+    "sample_id": "2025_0043",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR settlement compounds and roofs around cross; wet S2 built texture"
+  },
+  {
+    "sample_id": "2025_0044",
+    "class": 4,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "Wet S2 dark-water-like area at cross; HR dry-season shrubs conflict"
+  },
+  {
+    "sample_id": "2025_0045",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR rowed cultivated field at cross; wet S2 green-brown fields"
+  }
+]

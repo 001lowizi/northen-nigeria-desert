@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0089", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR and dry S2 show pale sandy soil with sparse shrubs"},
+  {"sample_id": "2020_0091", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR greenish grassland; wet S2 dark green-brown at cross"},
+  {"sample_id": "2020_0100", "class": 2, "confidence": "high", "uncertain": false, "evidence": "dense green vegetation at cross in HR and wet S2"},
+  {"sample_id": "2020_0104", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR and S2 panels show pale orange-tan bare ground at cross"}
+]

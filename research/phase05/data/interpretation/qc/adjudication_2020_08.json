@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2020_0410",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "S2 wet dark olive-green at cross; HR pink bare soil sparse shrubs"
+  },
+  {
+    "sample_id": "2020_0428",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "S2 wet orange-tan bare; Landsat pale yellow; HR uniform blank beige"
+  },
+  {
+    "sample_id": "2020_0432",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "S2 wet orange-tan bare at cross; Landsat pale yellow; HR blank"
+  },
+  {
+    "sample_id": "2020_0433",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR brown-tan plain; S2 wet/dry orange-tan; Landsat pale yellow bare"
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0196", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green cultivated/grass fields and drainage strip"},
+  {"sample_id": "2020_0223", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green vegetated ribbon at cross; S2 dry near dark band"},
+  {"sample_id": "2020_0235", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR bare pale patch among scattered shrubs; Landsat pale"},
+  {"sample_id": "2020_0252", "class": 4, "confidence": "low", "uncertain": true, "evidence": "smooth tan channel wet S2; dry S2 pale sand ribbon"}
+]

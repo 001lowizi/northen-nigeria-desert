@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0145",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale bounded field with scattered trees; wet S2 brownish at cross"
+  },
+  {
+    "sample_id": "2020_0146",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Wet S2 dark green at cross with darker drainage line; HR shrub plain"
+  },
+  {
+    "sample_id": "2020_0147",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale tan open field at cross; wet S2 orange-brown bare"
+  },
+  {
+    "sample_id": "2020_0148",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense settlement roofs and streets covering point"
+  },
+  {
+    "sample_id": "2020_0149",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR brownish fallow plots with sparse bushes; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2020_0150",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-brown ground with scattered shrubs; wet S2 brownish at cross"
+  },
+  {
+    "sample_id": "2020_0151",
+    "class": 4,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR uniform dark grey-green surface; wet S2 dark band across plain"
+  },
+  {
+    "sample_id": "2020_0152",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense urban roofs and streets around cross"
+  },
+  {
+    "sample_id": "2020_0153",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark shrub cover at cross; wet S2 olive-green brown hills"
+  }
+]

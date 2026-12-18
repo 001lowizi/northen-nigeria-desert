@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0352",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Reddish-orange bare soil with sparse shrubs; wet S2 orange-red at cross"
+  },
+  {
+    "sample_id": "2025_0353",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Pale grey-tan clearing at cross; wet S2 orange-brown patch"
+  },
+  {
+    "sample_id": "2025_0354",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green field with plot lines; wet S2 dark green-brown at cross"
+  },
+  {
+    "sample_id": "2025_0355",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Fallow field with sparse shrubs in HR; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0356",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Open brown ground between scattered trees in HR; wet S2 orange-brown"
+  },
+  {
+    "sample_id": "2025_0357",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Pale sandy ground with sparse shrubs; wet S2 tan-orange at cross"
+  },
+  {
+    "sample_id": "2025_0358",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Pale bare plot at cross below dark road; wet S2 tan-brown"
+  },
+  {
+    "sample_id": "2025_0359",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Dense village compounds and yards surround cross; settlement in S2"
+  },
+  {
+    "sample_id": "2025_0360",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale field rows with scattered trees; wet S2 dark green at cross"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0055", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "pale winding channel at cross in HR and wet S2"},
+  {"sample_id": "2020_0056", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR tan sandy ground with sparse shrubs; wet S2 orange"},
+  {"sample_id": "2020_0057", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR sparse shrubs on tan soil; wet S2 orange"},
+  {"sample_id": "2020_0058", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense settlement roofs, compounds and streets at cross"},
+  {"sample_id": "2020_0059", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR dark green cover; wet S2 dark green cropland"},
+  {"sample_id": "2020_0060", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR sandy track and sparse shrubs; wet S2 orange"},
+  {"sample_id": "2020_0061", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR pale greenish cover; wet S2 dark olive-green at cross"},
+  {"sample_id": "2020_0062", "class": 2, "confidence": "high", "uncertain": false, "evidence": "both panels dark green vegetation at cross"},
+  {"sample_id": "2020_0063", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare clearing amid vegetation; wet S2 orange-red"}
+]

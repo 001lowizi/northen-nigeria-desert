@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2025_0048",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered shrubs on soil; wet S2 mostly brown"
+  },
+  {
+    "sample_id": "2025_0051",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "wet S2 dark green at cross; HR dry tan vegetation"
+  },
+  {
+    "sample_id": "2025_0053",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR dark-green floodplain; wet S2 dark marsh-like patch"
+  },
+  {
+    "sample_id": "2025_0059",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse scrub on soil; wet S2 predominantly tan-brown"
+  }
+]

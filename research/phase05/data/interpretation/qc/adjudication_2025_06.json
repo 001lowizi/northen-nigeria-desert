@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2025_0254",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale sand sparse shrubs; wet S2 mixed, dry S2 bare"
+  },
+  {
+    "sample_id": "2025_0277",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale field at cross; wet and dry S2 orange bare"
+  },
+  {
+    "sample_id": "2025_0288",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR open tan ground at cross between scattered compounds"
+  },
+  {
+    "sample_id": "2025_0289",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR tan field; wet and dry S2 orange-brown at cross"
+  }
+]

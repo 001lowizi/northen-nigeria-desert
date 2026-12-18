@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0237",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense dark green vegetation; wet S2 dark green at cross"
+  },
+  {
+    "sample_id": "2020_0238",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR settlement roofs, pale compound and tracks at cross"
+  },
+  {
+    "sample_id": "2020_0239",
+    "class": 4,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR uniform smooth grey-green open water; S2 dark mottled"
+  },
+  {
+    "sample_id": "2020_0240",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR uniform tan bare ground; wet S2 orange-tan at cross"
+  },
+  {
+    "sample_id": "2020_0241",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale yellow bare sand; wet S2 tan at cross"
+  },
+  {
+    "sample_id": "2020_0242",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale cleared field at cross; wet S2 brown-orange"
+  },
+  {
+    "sample_id": "2020_0243",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense roofs, compounds and road at cross"
+  },
+  {
+    "sample_id": "2020_0244",
+    "class": 4,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR smooth pale green pond at cross amid dark wetland"
+  },
+  {
+    "sample_id": "2020_0245",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR gridded cultivated field at cross; S2 mixed tan-green"
+  }
+]

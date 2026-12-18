@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0325",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Uniform pale sand in HR; bright cream bare ground in S2"
+  },
+  {
+    "sample_id": "2025_0326",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Reddish soil with scattered shrubs; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0327",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Sparse shrubs on brown plain; wet S2 orange-red bare ground"
+  },
+  {
+    "sample_id": "2025_0328",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Tree grid adjacent cross; wet S2 dark green at point"
+  },
+  {
+    "sample_id": "2025_0329",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR shrubby green-brown terrain; wet S2 olive-green at cross"
+  },
+  {
+    "sample_id": "2025_0330",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Pale orange bare soil with sparse shrubs; S2 orange-red cross"
+  },
+  {
+    "sample_id": "2025_0331",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse grass and shrubs; wet S2 dark olive-green fields"
+  },
+  {
+    "sample_id": "2025_0332",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Orange-tan bare ground with sparse shrubs; wet S2 orange cross"
+  },
+  {
+    "sample_id": "2025_0333",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Village roofs and compounds around cross; settlement texture in S2"
+  }
+]

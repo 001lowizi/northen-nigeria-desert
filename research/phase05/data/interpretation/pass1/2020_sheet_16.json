@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0136",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR cross on pale sand between sparse shrubs; wet S2 dark mottled"
+  },
+  {
+    "sample_id": "2020_0137",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR shows village compounds and roofs surrounding cross on sandy yard"
+  },
+  {
+    "sample_id": "2020_0138",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Wet S2 reddish-brown bare ground at cross; HR dark textured cover"
+  },
+  {
+    "sample_id": "2020_0139",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale sandy plain with sparse shrubs; wet S2 orange-tan bare"
+  },
+  {
+    "sample_id": "2020_0140",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Wet S2 green mottled grassland at cross; HR green-brown shrub cover"
+  },
+  {
+    "sample_id": "2020_0141",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR cross on green field edge beside dark water; S2 brown fields"
+  },
+  {
+    "sample_id": "2020_0142",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark shrub cover beside track; wet S2 dark green mottled"
+  },
+  {
+    "sample_id": "2020_0143",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR featureless brown plain at cross; wet S2 reddish-brown patch"
+  },
+  {
+    "sample_id": "2020_0144",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR sandy ground with tracks and sparse shrubs; wet S2 orange-tan"
+  }
+]

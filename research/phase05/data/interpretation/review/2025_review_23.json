@@ -1,0 +1,16 @@
+[
+  {
+    "sample_id": "2025_0429",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR green/bare boundary; wet S2 mixed green tan at cross"
+  },
+  {
+    "sample_id": "2025_0441",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR tan soil, sparse shrubs; S2 cross on orange-tan band"
+  }
+]

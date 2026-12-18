@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0246",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse shrubs and pale track; wet S2 orange-tan"
+  },
+  {
+    "sample_id": "2020_0247",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered shrubs on olive-tan soil; S2 orange-brown"
+  },
+  {
+    "sample_id": "2020_0248",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered shrubs on pale soil; wet S2 dark green"
+  },
+  {
+    "sample_id": "2020_0249",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR uniform pale tan bare soil; wet S2 orange-tan"
+  },
+  {
+    "sample_id": "2020_0250",
+    "class": 4,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR smooth green water channel at cross; S2 tan channel"
+  },
+  {
+    "sample_id": "2020_0251",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR bare tan ground near compounds; wet S2 red-brown"
+  },
+  {
+    "sample_id": "2020_0252",
+    "class": 4,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR pale shallow channel and sandbar at cross; S2 tan river"
+  },
+  {
+    "sample_id": "2020_0253",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense tree/shrub clump at cross; wet S2 green-brown"
+  },
+  {
+    "sample_id": "2020_0254",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense grey-green shrub/grass cover; wet S2 dark green"
+  }
+]

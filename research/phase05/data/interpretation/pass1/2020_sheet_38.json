@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0336",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR village roofs and road junction at cross"
+  },
+  {
+    "sample_id": "2020_0337",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale fields; wet S2 cross orange/tan bare"
+  },
+  {
+    "sample_id": "2020_0338",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale bare ground with scattered shrubs; wet S2 tan/orange"
+  },
+  {
+    "sample_id": "2020_0339",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered shrubs on pale sand; wet S2 cross tan/brown"
+  },
+  {
+    "sample_id": "2020_0340",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale sparse ground with few shrubs; wet S2 orange bare"
+  },
+  {
+    "sample_id": "2020_0341",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR furrowed pale field with sparse cover; wet S2 orange/tan"
+  },
+  {
+    "sample_id": "2020_0342",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR village edge; roofs beside pale road at cross"
+  },
+  {
+    "sample_id": "2020_0343",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale olive field; wet S2 dark green/brown at cross"
+  },
+  {
+    "sample_id": "2020_0344",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense roofs and street grid at cross; S2 mottled"
+  }
+]

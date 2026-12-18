@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0046", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR meander near point; wet S2 orange-brown bare soil"},
+  {"sample_id": "2020_0047", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "wet S2 orange-rust at cross; HR dark mottled"},
+  {"sample_id": "2020_0048", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR densely dotted shrubs; wet S2 brown-green mottled"},
+  {"sample_id": "2020_0049", "class": 1, "confidence": "high", "uncertain": false, "evidence": "featureless pale HR; bright yellow sand in wet S2"},
+  {"sample_id": "2020_0050", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR shows cropped field lines; wet S2 dark green"},
+  {"sample_id": "2020_0051", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR shows village roofs, compounds and road at cross"},
+  {"sample_id": "2020_0052", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR uniform pale; wet S2 dark green at cross"},
+  {"sample_id": "2020_0053", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale field; wet S2 orange-tan around cross"},
+  {"sample_id": "2020_0054", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "wet S2 greenish at cross; HR mottled green-brown"}
+]

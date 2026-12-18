@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0109",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dry sandy plain with sparse shrubs; S2 orange-brown"
+  },
+  {
+    "sample_id": "2020_0110",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense settlement roofs, compounds and roads at cross"
+  },
+  {
+    "sample_id": "2020_0111",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR trees/shrubs and scattered compounds; S2 dark green"
+  },
+  {
+    "sample_id": "2020_0112",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale fallow plot; wet S2 brown-orange at cross"
+  },
+  {
+    "sample_id": "2020_0113",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green cultivated rows at cross; S2 dark olive-green"
+  },
+  {
+    "sample_id": "2020_0114",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green-tan grass/shrub cover; wet S2 green-olive at cross"
+  },
+  {
+    "sample_id": "2020_0115",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR village roofs, compounds and tracks around cross"
+  },
+  {
+    "sample_id": "2020_0116",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR tan bare ground with scattered shrubs; S2 orange-tan"
+  },
+  {
+    "sample_id": "2020_0117",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale sandy soil with scattered shrubs; S2 orange-tan"
+  }
+]

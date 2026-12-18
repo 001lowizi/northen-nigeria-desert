@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0037", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dense dark green shrub clump at cross; S2 orange-green mosaic"},
+  {"sample_id": "2020_0038", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark olive plain at cross; wet S2 dark brown-green"},
+  {"sample_id": "2020_0039", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "S2 green-brown vegetated mosaic at cross; HR field/trees"},
+  {"sample_id": "2020_0040", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense settlement roofs and roads at cross"},
+  {"sample_id": "2020_0041", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR bare tan ground beside village; S2 orange-tan mosaic"},
+  {"sample_id": "2020_0042", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark shrub/tree cover at cross; S2 brown-green mottled"},
+  {"sample_id": "2020_0043", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR grey-tan bare field; wet S2 orange bare with drainage lines"},
+  {"sample_id": "2020_0044", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR pale bare flat at cross; S2 reddish-brown bare"},
+  {"sample_id": "2020_0045", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR olive-green grass/shrub cover; wet S2 dark green"}
+]

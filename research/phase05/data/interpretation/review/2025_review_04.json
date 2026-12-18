@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2025_0089",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR bare pale soil; wet S2 tan-brown at cross"
+  },
+  {
+    "sample_id": "2025_0095",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "wet S2 dark green at cross; Landsat wet green"
+  },
+  {
+    "sample_id": "2025_0131",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense dark-green canopy; S2 both seasons dark green"
+  },
+  {
+    "sample_id": "2025_0135",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale bare ground beside green cover; wet S2 brown-tan"
+  }
+]

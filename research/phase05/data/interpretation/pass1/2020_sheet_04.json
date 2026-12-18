@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0028", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green marsh/cropland at cross; S2 braided wetland vegetation"},
+  {"sample_id": "2020_0029", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR green margin near pond/settlement; S2 brown mixed"},
+  {"sample_id": "2020_0030", "class": 1, "confidence": "high", "uncertain": false, "evidence": "uniform tan sand in HR and wet S2 at cross"},
+  {"sample_id": "2020_0031", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green cultivated field beside road at cross; S2 tan-green"},
+  {"sample_id": "2020_0032", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR bare ground beside compound and track; S2 orange-tan"},
+  {"sample_id": "2020_0033", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green cultivated plots at cross; S2 river bend mosaic"},
+  {"sample_id": "2020_0034", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale tan fallow field at cross; S2 orange-brown"},
+  {"sample_id": "2020_0035", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR scattered trees over pale bare ground; S2 orange-tan"},
+  {"sample_id": "2020_0036", "class": 2, "confidence": "low", "uncertain": true, "evidence": "S2 dark olive-green around cross; HR pale soil sparse shrubs"}
+]

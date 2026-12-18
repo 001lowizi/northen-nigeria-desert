@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0318",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "cross on pale track; wet S2 predominantly tan/orange"
+  },
+  {
+    "sample_id": "2020_0319",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR bare tan soil with scattered shrubs; wet S2 tan/orange"
+  },
+  {
+    "sample_id": "2020_0320",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse shrubs on pale soil; wet S2 tan mosaic"
+  },
+  {
+    "sample_id": "2020_0321",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered shrubs over pale ground; wet S2 orange/tan"
+  },
+  {
+    "sample_id": "2020_0322",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "pale open ground at compound edge; wet S2 tan"
+  },
+  {
+    "sample_id": "2020_0323",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR olive grass/shrub cover; wet S2 dark green"
+  },
+  {
+    "sample_id": "2020_0324",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR roofs and compounds at cross; wet S2 tan/orange"
+  },
+  {
+    "sample_id": "2020_0325",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse shrubs on pale ground; wet S2 orange fields"
+  },
+  {
+    "sample_id": "2020_0326",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR furrowed dry field; wet S2 cross tan/orange"
+  }
+]

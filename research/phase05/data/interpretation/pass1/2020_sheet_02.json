@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0010", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green fields and trees at cross; S2 orange-green mix"},
+  {"sample_id": "2020_0011", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR scattered shrubs over soil; wet S2 dark green-brown"},
+  {"sample_id": "2020_0012", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "wet S2 orange bare plain, isolated green speck at cross"},
+  {"sample_id": "2020_0013", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR orange bare sand, sparse shrub dots; S2 orange-brown"},
+  {"sample_id": "2020_0014", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense settlement roofs and lanes at cross"},
+  {"sample_id": "2020_0015", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark shrub clumps at cross; wet S2 olive-brown mosaic"},
+  {"sample_id": "2020_0016", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR bare fallow near compounds/trees; mixed orange-green S2"},
+  {"sample_id": "2020_0017", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR sparse scattered shrubs over tan soil; S2 mixed orange-dark"},
+  {"sample_id": "2020_0018", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR dense dark shrub cover at cross; wet S2 dark green"}
+]

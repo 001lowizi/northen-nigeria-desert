@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0388", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare sand at cross; wet S2 orange"},
+  {"sample_id": "2025_0389", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR brown mud flat amid green marsh; wet S2 tan-olive"},
+  {"sample_id": "2025_0390", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR grey-tan ground near track; wet S2 orange-tan at cross"},
+  {"sample_id": "2025_0391", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR dense green shrubland; wet S2 dark green at cross"},
+  {"sample_id": "2025_0392", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR orange bare soil with striations; wet S2 orange at cross"},
+  {"sample_id": "2025_0393", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale sand clearing at cross; wet S2 tan patch"},
+  {"sample_id": "2025_0394", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare field plots; wet S2 brown-tan at cross"},
+  {"sample_id": "2025_0395", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark green mottled vegetation; wet S2 green-brown at cross"},
+  {"sample_id": "2025_0396", "class": 4, "confidence": "low", "uncertain": true, "evidence": "uniform khaki HR; wet S2 smooth tan expanse with shoreline"}
+]

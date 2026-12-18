@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0327",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale field beside trees; wet S2 cross tan/orange"
+  },
+  {
+    "sample_id": "2020_0328",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse trees on pale sandy soil; wet S2 tan/orange"
+  },
+  {
+    "sample_id": "2020_0329",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dark olive grass/shrub; wet S2 deep green"
+  },
+  {
+    "sample_id": "2020_0330",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered shrubs on grey-tan soil; wet S2 orange/tan"
+  },
+  {
+    "sample_id": "2020_0331",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense roofs, compounds and roads at cross"
+  },
+  {
+    "sample_id": "2020_0332",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale bare patch among vegetation; wet S2 orange/tan"
+  },
+  {
+    "sample_id": "2020_0333",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR green fields; wet S2 cross tan/brown mixed"
+  },
+  {
+    "sample_id": "2020_0334",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark textured wetland vegetation; wet S2 dark green"
+  },
+  {
+    "sample_id": "2020_0335",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered trees on pale soil; wet S2 orange/tan"
+  }
+]

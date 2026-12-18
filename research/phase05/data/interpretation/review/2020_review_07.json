@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0333", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green trees and vegetation at cross; wet S2 brown-green mixed"},
+  {"sample_id": "2020_0345", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR green-grey marsh floodplain; wet S2 pale tan at cross"},
+  {"sample_id": "2020_0350", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR dark teal-green wetland vegetation; wet S2 orange-tan at cross"},
+  {"sample_id": "2020_0365", "class": 3, "confidence": "medium", "uncertain": false, "evidence": "HR dark roof or compound at cross beside tracks; S2 grey-brown"}
+]

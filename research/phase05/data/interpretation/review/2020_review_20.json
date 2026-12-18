@@ -1,0 +1,16 @@
+[
+  {
+    "sample_id": "2020_0410",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "wet S2 dark olive-green at cross; HR mottled brown shrub-grass cover"
+  },
+  {
+    "sample_id": "2020_0448",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grassy parkland with scattered trees; wet S2 mixed green-brown at cross"
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0263", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR and dry S2 black; wet S2 pale tan patch at cross"},
+  {"sample_id": "2020_0267", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR cultivated green fields and trees; wet S2 olive-green at cross"},
+  {"sample_id": "2020_0282", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR tan sandy ground with sparse scattered shrubs; wet S2 dark green-brown"},
+  {"sample_id": "2020_0326", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR tilled field rows; wet S2 orange-tan bare at cross"}
+]

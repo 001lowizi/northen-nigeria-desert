@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0109",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "orange bare soil with isolated shrubs in both panels"
+  },
+  {
+    "sample_id": "2025_0110",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered shrubs; wet S2 dark olive-green at cross"
+  },
+  {
+    "sample_id": "2025_0111",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "dense village buildings and compounds around HR cross"
+  },
+  {
+    "sample_id": "2025_0112",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "wet S2 orange bare field; HR green cover offset"
+  },
+  {
+    "sample_id": "2025_0113",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "pale bare field in HR; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0114",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale field amid green crops; S2 dark olive-green"
+  },
+  {
+    "sample_id": "2025_0115",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR uniform green-gray plant cover; S2 dark green mottled"
+  },
+  {
+    "sample_id": "2025_0116",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "pale soil with scattered shrubs; S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0117",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "pale sandy bare ground with sparse shrubs; S2 orange"
+  }
+]

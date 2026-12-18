@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0289", "class": 1, "confidence": "high", "uncertain": false, "evidence": "Orange-tan wet-S2 at cross; HR pale fields with sparse shrubs"},
+  {"sample_id": "2025_0290", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "Cross on pale tan S2 zone beside dark-green band; HR grey field"},
+  {"sample_id": "2025_0293", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "Olive-green wet-S2 at cross; Landsat wet greenish; HR sparse cover"},
+  {"sample_id": "2025_0301", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR shows village compounds, roofs and roads around the cross"}
+]

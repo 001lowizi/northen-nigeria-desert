@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0433", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale dry rectilinear fields; wet S2 orange-brown at cross"},
+  {"sample_id": "2025_0434", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR dense dark green vegetation at cross; wet S2 green"},
+  {"sample_id": "2025_0435", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR greenish-grey field; wet S2 orange-brown at cross"},
+  {"sample_id": "2025_0436", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale dry field at cross; wet S2 brown mottled"},
+  {"sample_id": "2025_0437", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale dry fields scattered trees; wet S2 tan speckled"},
+  {"sample_id": "2025_0438", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR pale bare ground sparse shrubs tracks; wet S2 orange-tan"},
+  {"sample_id": "2025_0439", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark green rectangular fields at cross; wet S2 dark green"},
+  {"sample_id": "2025_0440", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR green field at cross; wet S2 grey-brown patch"},
+  {"sample_id": "2025_0441", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale sand scattered shrubs; wet S2 orange band at cross"}
+]

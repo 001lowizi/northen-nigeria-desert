@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0361", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark shrub canopy at cross; wet S2 mixed green-brown"},
+  {"sample_id": "2025_0362", "class": 2, "confidence": "high", "uncertain": false, "evidence": "dense shrubs in HR; wet S2 dark green at cross"},
+  {"sample_id": "2025_0363", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "wet S2 orange bare at cross; HR sparse shrubs and track"},
+  {"sample_id": "2025_0364", "class": 2, "confidence": "low", "uncertain": true, "evidence": "green ground at cross beside village roofs; wet S2 dark green-brown"},
+  {"sample_id": "2025_0365", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR dark brown mud patch at cross amid green fields"},
+  {"sample_id": "2025_0366", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR tan open soil with scattered trees; wet S2 orange at cross"},
+  {"sample_id": "2025_0367", "class": 2, "confidence": "high", "uncertain": false, "evidence": "green shrubland in HR; wet S2 dark green-brown at cross"},
+  {"sample_id": "2025_0368", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR shows roofs, compound walls and settlement at cross"},
+  {"sample_id": "2025_0369", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR scattered shrubs; wet S2 dark green patch at cross"}
+]

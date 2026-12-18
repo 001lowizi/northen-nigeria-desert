@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0201", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "Cross on tan wet-S2 field; HR pale sparse-stubble plots"},
+  {"sample_id": "2025_0239", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "Orange-tan wet-S2 at cross; HR sparse shrubs on bare soil"},
+  {"sample_id": "2025_0251", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "Cross on orange bare ground; dark vegetation only in drainage lines"},
+  {"sample_id": "2025_0265", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "Brownish wet-S2 field at cross; HR grey-green fallow fields"}
+]

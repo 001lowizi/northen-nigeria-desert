@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0045", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR cultivated field rows at cross; dark green wet S2 at cross"},
+  {"sample_id": "2025_0060", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR brown field plot; orange-tan bare at cross in S2 wet and dry"},
+  {"sample_id": "2025_0061", "class": 1, "confidence": "high", "uncertain": false, "evidence": "orange-brown bare at cross in both S2 seasons; sparse specks HR"},
+  {"sample_id": "2025_0086", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare ground at cross, trees nearby; tan-olive S2 both seasons"}
+]

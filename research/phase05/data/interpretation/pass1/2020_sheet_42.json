@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0372",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR cultivated field; wet S2 dark green-brown at cross"
+  },
+  {
+    "sample_id": "2020_0373",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "walled compounds and roofs at cross, sandy yard HR"
+  },
+  {
+    "sample_id": "2020_0374",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "bare tan plain sparse shrubs; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2020_0375",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "dense tree-shrub clumps HR; wet S2 mixed green-brown"
+  },
+  {
+    "sample_id": "2020_0376",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "clustered shrubs/trees HR; wet S2 dark green-brown at cross"
+  },
+  {
+    "sample_id": "2020_0377",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "open pale sand at cross; wet S2 orange bare soil"
+  },
+  {
+    "sample_id": "2020_0378",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "dark green mottled vegetation in both panels at cross"
+  },
+  {
+    "sample_id": "2020_0379",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR grey-green patch; wet S2 orange-brown bare at cross"
+  },
+  {
+    "sample_id": "2020_0380",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "bare tan plain with sparse specks in both panels"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2020_0066",
+    "class": 4,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark water edge at cross; both S2 panels near-black"
+  },
+  {
+    "sample_id": "2020_0067",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green cultivated plots at cross; S2 mixed green-brown"
+  },
+  {
+    "sample_id": "2020_0074",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR mottled grey-green ground; S2 wet and dry dark olive-green"
+  },
+  {
+    "sample_id": "2020_0084",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-green grass/shrub cover; wet S2 dark olive at cross"
+  }
+]

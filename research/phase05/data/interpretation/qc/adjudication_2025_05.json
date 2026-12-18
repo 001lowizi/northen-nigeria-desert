@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2025_0191",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale open ground at cross amid nearby compounds"
+  },
+  {
+    "sample_id": "2025_0205",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense dark-green woody cover at cross; wet S2 green"
+  },
+  {
+    "sample_id": "2025_0232",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR panel blank beige; S2 wet and dry green at cross"
+  },
+  {
+    "sample_id": "2025_0233",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered green shrubs; wet S2 dark-green patch at cross"
+  }
+]

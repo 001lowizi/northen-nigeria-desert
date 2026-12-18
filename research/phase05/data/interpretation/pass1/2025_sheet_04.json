@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0028",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Wet S2 dark green at cross; HR scattered shrubs on sand"
+  },
+  {
+    "sample_id": "2025_0029",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR tan fallow patch at cross; wet S2 tan-brown bare"
+  },
+  {
+    "sample_id": "2025_0030",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR tan bare ground with sparse trees; wet S2 orange-tan bare"
+  },
+  {
+    "sample_id": "2025_0031",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR tan sandy plain with sparse shrub specks; wet S2 tan-brown"
+  },
+  {
+    "sample_id": "2025_0032",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark green cultivated field at cross; wet S2 green-brown edge"
+  },
+  {
+    "sample_id": "2025_0033",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR dark teal-green area ambiguous water or dense vegetation"
+  },
+  {
+    "sample_id": "2025_0034",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-green tracked bare ground; wet S2 greenish-brown at cross"
+  },
+  {
+    "sample_id": "2025_0035",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense settlement roofs and buildings at cross"
+  },
+  {
+    "sample_id": "2025_0036",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR bare tan sand with isolated shrubs; wet S2 orange-tan bare"
+  }
+]

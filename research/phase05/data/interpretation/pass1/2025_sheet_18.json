@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0154",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR open tan field at cross; wet S2 orange-brown at point"
+  },
+  {
+    "sample_id": "2025_0155",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense village roofs, compounds and streets at cross"
+  },
+  {
+    "sample_id": "2025_0156",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale sandy ground with scattered shrubs; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0157",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale fallow field strip at cross; wet S2 orange-red bare"
+  },
+  {
+    "sample_id": "2025_0158",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale sand at cross beside tree clumps; wet S2 orange-brown"
+  },
+  {
+    "sample_id": "2025_0159",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR olive-tan bare ground at cross; wet S2 orange-brown"
+  },
+  {
+    "sample_id": "2025_0160",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR tan bare field below hamlet; wet S2 olive-greenish at cross, conflicting"
+  },
+  {
+    "sample_id": "2025_0161",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale bare fields at cross; wet S2 orange-tan at point"
+  },
+  {
+    "sample_id": "2025_0162",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale bare field at cross; wet S2 orange-brown at point"
+  }
+]

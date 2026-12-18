@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0161", "class": 1, "confidence": "high", "uncertain": false, "evidence": "Tan bare fields with scattered shrubs in HR; orange-tan S2 wet"},
+  {"sample_id": "2025_0183", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR shows buildings, compounds and roads at the cross"},
+  {"sample_id": "2025_0191", "class": 1, "confidence": "low", "uncertain": true, "evidence": "Cross on pale open ground with shrubs; settlement edge adjacent"},
+  {"sample_id": "2025_0192", "class": 2, "confidence": "low", "uncertain": true, "evidence": "Cross on green wetland mat beside dark water; S2 near-black"}
+]

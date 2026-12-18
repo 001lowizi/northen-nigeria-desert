@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2020_0263",
+    "class": null,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR black missing; wet S2 pale grey blob at cross"
+  },
+  {
+    "sample_id": "2020_0267",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR cultivated plots; wet S2 olive-green mixed at cross"
+  },
+  {
+    "sample_id": "2020_0272",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-green shrub/grass at cross; wet S2 dark green"
+  },
+  {
+    "sample_id": "2020_0282",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale sandy ground, sparse trees; wet S2 mixed green-tan"
+  }
+]

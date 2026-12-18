@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0290", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale tan field at cross; wet S2 tan, green belt east"},
+  {"sample_id": "2025_0293", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale tan ground at cross; wet S2 olive-brown, dry bare"},
+  {"sample_id": "2025_0329", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR shrubby green-brown cover at cross; wet S2 olive-green there"},
+  {"sample_id": "2025_0364", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR green canopy, pale specks around cross; wet S2 dark green"}
+]

@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0053", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR cross on dark-green floodplain vegetation beside pale channel"},
+  {"sample_id": "2025_0059", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dense dark-green canopy at cross; wet S2 mixed"},
+  {"sample_id": "2025_0072", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale rectilinear fields; wet S2 tan-brown at cross"},
+  {"sample_id": "2025_0075", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dense dark-green canopy; S2 dark green not open water"}
+]

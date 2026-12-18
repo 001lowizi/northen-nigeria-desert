@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2020_0307",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale bare ground with rectilinear tracks; wet S2 tan-orange"
+  },
+  {
+    "sample_id": "2020_0333",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR pale track amid green fields; wet S2 olive-tan at cross"
+  },
+  {
+    "sample_id": "2020_0350",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR dark teal textured wetland; wet S2 tan-green at cross"
+  },
+  {
+    "sample_id": "2020_0365",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR grey-green ground near pale feature; wet S2 dark brown"
+  }
+]

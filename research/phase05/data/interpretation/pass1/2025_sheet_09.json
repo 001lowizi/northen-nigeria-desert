@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0073", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale tan riverbank patch; wet S2 pale channel at cross"},
+  {"sample_id": "2025_0074", "class": 4, "confidence": "high", "uncertain": false, "evidence": "HR dark rippled water surface; wet S2 black open water"},
+  {"sample_id": "2025_0075", "class": 4, "confidence": "low", "uncertain": true, "evidence": "HR dark green textured surface; wet S2 near-black smooth"},
+  {"sample_id": "2025_0076", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare ground sparse shrubs; wet S2 grey-brown-olive"},
+  {"sample_id": "2025_0077", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green trees and fields around cross; wet S2 mixed"},
+  {"sample_id": "2025_0078", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR orange sand with scattered shrubs; wet S2 bright orange"},
+  {"sample_id": "2025_0079", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale tan fallow field at cross; wet S2 pale patch"},
+  {"sample_id": "2025_0080", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR dark shrubs mixed pale soil; wet S2 orange-brown at cross"},
+  {"sample_id": "2025_0081", "class": 4, "confidence": "high", "uncertain": false, "evidence": "HR dark pond surrounded by vegetation; wet S2 black water"}
+]

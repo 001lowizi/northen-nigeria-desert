@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0127",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR gray-green field with sparse shrubs; S2 green-olive"
+  },
+  {
+    "sample_id": "2020_0128",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale tan bare field; wet S2 orange-tan at cross"
+  },
+  {
+    "sample_id": "2020_0129",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR walled rectangular compound at cross; nearby trees and track"
+  },
+  {
+    "sample_id": "2020_0130",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR broad pale sand riverbed; wet S2 tan channel at cross"
+  },
+  {
+    "sample_id": "2020_0131",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense settlement roofs, compounds and roads at cross"
+  },
+  {
+    "sample_id": "2020_0132",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale tan bare ground; wet S2 orange-red at cross"
+  },
+  {
+    "sample_id": "2020_0133",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale tan bare field with scattered trees; S2 orange-red"
+  },
+  {
+    "sample_id": "2020_0134",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green-gray vegetation above sandy channel; S2 dark green"
+  },
+  {
+    "sample_id": "2020_0135",
+    "class": 4,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR and S2 smooth tan patch with lobed shoreline; possible turbid water"
+  }
+]

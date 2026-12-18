@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0345",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR grey-green wetland/channel surface; wet S2 mixed brown/green"
+  },
+  {
+    "sample_id": "2020_0346",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "uniform pale sand in both panels; no vegetation at cross"
+  },
+  {
+    "sample_id": "2020_0347",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse shrubs on pale soil; wet S2 cross orange/tan"
+  },
+  {
+    "sample_id": "2020_0348",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale bare clearing amid green trees; wet S2 orange/brown"
+  },
+  {
+    "sample_id": "2020_0349",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale bare field with sparse shrubs; wet S2 orange/tan"
+  },
+  {
+    "sample_id": "2020_0350",
+    "class": 4,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR dark teal smooth pond-like area at cross; S2 tan conflict"
+  },
+  {
+    "sample_id": "2020_0351",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "uniform pale sand in both panels; no cover at cross"
+  },
+  {
+    "sample_id": "2020_0352",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green cultivated fields; wet S2 dark green vegetation"
+  },
+  {
+    "sample_id": "2020_0353",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse dry shrubs on pale ground; wet S2 dark green"
+  }
+]

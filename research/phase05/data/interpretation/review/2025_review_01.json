@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2025_0003",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark-green canopy; wet S2 green patch at cross"
+  },
+  {
+    "sample_id": "2025_0016",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR bare tan soil; wet S2 brown with sparse specks"
+  },
+  {
+    "sample_id": "2025_0033",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense dark-green cover; wet S2 olive-green at cross"
+  },
+  {
+    "sample_id": "2025_0044",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "wet S2 dark-green swath; HR mottled grey-green vegetation"
+  }
+]

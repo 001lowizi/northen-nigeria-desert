@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0127", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR textured dark-green canopy; S2 panels near-black ambiguous with water"},
+  {"sample_id": "2025_0140", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "Cross on pale sandy channel in HR and tan S2 panels; green beside"},
+  {"sample_id": "2025_0154", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "Pale bare fields and tracks at cross; reddish-brown dry S2"},
+  {"sample_id": "2025_0159", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "Cross on tan wet-S2 ground; HR sparse grey-green cover, track"}
+]

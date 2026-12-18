@@ -1,0 +1,436 @@
+{
+  "seed_qc": 2027,
+  "qc_fraction": 0.1,
+  "sheets": {
+    "2020": [
+      {
+        "sheet": 1,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_01.png",
+        "sample_ids": [
+          "2020_0016",
+          "2020_0025",
+          "2020_0027",
+          "2020_0029"
+        ]
+      },
+      {
+        "sheet": 2,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_02.png",
+        "sample_ids": [
+          "2020_0036",
+          "2020_0067",
+          "2020_0097",
+          "2020_0108"
+        ]
+      },
+      {
+        "sheet": 3,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_03.png",
+        "sample_ids": [
+          "2020_0135",
+          "2020_0136",
+          "2020_0141",
+          "2020_0151"
+        ]
+      },
+      {
+        "sheet": 4,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_04.png",
+        "sample_ids": [
+          "2020_0157",
+          "2020_0159",
+          "2020_0176",
+          "2020_0180"
+        ]
+      },
+      {
+        "sheet": 5,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_05.png",
+        "sample_ids": [
+          "2020_0196",
+          "2020_0223",
+          "2020_0235",
+          "2020_0252"
+        ]
+      },
+      {
+        "sheet": 6,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_06.png",
+        "sample_ids": [
+          "2020_0263",
+          "2020_0267",
+          "2020_0282",
+          "2020_0326"
+        ]
+      },
+      {
+        "sheet": 7,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_07.png",
+        "sample_ids": [
+          "2020_0333",
+          "2020_0345",
+          "2020_0350",
+          "2020_0365"
+        ]
+      },
+      {
+        "sheet": 8,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_08.png",
+        "sample_ids": [
+          "2020_0379",
+          "2020_0386",
+          "2020_0404",
+          "2020_0406"
+        ]
+      },
+      {
+        "sheet": 9,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_09.png",
+        "sample_ids": [
+          "2020_0411",
+          "2020_0420",
+          "2020_0424",
+          "2020_0432"
+        ]
+      },
+      {
+        "sheet": 10,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_10.png",
+        "sample_ids": [
+          "2020_0433",
+          "2020_0446",
+          "2020_0006",
+          "2020_0007"
+        ]
+      },
+      {
+        "sheet": 11,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_11.png",
+        "sample_ids": [
+          "2020_0023",
+          "2020_0037",
+          "2020_0043",
+          "2020_0044"
+        ]
+      },
+      {
+        "sheet": 12,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_12.png",
+        "sample_ids": [
+          "2020_0066",
+          "2020_0068",
+          "2020_0074",
+          "2020_0085"
+        ]
+      },
+      {
+        "sheet": 13,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_13.png",
+        "sample_ids": [
+          "2020_0089",
+          "2020_0091",
+          "2020_0100",
+          "2020_0104"
+        ]
+      },
+      {
+        "sheet": 14,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_14.png",
+        "sample_ids": [
+          "2020_0114",
+          "2020_0117",
+          "2020_0119",
+          "2020_0149"
+        ]
+      },
+      {
+        "sheet": 15,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_15.png",
+        "sample_ids": [
+          "2020_0152",
+          "2020_0160",
+          "2020_0178",
+          "2020_0181"
+        ]
+      },
+      {
+        "sheet": 16,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_16.png",
+        "sample_ids": [
+          "2020_0182",
+          "2020_0183",
+          "2020_0204",
+          "2020_0227"
+        ]
+      },
+      {
+        "sheet": 17,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_17.png",
+        "sample_ids": [
+          "2020_0242",
+          "2020_0255",
+          "2020_0270",
+          "2020_0272"
+        ]
+      },
+      {
+        "sheet": 18,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_18.png",
+        "sample_ids": [
+          "2020_0298",
+          "2020_0305",
+          "2020_0306",
+          "2020_0307"
+        ]
+      },
+      {
+        "sheet": 19,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_19.png",
+        "sample_ids": [
+          "2020_0312",
+          "2020_0360",
+          "2020_0382",
+          "2020_0398"
+        ]
+      },
+      {
+        "sheet": 20,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2020\\review_20.png",
+        "sample_ids": [
+          "2020_0410",
+          "2020_0448"
+        ]
+      }
+    ],
+    "2025": [
+      {
+        "sheet": 1,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_01.png",
+        "sample_ids": [
+          "2025_0003",
+          "2025_0016",
+          "2025_0033",
+          "2025_0044"
+        ]
+      },
+      {
+        "sheet": 2,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_02.png",
+        "sample_ids": [
+          "2025_0048",
+          "2025_0051",
+          "2025_0053",
+          "2025_0059"
+        ]
+      },
+      {
+        "sheet": 3,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_03.png",
+        "sample_ids": [
+          "2025_0064",
+          "2025_0072",
+          "2025_0075",
+          "2025_0080"
+        ]
+      },
+      {
+        "sheet": 4,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_04.png",
+        "sample_ids": [
+          "2025_0089",
+          "2025_0095",
+          "2025_0131",
+          "2025_0135"
+        ]
+      },
+      {
+        "sheet": 5,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_05.png",
+        "sample_ids": [
+          "2025_0142",
+          "2025_0143",
+          "2025_0160",
+          "2025_0163"
+        ]
+      },
+      {
+        "sheet": 6,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_06.png",
+        "sample_ids": [
+          "2025_0170",
+          "2025_0173",
+          "2025_0176",
+          "2025_0177"
+        ]
+      },
+      {
+        "sheet": 7,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_07.png",
+        "sample_ids": [
+          "2025_0178",
+          "2025_0180",
+          "2025_0207",
+          "2025_0232"
+        ]
+      },
+      {
+        "sheet": 8,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_08.png",
+        "sample_ids": [
+          "2025_0233",
+          "2025_0254",
+          "2025_0268",
+          "2025_0272"
+        ]
+      },
+      {
+        "sheet": 9,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_09.png",
+        "sample_ids": [
+          "2025_0280",
+          "2025_0288",
+          "2025_0305",
+          "2025_0306"
+        ]
+      },
+      {
+        "sheet": 10,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_10.png",
+        "sample_ids": [
+          "2025_0315",
+          "2025_0319",
+          "2025_0335",
+          "2025_0364"
+        ]
+      },
+      {
+        "sheet": 11,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_11.png",
+        "sample_ids": [
+          "2025_0365",
+          "2025_0380",
+          "2025_0389",
+          "2025_0396"
+        ]
+      },
+      {
+        "sheet": 12,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_12.png",
+        "sample_ids": [
+          "2025_0413",
+          "2025_0423",
+          "2025_0424",
+          "2025_0435"
+        ]
+      },
+      {
+        "sheet": 13,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_13.png",
+        "sample_ids": [
+          "2025_0440",
+          "2025_0011",
+          "2025_0039",
+          "2025_0040"
+        ]
+      },
+      {
+        "sheet": 14,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_14.png",
+        "sample_ids": [
+          "2025_0045",
+          "2025_0060",
+          "2025_0061",
+          "2025_0086"
+        ]
+      },
+      {
+        "sheet": 15,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_15.png",
+        "sample_ids": [
+          "2025_0106",
+          "2025_0110",
+          "2025_0112",
+          "2025_0121"
+        ]
+      },
+      {
+        "sheet": 16,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_16.png",
+        "sample_ids": [
+          "2025_0127",
+          "2025_0140",
+          "2025_0154",
+          "2025_0159"
+        ]
+      },
+      {
+        "sheet": 17,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_17.png",
+        "sample_ids": [
+          "2025_0161",
+          "2025_0183",
+          "2025_0191",
+          "2025_0192"
+        ]
+      },
+      {
+        "sheet": 18,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_18.png",
+        "sample_ids": [
+          "2025_0201",
+          "2025_0239",
+          "2025_0251",
+          "2025_0265"
+        ]
+      },
+      {
+        "sheet": 19,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_19.png",
+        "sample_ids": [
+          "2025_0270",
+          "2025_0275",
+          "2025_0277",
+          "2025_0285"
+        ]
+      },
+      {
+        "sheet": 20,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_20.png",
+        "sample_ids": [
+          "2025_0289",
+          "2025_0290",
+          "2025_0293",
+          "2025_0301"
+        ]
+      },
+      {
+        "sheet": 21,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_21.png",
+        "sample_ids": [
+          "2025_0329",
+          "2025_0354",
+          "2025_0358",
+          "2025_0372"
+        ]
+      },
+      {
+        "sheet": 22,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_22.png",
+        "sample_ids": [
+          "2025_0385",
+          "2025_0386",
+          "2025_0397",
+          "2025_0402"
+        ]
+      },
+      {
+        "sheet": 23,
+        "path": "C:\\Users\\louis\\AppData\\Local\\Temp\\opencode\\phase05\\review_sheets\\2025\\review_23.png",
+        "sample_ids": [
+          "2025_0429",
+          "2025_0441"
+        ]
+      }
+    ]
+  }
+}

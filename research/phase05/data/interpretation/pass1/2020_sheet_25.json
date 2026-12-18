@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0217", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green cultivated fields at cross; wet S2 green-brown"},
+  {"sample_id": "2020_0218", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale tan bare plain; wet S2 orange-tan at cross"},
+  {"sample_id": "2020_0219", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale grey bare rocky ground; wet S2 brown terrain"},
+  {"sample_id": "2020_0220", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green shrubs and trees; wet S2 dark green-brown"},
+  {"sample_id": "2020_0221", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR grey grassy shrubland; wet S2 olive-brown green"},
+  {"sample_id": "2020_0222", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale orange sand sparse shrubs; wet S2 orange-tan"},
+  {"sample_id": "2020_0223", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR vegetated shoreline beside green water; wet S2 land"},
+  {"sample_id": "2020_0224", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale sand with speckled shrubs; wet S2 orange-tan"},
+  {"sample_id": "2020_0225", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR roofs and compound directly at cross among fields"}
+]

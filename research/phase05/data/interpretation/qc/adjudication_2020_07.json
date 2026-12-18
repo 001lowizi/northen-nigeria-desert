@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2020_0386",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "S2 wet dark green at cross; HR pale sand sparse shrubs"
+  },
+  {
+    "sample_id": "2020_0398",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "tan S2 wet/dry; HR mottled brown bare ground, tiny scattered specks"
+  },
+  {
+    "sample_id": "2020_0404",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "S2 wet dark olive-green; HR pale sand amid dense shrubs"
+  },
+  {
+    "sample_id": "2020_0406",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR rectangular cropland plots; S2 wet dark green at cross"
+  }
+]

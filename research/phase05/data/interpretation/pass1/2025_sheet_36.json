@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0316",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR shows dense dark canopy; wet S2 dark green at cross"
+  },
+  {
+    "sample_id": "2025_0317",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Dense roofs and roads at cross; grey settlement in S2"
+  },
+  {
+    "sample_id": "2025_0318",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Pale sandy ground with sparse shrubs; orange bare wet S2"
+  },
+  {
+    "sample_id": "2025_0319",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR dark channel edge; wet S2 tan river corridor"
+  },
+  {
+    "sample_id": "2025_0320",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Rectilinear dark plots in HR; green-brown field mosaic in S2"
+  },
+  {
+    "sample_id": "2025_0321",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grassy shrub plain; wet S2 mixed green-brown fields"
+  },
+  {
+    "sample_id": "2025_0322",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale bare soil with scattered shrubs; S2 tan-brown"
+  },
+  {
+    "sample_id": "2025_0323",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "Dense roofs and street grid at cross; grey S2 settlement"
+  },
+  {
+    "sample_id": "2025_0324",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR green fields and trees; dark green wet S2 at cross"
+  }
+]

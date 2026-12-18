@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0082", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR rectangular crop fields; wet S2 dark green at cross"},
+  {"sample_id": "2020_0083", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR fallow field with shrubs; wet S2 dark green-brown"},
+  {"sample_id": "2020_0084", "class": 1, "confidence": "high", "uncertain": false, "evidence": "featureless khaki HR; uniform orange-tan wet S2 at cross"},
+  {"sample_id": "2020_0085", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR village buildings and compounds at cross"},
+  {"sample_id": "2020_0086", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR sandy dry riverbed edge; wet S2 orange band"},
+  {"sample_id": "2020_0087", "class": 3, "confidence": "medium", "uncertain": false, "evidence": "HR settlement edge with road and buildings at cross"},
+  {"sample_id": "2020_0088", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR scattered shrubs over soil; wet S2 dark green-brown"},
+  {"sample_id": "2020_0089", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR pale sand with scattered shrubs; wet S2 orange-tan"},
+  {"sample_id": "2020_0090", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green-brown vegetated ground; wet S2 dark green at cross"}
+]

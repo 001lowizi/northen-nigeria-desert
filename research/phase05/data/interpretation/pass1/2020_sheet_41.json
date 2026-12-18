@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0363",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR tilled field rows; wet S2 mottled green-brown at cross"
+  },
+  {
+    "sample_id": "2020_0364",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dry field grid sparse trees; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2020_0365",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "green channel vegetation; dark patch at cross ambiguous pond or mud"
+  },
+  {
+    "sample_id": "2020_0366",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "bare tan soil sparse shrubs in both panels"
+  },
+  {
+    "sample_id": "2020_0367",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "dense buildings metal roofs and compounds at cross"
+  },
+  {
+    "sample_id": "2020_0368",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense dark-green shrub canopy; wet S2 mixed brown-green"
+  },
+  {
+    "sample_id": "2020_0369",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "bare pale sand with sparse shrubs; wet S2 orange soil"
+  },
+  {
+    "sample_id": "2020_0370",
+    "class": 4,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "smooth open water at cross in HR and S2 river"
+  },
+  {
+    "sample_id": "2020_0371",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "dense urban roofs and road at cross in HR"
+  }
+]

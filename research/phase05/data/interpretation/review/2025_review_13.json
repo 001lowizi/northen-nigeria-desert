@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0440", "class": 2, "confidence": "high", "uncertain": false, "evidence": "dark green patch at cross in HR and both S2 seasons"},
+  {"sample_id": "2025_0011", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR gridded field rows but wet S2 tan-brown at cross, dry-looking"},
+  {"sample_id": "2025_0039", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR compounds, roofs and yards at cross; grey settlement patch S2"},
+  {"sample_id": "2025_0040", "class": 4, "confidence": "medium", "uncertain": false, "evidence": "dark winding channel at cross in S2 wet/dry and HR"}
+]

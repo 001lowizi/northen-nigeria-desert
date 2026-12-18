@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0417",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR tan bare soil with sparse shrubs; S2 brown-orange"
+  },
+  {
+    "sample_id": "2020_0418",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale fallow field; wet S2 tan-brown at cross"
+  },
+  {
+    "sample_id": "2020_0419",
+    "class": 4,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark open water with green mats; S2 dark at cross"
+  },
+  {
+    "sample_id": "2020_0420",
+    "class": 3,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR village roofs and compounds around cross; exact surface mixed"
+  },
+  {
+    "sample_id": "2020_0421",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR orange bare soil between shrubs; wet S2 orange at cross"
+  },
+  {
+    "sample_id": "2020_0422",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale sand strip between green vegetation; S2 tan riverbed"
+  },
+  {
+    "sample_id": "2020_0423",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR roofs and compounds at cross; S2 settlement cluster"
+  },
+  {
+    "sample_id": "2020_0424",
+    "class": null,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR panel uniform blank beige, missing at cross"
+  },
+  {
+    "sample_id": "2020_0425",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR gridded planted rows; wet S2 mixed green-tan at cross"
+  }
+]

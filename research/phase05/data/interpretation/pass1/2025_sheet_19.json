@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0163",
+    "class": 4,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR featureless green; wet S2 pale greenish water-like area at cross"
+  },
+  {
+    "sample_id": "2025_0164",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered shrubs on tan soil; wet S2 dark olive-green at cross"
+  },
+  {
+    "sample_id": "2025_0165",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense dark green shrubs at cross; wet S2 green-brown mottle"
+  },
+  {
+    "sample_id": "2025_0166",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered shrubs on tan ground; wet S2 orange-tan at cross"
+  },
+  {
+    "sample_id": "2025_0167",
+    "class": 4,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark smooth water; wet S2 dark water at cross, nearby shoal"
+  },
+  {
+    "sample_id": "2025_0168",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR roofs, compounds and roads at cross; settlement in wet S2"
+  },
+  {
+    "sample_id": "2025_0169",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale tan ground with sparse shrubs at cross; wet S2 orange-brown"
+  },
+  {
+    "sample_id": "2025_0170",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR pale field patch at cross; wet S2 olive-green-gray, ambiguous"
+  },
+  {
+    "sample_id": "2025_0171",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale tan ground with scattered shrubs; wet S2 orange-brown at cross"
+  }
+]

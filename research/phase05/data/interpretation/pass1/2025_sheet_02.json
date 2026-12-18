@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0010",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered compounds and roofs around cross; wet S2 bare-brown"
+  },
+  {
+    "sample_id": "2025_0011",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR greenish-grey grass cover; wet S2 tan with green patches"
+  },
+  {
+    "sample_id": "2025_0012",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense village roofs and compounds at cross"
+  },
+  {
+    "sample_id": "2025_0013",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark green marsh vegetation beside channel; wet S2 mixed green"
+  },
+  {
+    "sample_id": "2025_0014",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-brown ground between shrub clumps; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0015",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense settlement buildings at cross; wet S2 built texture"
+  },
+  {
+    "sample_id": "2025_0016",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR uniform olive grass-like plain; wet S2 brown with green mottling"
+  },
+  {
+    "sample_id": "2025_0017",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR bare sandy ground with sparse trees; wet S2 orange-tan bare"
+  },
+  {
+    "sample_id": "2025_0018",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale bare field at cross; wet S2 orange-red fallow field"
+  }
+]

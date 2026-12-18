@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0066", "class": 2, "confidence": "low", "uncertain": true, "evidence": "cross at boundary of green vegetation and dark burnt/bare patch"},
+  {"sample_id": "2020_0068", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR shows cultivated field parcels, cross in green field; wet S2 mixed"},
+  {"sample_id": "2020_0074", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare soil with track; dry S2 dark drainage patterns nearby"},
+  {"sample_id": "2020_0085", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR shows settlement roofs, roads, compounds at cross"}
+]

@@ -1,0 +1,127 @@
+{
+  "query": "56_product_maps",
+  "method": {
+    "layout": "same 3x2 tile layout and palette as Phase 04 query 41",
+    "DW": "GOOGLE/DYNAMICWORLD/V1 annual mode, label collapsed through DW_TO4",
+    "WC": "ESA/WorldCover v100=2020, v200=2021, collapsed (no 2025 product)",
+    "note": "display rasters only; all statistics use the probability sample"
+  },
+  "products": {
+    "dw2020": {
+      "done": true,
+      "tile_hw": [
+        395,
+        760
+      ],
+      "frac_off_palette_gt20": 0.0,
+      "frac_off_palette_gt60": 0.0,
+      "mean_nearest_distance": 0.0,
+      "class_fraction": {
+        "1": 0.2581,
+        "2": 0.7223,
+        "3": 0.0094,
+        "4": 0.0103
+      }
+    },
+    "dw2025": {
+      "done": true,
+      "tile_hw": [
+        395,
+        760
+      ],
+      "frac_off_palette_gt20": 0.0,
+      "frac_off_palette_gt60": 0.0,
+      "mean_nearest_distance": 0.0,
+      "class_fraction": {
+        "1": 0.1539,
+        "2": 0.8196,
+        "3": 0.0117,
+        "4": 0.0147
+      }
+    },
+    "wc2020": {
+      "done": true,
+      "tile_hw": [
+        395,
+        760
+      ],
+      "frac_off_palette_gt20": 0.0,
+      "frac_off_palette_gt60": 0.0,
+      "mean_nearest_distance": 0.0,
+      "class_fraction": {
+        "1": 0.0132,
+        "2": 0.9731,
+        "3": 0.0063,
+        "4": 0.0074
+      }
+    },
+    "wc2021": {
+      "done": true,
+      "tile_hw": [
+        395,
+        760
+      ],
+      "frac_off_palette_gt20": 0.0,
+      "frac_off_palette_gt60": 0.0,
+      "mean_nearest_distance": 0.0,
+      "class_fraction": {
+        "1": 0.0112,
+        "2": 0.9741,
+        "3": 0.0072,
+        "4": 0.0076
+      }
+    }
+  },
+  "tiles": {
+    "dw2020": {
+      "r0c2": "ok@760px",
+      "r0c0": "ok@760px",
+      "r0c1": "ok@760px",
+      "r1c0": "ok@760px",
+      "r1c1": "ok@760px",
+      "r1c2": "ok@760px"
+    },
+    "dw2025": {
+      "r0c1": "ok@760px",
+      "r1c0": "ok@760px",
+      "r1c1": "ok@760px",
+      "r1c2": "ok@760px",
+      "r0c2": "ok@760px",
+      "r0c0": "ok@760px"
+    },
+    "wc2020": {
+      "r0c0": "ok@760px",
+      "r0c1": "ok@760px",
+      "r0c2": "ok@760px",
+      "r1c0": "ok@760px",
+      "r1c1": "ok@760px",
+      "r1c2": "ok@760px"
+    },
+    "wc2021": {
+      "r0c0": "ok@760px",
+      "r0c1": "ok@760px",
+      "r0c2": "ok@760px",
+      "r1c0": "ok@760px",
+      "r1c1": "ok@760px",
+      "r1c2": "ok@760px"
+    }
+  },
+  "_call_log": [
+    {
+      "op": "render+decode dw2020",
+      "seconds": 380.5
+    },
+    {
+      "op": "render+decode dw2025",
+      "seconds": 382.0
+    },
+    {
+      "op": "render+decode wc2020",
+      "seconds": 383.2
+    },
+    {
+      "op": "render+decode wc2021",
+      "seconds": 385.0
+    }
+  ]
+}

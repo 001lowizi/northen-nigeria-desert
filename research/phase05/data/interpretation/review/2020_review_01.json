@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0016", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR bare soil by fields; wet S2 brown with sparse green"},
+  {"sample_id": "2020_0025", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "wet S2 dark olive-green; HR dry trees on soil"},
+  {"sample_id": "2020_0027", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dense scattered shrubs; wet S2 green-mottled shrubland"},
+  {"sample_id": "2020_0029", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR bare soil by pond edge; wet S2 brown-green mixed"}
+]

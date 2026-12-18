@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0397", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR green cultivated field plots at cross; wet S2 greenish"},
+  {"sample_id": "2025_0398", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR green shrubland with trees; wet S2 dark green at cross"},
+  {"sample_id": "2025_0399", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale soil with sparse shrubs; wet S2 orange-tan at cross"},
+  {"sample_id": "2025_0400", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR pale field sparse shrubs; wet S2 dark green at cross"},
+  {"sample_id": "2025_0401", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR ribbed pale bare field at cross; wet S2 orange-tan"},
+  {"sample_id": "2025_0402", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR grey-tan bare soil sparse shrubs; wet S2 orange at cross"},
+  {"sample_id": "2025_0403", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare plain and track; wet S2 orange-brown at cross"},
+  {"sample_id": "2025_0404", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale sandy ground between tracks; wet S2 orange-tan at cross"},
+  {"sample_id": "2025_0405", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR pale sandy ground sparse shrubs; wet S2 dark green at cross"}
+]

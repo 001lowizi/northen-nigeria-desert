@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2025_0329",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse shrubs on tan soil; wet S2 tan at cross"
+  },
+  {
+    "sample_id": "2025_0354",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR cultivated plots; wet S2 tan at cross near water"
+  },
+  {
+    "sample_id": "2025_0358",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR bare tan ground and track; wet S2 tan/bare"
+  },
+  {
+    "sample_id": "2025_0372",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Wet S2 dark green at cross; HR scattered trees"
+  }
+]

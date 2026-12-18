@@ -1,0 +1,6 @@
+map_class,ref_bare,ref_vegetation,ref_built,ref_water,row_total
+bare,86,20,1,1,108
+vegetation,52,51,0,0,103
+built,44,17,44,0,105
+water,35,49,2,11,97
+col_total,217,137,47,12,413

@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0023", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR shows dark green cultivated plots at cross; wet S2 mixed brown-green"},
+  {"sample_id": "2020_0037", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR and dry S2 show tan bare soil with sparse scattered shrubs"},
+  {"sample_id": "2020_0043", "class": 1, "confidence": "high", "uncertain": false, "evidence": "cross on tan bare ground between green drainage bands in S2"},
+  {"sample_id": "2020_0044", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "pale bare surface at cross in HR, reddish-brown in wet S2; dark dry S2"}
+]

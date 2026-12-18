@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2025_0064",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR green shrub cover; wet S2 dark green at cross"
+  },
+  {
+    "sample_id": "2025_0072",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR field mosaic but wet S2 tan-bare at cross"
+  },
+  {
+    "sample_id": "2025_0075",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense dark-green canopy; both S2 seasons dark green"
+  },
+  {
+    "sample_id": "2025_0080",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale soil with scattered shrubs; wet S2 orange-brown"
+  }
+]

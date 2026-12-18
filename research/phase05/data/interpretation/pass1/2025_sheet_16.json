@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0136",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR fields with sparse trees; wet S2 orange bare at cross"
+  },
+  {
+    "sample_id": "2025_0137",
+    "class": 4,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "wet S2 dark smooth open water at cross; HR green speckled surface"
+  },
+  {
+    "sample_id": "2025_0138",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "uniform tan sand in both HR and wet S2"
+  },
+  {
+    "sample_id": "2025_0139",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR scattered shrubs and trees; wet S2 dark green at cross"
+  },
+  {
+    "sample_id": "2025_0140",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale dry sand channel at cross; wet S2 mixed green-brown"
+  },
+  {
+    "sample_id": "2025_0141",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse shrubs on tan soil; wet S2 orange at cross"
+  },
+  {
+    "sample_id": "2025_0142",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR shrub patch at cross; wet S2 orange, conflicting panels"
+  },
+  {
+    "sample_id": "2025_0143",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR pale bare fields; wet S2 olive-green-brown at cross, ambiguous"
+  },
+  {
+    "sample_id": "2025_0144",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR tan sandy ground at cross; scattered compounds nearby, S2 brown"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2020_0242",
+    "class": 3,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR clustered compounds/tracks near cross; S2 dark smudge on bare ground"
+  },
+  {
+    "sample_id": "2020_0255",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR shrub cover; wet S2 and Landsat green; dry S2 dark"
+  },
+  {
+    "sample_id": "2020_0270",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green field; dry S2 green corridor; wet S2 mixed green-brown"
+  },
+  {
+    "sample_id": "2020_0272",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered roofs and compounds around cross; S2 brown settlement speckle"
+  }
+]

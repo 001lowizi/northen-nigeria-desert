@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0190", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR orange bare sand with scattered shrubs; wet S2 orange-tan"},
+  {"sample_id": "2020_0191", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare sand/rock at cross; wet S2 tan-orange"},
+  {"sample_id": "2020_0192", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR cultivated field plots; wet S2 green-olive mottled"},
+  {"sample_id": "2020_0193", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR shrub grassland; wet S2 predominantly dark green"},
+  {"sample_id": "2020_0194", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR tilled cultivated fields with rows; wet S2 green-brown"},
+  {"sample_id": "2020_0195", "class": 3, "confidence": "medium", "uncertain": false, "evidence": "HR village edge, compounds and yards at cross"},
+  {"sample_id": "2020_0196", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR pale fallow field at cross; wet S2 tan-green mixed"},
+  {"sample_id": "2020_0197", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR tilled field at cross; wet S2 orange-brown bare"},
+  {"sample_id": "2020_0198", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale sand with scattered shrubs; wet S2 orange-tan"}
+]

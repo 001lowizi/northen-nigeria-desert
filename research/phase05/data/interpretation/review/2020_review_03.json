@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0135", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green marsh vegetation beside tan channel"},
+  {"sample_id": "2020_0136", "class": 2, "confidence": "high", "uncertain": false, "evidence": "dense shrubs/trees in HR; wet S2 dark green"},
+  {"sample_id": "2020_0141", "class": 2, "confidence": "low", "uncertain": true, "evidence": "cross at shore edge; S2 land, HR water adjacent"},
+  {"sample_id": "2020_0151", "class": 4, "confidence": "low", "uncertain": true, "evidence": "HR uniform dark water-like; S2 dark band maybe marsh"}
+]

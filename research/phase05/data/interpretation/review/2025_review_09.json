@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0280", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR vegetated ground beside pale sandy riverbed; wet S2 green-brown"},
+  {"sample_id": "2025_0288", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR open tan ground sparse shrubs; wet and dry S2 orange-brown bare"},
+  {"sample_id": "2025_0305", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "wet S2 dark olive-green speckled; Landsat wet dark green; HR shrubs"},
+  {"sample_id": "2025_0306", "class": 3, "confidence": "medium", "uncertain": false, "evidence": "HR settlement compounds, road and yard at cross; S2 dense built texture"}
+]

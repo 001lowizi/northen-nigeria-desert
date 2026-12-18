@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0091",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "dry brown field and sparse shrubs; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2020_0092",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "pale sandy ground and track; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2020_0093",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale bare plot; wet S2 brown-orange at cross"
+  },
+  {
+    "sample_id": "2020_0094",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "bright pale bare sand; wet S2 orange-tan at cross"
+  },
+  {
+    "sample_id": "2020_0095",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR cultivated fields; wet S2 dark green at cross"
+  },
+  {
+    "sample_id": "2020_0096",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR settlement roofs, compounds and tracks around cross"
+  },
+  {
+    "sample_id": "2020_0097",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR pale bare soil with sparse shrubs; S2 mixed olive-brown"
+  },
+  {
+    "sample_id": "2020_0098",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense roofs, compounds and road at cross"
+  },
+  {
+    "sample_id": "2020_0099",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green cultivated field; wet S2 green-olive at cross"
+  }
+]

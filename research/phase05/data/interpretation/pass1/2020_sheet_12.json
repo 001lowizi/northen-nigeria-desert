@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0100",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense green vegetation; wet S2 dark green-olive at cross"
+  },
+  {
+    "sample_id": "2020_0101",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale dry field; wet S2 orange-red at cross"
+  },
+  {
+    "sample_id": "2020_0102",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense dark green tree/shrub canopy; S2 olive-green"
+  },
+  {
+    "sample_id": "2020_0103",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale fallow plot amid fields; wet S2 orange-brown"
+  },
+  {
+    "sample_id": "2020_0104",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR uniform tan bare field; wet S2 orange-red at cross"
+  },
+  {
+    "sample_id": "2020_0105",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale sand riverbed; wet S2 tan channel at cross"
+  },
+  {
+    "sample_id": "2020_0106",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense settlement roofs, compounds and roads at cross"
+  },
+  {
+    "sample_id": "2020_0107",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense green tree/shrub canopy; wet S2 dark green"
+  },
+  {
+    "sample_id": "2020_0108",
+    "class": null,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "TOP HR uniform grey; S2 pale smooth patch ambiguous"
+  }
+]

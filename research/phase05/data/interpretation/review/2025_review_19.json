@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0270", "class": 1, "confidence": "high", "uncertain": false, "evidence": "Tan bare soil with isolated dark shrubs in HR; orange-tan S2 wet"},
+  {"sample_id": "2025_0275", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR cultivated plots at cross; olive-green wet-S2 near orange edge"},
+  {"sample_id": "2025_0277", "class": 1, "confidence": "low", "uncertain": true, "evidence": "Cross on brownish field patch in wet-S2 cropland mosaic; HR plots"},
+  {"sample_id": "2025_0285", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "Dark greenish wet-S2 at cross; HR grey-green shrubby field"}
+]

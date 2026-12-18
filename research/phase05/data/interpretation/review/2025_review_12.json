@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0413", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "dark olive patch at cross both S2 seasons; HR green patch edge"},
+  {"sample_id": "2025_0423", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "grey-green mottled HR with field grid; olive-green wet S2 at cross"},
+  {"sample_id": "2025_0424", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense roofs, compounds and roads at cross; grey settlement S2"},
+  {"sample_id": "2025_0435", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR bare track junction, scattered compounds nearby; brown bare fields S2"}
+]

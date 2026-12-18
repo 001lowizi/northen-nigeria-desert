@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0157", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR dense green canopy; S2 tan ribbon at cross"},
+  {"sample_id": "2020_0159", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR sparse shrubs on brown soil; wet S2 olive-brown"},
+  {"sample_id": "2020_0176", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR rectangular green cropland fields at cross"},
+  {"sample_id": "2020_0180", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR pale patch in dark basin; S2 dry water nearby"}
+]

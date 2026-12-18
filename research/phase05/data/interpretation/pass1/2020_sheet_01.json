@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0001", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR cultivated fields and trees; wet S2 green-brown mosaic"},
+  {"sample_id": "2020_0002", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR dense green fields; wet S2 dark vegetated mosaic"},
+  {"sample_id": "2020_0003", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "tan bare ground dominates; sparse scattered shrubs at cross"},
+  {"sample_id": "2020_0004", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense roofs, buildings and streets at cross"},
+  {"sample_id": "2020_0005", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR dark shrub cover; wet S2 uniformly dark green"},
+  {"sample_id": "2020_0006", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR trees/shrubs over tan soil; wet S2 dark olive"},
+  {"sample_id": "2020_0007", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR orange bare soil with sparse shrubs; S2 tan-orange"},
+  {"sample_id": "2020_0008", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "wet S2 dark green; HR grey-green dry grass/soil"},
+  {"sample_id": "2020_0009", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "wet S2 olive-green mosaic; HR pale soil with patches"}
+]

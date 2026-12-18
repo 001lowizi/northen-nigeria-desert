@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0235",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR green grass and shrub cover at cross; S2 dark vegetated"
+  },
+  {
+    "sample_id": "2025_0236",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense roofs and streets at cross"
+  },
+  {
+    "sample_id": "2025_0237",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR tan bare field plots; S2 orange-brown with sparse specks"
+  },
+  {
+    "sample_id": "2025_0238",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR buildings, compounds and street at cross"
+  },
+  {
+    "sample_id": "2025_0239",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-brown bare ground between isolated shrubs; S2 orange soil"
+  },
+  {
+    "sample_id": "2025_0240",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse grey-green ground with shrubs; S2 red-brown at cross"
+  },
+  {
+    "sample_id": "2025_0241",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale tan fallow fields; S2 orange-brown mosaic at cross"
+  },
+  {
+    "sample_id": "2025_0242",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR green fields with trees; S2 dark green cropland"
+  },
+  {
+    "sample_id": "2025_0243",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale bare ground with scattered trees; S2 orange-brown"
+  }
+]

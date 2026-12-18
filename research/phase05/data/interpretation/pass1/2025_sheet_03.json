@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0019",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark green vegetated ground; wet S2 dark olive-green-brown"
+  },
+  {
+    "sample_id": "2025_0020",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR village buildings and compounds at cross"
+  },
+  {
+    "sample_id": "2025_0021",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale sand with sparse shrub specks; wet S2 mixed field edge"
+  },
+  {
+    "sample_id": "2025_0022",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale bare sand with sparse dark patches; wet S2 orange-brown bare"
+  },
+  {
+    "sample_id": "2025_0023",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR tan sandy flat beside water; wet S2 greenish-brown at cross"
+  },
+  {
+    "sample_id": "2025_0024",
+    "class": 4,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Both panels dark smooth surface at cross, likely open water"
+  },
+  {
+    "sample_id": "2025_0025",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR green fields with trees; wet S2 dark green vegetation"
+  },
+  {
+    "sample_id": "2025_0026",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-tan ground with sparse specks; wet S2 tan-brown bare"
+  },
+  {
+    "sample_id": "2025_0027",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale bare soil with sparse tufts; wet S2 tan-brown at cross"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0163",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale harvested field at cross; wet S2 orange-brown bare patch"
+  },
+  {
+    "sample_id": "2020_0164",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale sand with scattered shrubs; wet S2 tan-orange at cross"
+  },
+  {
+    "sample_id": "2020_0165",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark green gridded cropped plots; wet S2 dark green-brown at cross"
+  },
+  {
+    "sample_id": "2020_0166",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey ground with scattered shrubs, small structures nearby; S2 tan-brown"
+  },
+  {
+    "sample_id": "2020_0167",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR bare grey-brown plain with tracks; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2020_0168",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale tan field with scattered trees; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2020_0169",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense village roofs and compounds surrounding cross"
+  },
+  {
+    "sample_id": "2020_0170",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR green trees and shrubs at cross; wet S2 dark green dominant"
+  },
+  {
+    "sample_id": "2020_0171",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-green dissected slope at cross; wet S2 tan-orange bare"
+  }
+]

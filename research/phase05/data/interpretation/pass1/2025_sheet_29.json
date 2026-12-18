@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0253",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense speckled shrub-grass cover; S2 mottled green-brown"
+  },
+  {
+    "sample_id": "2025_0254",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR pale sandy ground with scattered trees; S2 dark olive edge"
+  },
+  {
+    "sample_id": "2025_0255",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green cultivated fields beside track; S2 green-brown mosaic"
+  },
+  {
+    "sample_id": "2025_0256",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR large grey-roofed buildings at cross"
+  },
+  {
+    "sample_id": "2025_0257",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale bare ground with isolated shrubs; S2 olive-brown"
+  },
+  {
+    "sample_id": "2025_0258",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green fields and shrubs by road; S2 dark green-brown"
+  },
+  {
+    "sample_id": "2025_0259",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale sand by dry riverbed; S2 braided pale sand"
+  },
+  {
+    "sample_id": "2025_0260",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dark green shrub cover; S2 dark green dense vegetation"
+  },
+  {
+    "sample_id": "2025_0261",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale bare ground with scattered shrubs; S2 orange-brown"
+  }
+]

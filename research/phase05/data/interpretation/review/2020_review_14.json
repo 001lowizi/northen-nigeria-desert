@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0114", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR greenish grass/wetland cover; wet S2 brownish-green at cross"},
+  {"sample_id": "2020_0117", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR and S2 show orange-tan bare soil with scattered trees"},
+  {"sample_id": "2020_0119", "class": 1, "confidence": "high", "uncertain": false, "evidence": "orange-red bare ground at cross in wet and dry S2"},
+  {"sample_id": "2020_0149", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR shows green trees/shrubs; S2 green-brown at cross"}
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0264",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR tan dry field and tracks; wet S2 orange-tan at cross"
+  },
+  {
+    "sample_id": "2020_0265",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense dark-green shrub/tree cover at cross; S2 dark green"
+  },
+  {
+    "sample_id": "2020_0266",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR village compounds, roofs and tracks at cross; S2 settlement"
+  },
+  {
+    "sample_id": "2020_0267",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR pale fallow field; wet S2 olive-green-brown at cross"
+  },
+  {
+    "sample_id": "2020_0268",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense green trees/shrubs at cross; S2 dark green-brown"
+  },
+  {
+    "sample_id": "2020_0269",
+    "class": 4,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR smooth green-grey water body at cross; S2 mixed tan-green"
+  },
+  {
+    "sample_id": "2020_0270",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR bright green grass/crop at cross; wet S2 green-brown"
+  },
+  {
+    "sample_id": "2020_0271",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR uniform tan bare sand/soil; S2 pale yellow-tan at cross"
+  },
+  {
+    "sample_id": "2020_0272",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-green shrub/grass with pale specks; S2 dark green at cross"
+  }
+]

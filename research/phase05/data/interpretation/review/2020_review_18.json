@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2020_0298",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR tan sandbar beside dark vegetation; wet S2 tan braided floodplain"
+  },
+  {
+    "sample_id": "2020_0305",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "wet S2 green-brown boundary at cross; HR sparse olive cover; dry S2 brown"
+  },
+  {
+    "sample_id": "2020_0306",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR mottled green-gray shrub/grass; wet S2 green-brown mix; Landsat green-gray"
+  },
+  {
+    "sample_id": "2020_0307",
+    "class": 3,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR gridded compounds and road; cross on grey plot; wet S2 bare-orange"
+  }
+]

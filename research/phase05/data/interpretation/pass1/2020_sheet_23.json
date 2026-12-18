@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0199", "class": 3, "confidence": "medium", "uncertain": false, "evidence": "HR village buildings and compounds at cross edge"},
+  {"sample_id": "2020_0200", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare sand by track; wet S2 orange"},
+  {"sample_id": "2020_0201", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR cultivated field plots; wet S2 olive-green at cross"},
+  {"sample_id": "2020_0202", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale sand with scattered shrubs; wet S2 orange-brown"},
+  {"sample_id": "2020_0203", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR dark bare fields and tracks; wet S2 orange-brown"},
+  {"sample_id": "2020_0204", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale sand scattered shrubs; wet S2 orange-red"},
+  {"sample_id": "2020_0205", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale sand with scattered bush; wet S2 orange-tan"},
+  {"sample_id": "2020_0206", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR grassy shrub cover; wet S2 olive-green patch"},
+  {"sample_id": "2020_0207", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark dense vegetation edge; wet S2 olive-green"}
+]

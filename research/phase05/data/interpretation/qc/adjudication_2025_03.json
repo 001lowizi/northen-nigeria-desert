@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0106", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR tan field with sparse shrubs; wet S2 tan-brown"},
+  {"sample_id": "2025_0110", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR tan soil with scattered shrubs; wet S2 tan-orange"},
+  {"sample_id": "2025_0131", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark-green canopy at cross; S2 dark green-black"},
+  {"sample_id": "2025_0143", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale rectilinear bare fields; wet S2 tan-brown at cross"}
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0001",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR scattered shrubs and grass; wet S2 predominantly dark green-brown"
+  },
+  {
+    "sample_id": "2025_0002",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR bare sandy ground with tracks; wet S2 orange-brown bare"
+  },
+  {
+    "sample_id": "2025_0003",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR dark green wet marsh; wet S2 brown-orange conflicting"
+  },
+  {
+    "sample_id": "2025_0004",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale bare soil with track; wet S2 orange-red bare"
+  },
+  {
+    "sample_id": "2025_0005",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR speckled shrub-grassland; wet S2 green-brown cropland mosaic"
+  },
+  {
+    "sample_id": "2025_0006",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR cultivated fields with trees; wet S2 dark green"
+  },
+  {
+    "sample_id": "2025_0007",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale sandy-rocky streaks, no vegetation; wet S2 tan bare"
+  },
+  {
+    "sample_id": "2025_0008",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR speckled shrubs and grass tufts; wet S2 mixed green-tan fields"
+  },
+  {
+    "sample_id": "2025_0009",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green cultivated plots; wet S2 green-brown cropland"
+  }
+]

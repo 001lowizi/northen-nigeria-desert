@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0118",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "pale fallow fields in HR; wet S2 bright orange at cross"
+  },
+  {
+    "sample_id": "2025_0119",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale field with shrubs; wet S2 dark olive-green"
+  },
+  {
+    "sample_id": "2025_0120",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale sparse field; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0121",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense shrubs beside pale field; wet S2 dark green"
+  },
+  {
+    "sample_id": "2025_0122",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale field; wet S2 orange-brown patch at cross"
+  },
+  {
+    "sample_id": "2025_0123",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale soil with sparse shrubs; wet S2 olive-brown"
+  },
+  {
+    "sample_id": "2025_0124",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "pale bare field at cross in both panels"
+  },
+  {
+    "sample_id": "2025_0125",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "pale tan field in HR; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0126",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale soil scattered shrubs; wet S2 dark olive-green"
+  }
+]

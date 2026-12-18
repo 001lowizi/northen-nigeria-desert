@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0217", "class": 2, "confidence": "high", "uncertain": false, "evidence": "green cultivated fields at cross in HR; S2 dark green strip"},
+  {"sample_id": "2025_0218", "class": 3, "confidence": "high", "uncertain": false, "evidence": "large roofed compound and roads at cross in HR"},
+  {"sample_id": "2025_0219", "class": 1, "confidence": "high", "uncertain": false, "evidence": "orange-tan bare ground with sparse shrubs; wet S2 orange"},
+  {"sample_id": "2025_0220", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "pale tan fallow field at cross; wet S2 orange-brown"},
+  {"sample_id": "2025_0221", "class": 1, "confidence": "high", "uncertain": false, "evidence": "pale bare ground with sparse trees; wet S2 orange-red"},
+  {"sample_id": "2025_0222", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "pale green rowed crop field at cross in HR"},
+  {"sample_id": "2025_0223", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "pale sandy bare clearing at cross in HR; wet S2 mixed"},
+  {"sample_id": "2025_0224", "class": 3, "confidence": "medium", "uncertain": false, "evidence": "settlement edge buildings and compounds around cross in HR"},
+  {"sample_id": "2025_0225", "class": 3, "confidence": "high", "uncertain": false, "evidence": "buildings, compounds and yards at cross in HR"}
+]

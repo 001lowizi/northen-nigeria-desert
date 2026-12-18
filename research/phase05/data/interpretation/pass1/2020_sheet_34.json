@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0300", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR green vegetated floodplain; wet S2 dark green at cross"},
+  {"sample_id": "2020_0301", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale sand with scattered shrubs; wet S2 orange-brown at cross"},
+  {"sample_id": "2020_0302", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale open ground among compounds; wet S2 orange-tan"},
+  {"sample_id": "2020_0303", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green-grey cultivated fields; wet S2 patchwork green-brown at cross"},
+  {"sample_id": "2020_0304", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dense dark shrubs at cross; wet S2 mottled orange and green"},
+  {"sample_id": "2020_0305", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green-grey field at cross; wet S2 olive-brown and tan"},
+  {"sample_id": "2020_0306", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR uniform dark grey-green vegetation; wet S2 dark green-brown at cross"},
+  {"sample_id": "2020_0307", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR pale bare ground with sparse shrubs and road; wet S2 orange"},
+  {"sample_id": "2020_0308", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR pale sandy ground with scattered trees; wet S2 orange-tan bare"}
+]

@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0178", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR parcelled fields; wet S2 dark olive-green at cross near riverbed"},
+  {"sample_id": "2025_0180", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "wet S2 dark green at cross; HR scattered shrubs on sandy soil"},
+  {"sample_id": "2025_0207", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR dense dark green woody cover; wet S2 dark green at cross"},
+  {"sample_id": "2025_0232", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR featureless tan; wet S2 olive-brown; dry S2 green; signals conflict"}
+]

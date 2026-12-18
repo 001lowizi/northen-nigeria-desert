@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0170", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR tan bare ground with sparse dark shrubs; wet S2 brownish-olive mix"},
+  {"sample_id": "2025_0173", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "cross on dark vegetated riverbank; open water just beside in HR"},
+  {"sample_id": "2025_0176", "class": 2, "confidence": "low", "uncertain": true, "evidence": "dark green wet S2 and olive dry S2 suggest wetland; HR smooth ambiguous"},
+  {"sample_id": "2025_0177", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark green woody cover; wet S2 green-brown vegetated mosaic"}
+]

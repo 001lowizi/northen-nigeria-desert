@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0379", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale tan cleared ground at cross; wet S2 tan amid green"},
+  {"sample_id": "2025_0380", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR uniform solid green; wet S2 tan-grey at cross"},
+  {"sample_id": "2025_0381", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR dark mottled rocky ground; wet S2 orange-brown at cross"},
+  {"sample_id": "2025_0382", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark uniform canopy; wet S2 dark green at cross"},
+  {"sample_id": "2025_0383", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale sand ground at cross; wet S2 orange-brown"},
+  {"sample_id": "2025_0384", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR shrub canopy at cross; wet S2 dark green-brown"},
+  {"sample_id": "2025_0385", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR uniform pale grey-tan bare soil; wet S2 brown-orange"},
+  {"sample_id": "2025_0386", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale tan soil with sparse shrubs; wet S2 orange-tan"},
+  {"sample_id": "2025_0387", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR bare sand sparse shrubs; wet S2 dark olive-green at cross"}
+]

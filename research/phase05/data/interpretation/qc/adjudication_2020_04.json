@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2020_0149",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR brown fallow plots; wet S2 tan-brown at cross"
+  },
+  {
+    "sample_id": "2020_0159",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR mottled green shrubs; wet S2 tan at cross"
+  },
+  {
+    "sample_id": "2020_0196",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale fallow beside green drainage; wet S2 tan at cross"
+  },
+  {
+    "sample_id": "2020_0242",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "Wet S2 dark olive patch at cross; HR mottled grey-green"
+  }
+]

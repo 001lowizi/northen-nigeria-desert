@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0315", "class": 3, "confidence": "medium", "uncertain": false, "evidence": "HR cluster of pale roofs at cross amid green fields; small hamlet"},
+  {"sample_id": "2025_0319", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare ground above sandy channel; wet S2 tan at cross"},
+  {"sample_id": "2025_0335", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "wet and dry S2 orange-brown bare at cross; Landsat tan; HR darker"},
+  {"sample_id": "2025_0364", "class": 3, "confidence": "low", "uncertain": true, "evidence": "HR pale speckled cluster amid green, possible roofs; S2 mixed green-brown"}
+]

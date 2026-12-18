@@ -1,0 +1,4 @@
+[
+  {"sample_id": "2025_0365", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR dark brown mud patch at cross; wet S2 olive-brown"},
+  {"sample_id": "2025_0424", "class": 3, "confidence": "medium", "uncertain": false, "evidence": "HR compounds adjacent at cross; S2 wet dark settlement cluster at point"}
+]

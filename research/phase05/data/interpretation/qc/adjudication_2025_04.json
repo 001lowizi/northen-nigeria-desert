@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2025_0160",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR compound roofs at cross; wet S2 mixed green-brown"
+  },
+  {
+    "sample_id": "2025_0170",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale fallow field, sparse shrubs; Landsat wet tan"
+  },
+  {
+    "sample_id": "2025_0173",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green wetland/riverbank at cross; S2 dark green, no open water"
+  },
+  {
+    "sample_id": "2025_0176",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense dark-green vegetation at cross; S2 dark green both seasons"
+  }
+]

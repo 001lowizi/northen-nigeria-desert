@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0152", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR shows dense town buildings and roads at cross"},
+  {"sample_id": "2020_0160", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR and S2 show tan bare ground with scattered shrubs"},
+  {"sample_id": "2020_0178", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR shows village compounds, roofs and roads at cross"},
+  {"sample_id": "2020_0181", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare field, orange-tan in dry S2; wet S2 mixed"}
+]

@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0289", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR parcelled field at cross; wet S2 orange-red mixed green"},
+  {"sample_id": "2025_0290", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark green field patch at cross; wet S2 olive-green"},
+  {"sample_id": "2025_0291", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR tan bare ground with isolated shrubs; wet S2 orange-tan at cross"},
+  {"sample_id": "2025_0292", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR green field cover; wet S2 dark green at cross"},
+  {"sample_id": "2025_0293", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale tan open ground beside dark depression; wet S2 olive-brown at cross"},
+  {"sample_id": "2025_0294", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dense dark shrub canopy at cross; wet S2 olive-green mottled"},
+  {"sample_id": "2025_0295", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR green field cover at cross; wet S2 dark green"},
+  {"sample_id": "2025_0296", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR parcelled cropland fields at cross; wet S2 orange-tan with green"},
+  {"sample_id": "2025_0297", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale tan soil with scattered shrubs; wet S2 orange-tan at cross"}
+]

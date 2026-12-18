@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0127",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense green crop rows; S2 dark green at cross"
+  },
+  {
+    "sample_id": "2025_0128",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale rocky bare slope; S2 brown-orange at cross"
+  },
+  {
+    "sample_id": "2025_0129",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale bare rocky slope; S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0130",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR cultivated plots and trees; S2 olive-green at cross"
+  },
+  {
+    "sample_id": "2025_0131",
+    "class": 4,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR dark patch at cross; S2 black smooth area"
+  },
+  {
+    "sample_id": "2025_0132",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "pale bare field with sparse shrubs in both panels"
+  },
+  {
+    "sample_id": "2025_0133",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale fields and trees; S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0134",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale fallow field; S2 brown-olive at cross"
+  },
+  {
+    "sample_id": "2025_0135",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR pale gray flat; S2 dark mottled ambiguous"
+  }
+]

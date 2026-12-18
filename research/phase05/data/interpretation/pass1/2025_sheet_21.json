@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0181", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "green wet S2 swath and HR wetland vegetation at cross"},
+  {"sample_id": "2025_0182", "class": 2, "confidence": "high", "uncertain": false, "evidence": "dense dark shrub and tree cover at cross"},
+  {"sample_id": "2025_0183", "class": 3, "confidence": "high", "uncertain": false, "evidence": "buildings, compounds and road at cross in HR"},
+  {"sample_id": "2025_0184", "class": 4, "confidence": "medium", "uncertain": false, "evidence": "dark smooth water surface with floating specks in HR"},
+  {"sample_id": "2025_0185", "class": 1, "confidence": "high", "uncertain": false, "evidence": "sandy bare ground, scattered shrubs in HR; wet S2 brown"},
+  {"sample_id": "2025_0186", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "mottled shrub and grass cover; wet S2 olive-green"},
+  {"sample_id": "2025_0187", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "wet S2 orange-brown with sparse specks; scattered HR shrubs"},
+  {"sample_id": "2025_0188", "class": 2, "confidence": "high", "uncertain": false, "evidence": "green branching vegetation at cross in both panels"},
+  {"sample_id": "2025_0189", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "pale tan dry field in HR; wet S2 dark brown"}
+]

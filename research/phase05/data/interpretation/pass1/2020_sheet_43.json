@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0381",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "bare pink-tan sand sparse shrubs HR; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2020_0382",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "rippled bare sand dune in both panels"
+  },
+  {
+    "sample_id": "2020_0383",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "grey-green sparse grass/shrub cover in both panels"
+  },
+  {
+    "sample_id": "2020_0384",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "dense dark-green shrub canopy at cross both panels"
+  },
+  {
+    "sample_id": "2020_0385",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "wet S2 green at cross; HR speckled dry grass cover"
+  },
+  {
+    "sample_id": "2020_0386",
+    "class": 1,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "cross on boundary pale bare sand and green channel strip"
+  },
+  {
+    "sample_id": "2020_0387",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "village compounds buildings and roads at cross HR"
+  },
+  {
+    "sample_id": "2020_0388",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dense low shrubs; wet S2 mottled orange-green at cross"
+  },
+  {
+    "sample_id": "2020_0389",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "dense urban roofs and streets at cross HR"
+  }
+]

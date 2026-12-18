@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0190", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "wet S2 orange-brown field; sparse dry cover in HR"},
+  {"sample_id": "2025_0191", "class": 3, "confidence": "high", "uncertain": false, "evidence": "roofs, compounds and roads immediately around cross in HR"},
+  {"sample_id": "2025_0192", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green vegetated lobe at cross; dark wet S2"},
+  {"sample_id": "2025_0193", "class": 1, "confidence": "high", "uncertain": false, "evidence": "pale dry field with sparse trees; wet S2 orange-brown"},
+  {"sample_id": "2025_0194", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "grassy HR field with scattered trees; wet S2 dark"},
+  {"sample_id": "2025_0195", "class": 3, "confidence": "high", "uncertain": false, "evidence": "buildings and tracks clustered around cross in HR"},
+  {"sample_id": "2025_0196", "class": 1, "confidence": "high", "uncertain": false, "evidence": "pale sandy ground with scattered shrubs; wet S2 orange"},
+  {"sample_id": "2025_0197", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "wet S2 dark green field; HR dense low cover"},
+  {"sample_id": "2025_0198", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "greenish grass and shrub cover at cross in HR"}
+]

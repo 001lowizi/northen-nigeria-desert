@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2025_0011", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR gridded field rows; wet S2 mixed tan-green"},
+  {"sample_id": "2025_0016", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR olive grass and scattered shrubs; wet S2 brown-green"},
+  {"sample_id": "2025_0040", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green vegetation in winding channel; no open water"},
+  {"sample_id": "2025_0044", "class": 2, "confidence": "high", "uncertain": false, "evidence": "dense dark-green tree and shrub cover at cross"}
+]

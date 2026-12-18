@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0226",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR green cultivated field with tree; S2 field mosaic"
+  },
+  {
+    "sample_id": "2025_0227",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR bare sandy channel; S2 red-brown with sparse shrub specks"
+  },
+  {
+    "sample_id": "2025_0228",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR clear roofs, compounds and streets at cross"
+  },
+  {
+    "sample_id": "2025_0229",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale bare sand with scattered trees; S2 orange-brown"
+  },
+  {
+    "sample_id": "2025_0230",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green vegetation strip at cross beside bare soil; S2 dark green band"
+  },
+  {
+    "sample_id": "2025_0231",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR tan open ground with few shrubs; S2 brown"
+  },
+  {
+    "sample_id": "2025_0232",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "TOP grey featureless; S2 green-grey mottled mosaic at cross"
+  },
+  {
+    "sample_id": "2025_0233",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "settlement edge; cross on tree or open ground, mixed"
+  },
+  {
+    "sample_id": "2025_0234",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense green tree and grass cover at cross; S2 dark green"
+  }
+]

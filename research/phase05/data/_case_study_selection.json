@@ -1,0 +1,10 @@
+{
+  "themes": {
+    "bare_to_veg": "2020_0206",
+    "bare_veg": "2025_0428",
+    "sparse_veg": "2025_0239",
+    "veg_built": "2020_0187",
+    "water": "2020_0298"
+  },
+  "note": "preferred illustrative points (each has all four imagery panels cached, its display-grid pixel equals its map class, and it satisfies the theme predicate) with an automatic fallback; see fig_case_<theme>.png"
+}

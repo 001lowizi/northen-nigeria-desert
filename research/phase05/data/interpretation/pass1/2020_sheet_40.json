@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0354",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dark green grass/shrub rows; wet S2 dark green/brown"
+  },
+  {
+    "sample_id": "2020_0355",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale bare soil with sparse shrubs; wet S2 orange bare"
+  },
+  {
+    "sample_id": "2020_0356",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale fallow field among crops; wet S2 tan/brown"
+  },
+  {
+    "sample_id": "2020_0357",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse shrubs on pale soil; wet S2 dark green/brown"
+  },
+  {
+    "sample_id": "2020_0358",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR village roofs, compounds and road at cross"
+  },
+  {
+    "sample_id": "2020_0359",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "uniform tan sand in both panels; no cover at cross"
+  },
+  {
+    "sample_id": "2020_0360",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR rowed fields with scattered trees; wet S2 cross orange/tan"
+  },
+  {
+    "sample_id": "2020_0361",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dark green vegetation beside pale channel; S2 dark green"
+  },
+  {
+    "sample_id": "2020_0362",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green-grey vegetated ground; wet S2 dark green/brown"
+  }
+]

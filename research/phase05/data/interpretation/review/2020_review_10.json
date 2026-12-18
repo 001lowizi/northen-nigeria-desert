@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0433", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR and S2 wet-dry uniform tan sand at cross; Landsat yellow"},
+  {"sample_id": "2020_0446", "class": 2, "confidence": "high", "uncertain": false, "evidence": "wet S2 dark green vegetation at cross; HR green-grey fields"},
+  {"sample_id": "2020_0006", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR dense dark-green shrubs; wet S2 dark green at cross"},
+  {"sample_id": "2020_0007", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR orange-tan soil with sparse shrubs; wet S2 tan-brown"}
+]

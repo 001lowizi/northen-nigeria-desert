@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0426",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense roofs and streets at cross; S2 settlement cluster"
+  },
+  {
+    "sample_id": "2020_0427",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense shrub and tree canopy; wet S2 dark green"
+  },
+  {
+    "sample_id": "2020_0428",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale tan field; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2020_0429",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-brown bare plain with sparse shrubs; S2 orange bare"
+  },
+  {
+    "sample_id": "2020_0430",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR roads and buildings at cross; S2 dense settlement"
+  },
+  {
+    "sample_id": "2020_0431",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR mottled grass and shrubs; wet S2 dark olive-green"
+  },
+  {
+    "sample_id": "2020_0432",
+    "class": null,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR panel uniform blank beige, missing at cross"
+  },
+  {
+    "sample_id": "2020_0433",
+    "class": 4,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR smooth tan with green swirls; S2 pale smooth basin"
+  },
+  {
+    "sample_id": "2020_0434",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale sand beside dark strip; S2 orange bare at cross"
+  }
+]

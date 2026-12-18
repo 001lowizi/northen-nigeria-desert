@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0399",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "cross on floodplain vegetation beside green HR river, wet S2 brown-green"
+  },
+  {
+    "sample_id": "2020_0400",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "village compounds roofs and trees at cross HR"
+  },
+  {
+    "sample_id": "2020_0401",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "bare tan plain scattered shrubs; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2020_0402",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "pale bare sand at cross among sparse shrubs both panels"
+  },
+  {
+    "sample_id": "2020_0403",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale track through grey-green shrubland; wet S2 dark green"
+  },
+  {
+    "sample_id": "2020_0404",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR pale sandy clearing with shrubs; wet S2 dark green cross"
+  },
+  {
+    "sample_id": "2020_0405",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR cultivated field with crop rows; wet S2 brown-green"
+  },
+  {
+    "sample_id": "2020_0406",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "cross at bare plot and green field edge; wet S2 dark green"
+  },
+  {
+    "sample_id": "2020_0407",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "bare tan sand scattered shrubs; wet S2 orange-tan at cross"
+  }
+]

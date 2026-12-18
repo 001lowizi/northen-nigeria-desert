@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0064", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR pale ground with scattered shrubs; wet S2 dark olive-green"},
+  {"sample_id": "2025_0065", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR scattered trees over tan soil; wet S2 dark green-olive"},
+  {"sample_id": "2025_0066", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR tan bare soil sparse shrubs; wet S2 bright orange-red"},
+  {"sample_id": "2025_0067", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare field sparse trees; wet S2 brown-olive"},
+  {"sample_id": "2025_0068", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale field with sparse trees, track at cross"},
+  {"sample_id": "2025_0069", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR scattered shrubs over pale soil; wet S2 orange-brown"},
+  {"sample_id": "2025_0070", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR green grassland at cross above channel; wet S2 dark green-brown"},
+  {"sample_id": "2025_0071", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR dirt track crossing pale fields at cross; wet S2 orange-brown"},
+  {"sample_id": "2025_0072", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR pale grey-green rectilinear patch amid bare rock; S2 pale mixed"}
+]

@@ -1,0 +1,6 @@
+[
+  {"sample_id": "2020_0411", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green fields and trees at cross; Landsat wet green"},
+  {"sample_id": "2020_0420", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense village roofs and compounds at cross; S2 mixed tan-green"},
+  {"sample_id": "2020_0424", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR blank; wet S2 orange-tan bare at cross; dry S2 uniform"},
+  {"sample_id": "2020_0432", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR blank; wet S2 orange-tan bare; Landsat wet green at cross"}
+]

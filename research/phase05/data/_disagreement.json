@@ -1,0 +1,1568 @@
+{
+  "query": "57_disagreement",
+  "note": "display-grid pixel comparison inside the seven states, cos-latitude weighted; probability-sample estimates in _product_comparison.json are authoritative; agreement is not accuracy",
+  "pairs": {
+    "RF2020_vs_DW2020": {
+      "pixel_agreement_weighted": 0.7549,
+      "kappa_weighted": 0.4373,
+      "n_pixels": 918567,
+      "matrix_weighted_share": [
+        [
+          0.16138,
+          0.11598,
+          0.00068,
+          0.00013
+        ],
+        [
+          0.0945,
+          0.58192,
+          0.0021,
+          0.00051
+        ],
+        [
+          0.00142,
+          0.00412,
+          0.00544,
+          1e-05
+        ],
+        [
+          0.00399,
+          0.02157,
+          0.00012,
+          0.00613
+        ]
+      ],
+      "per_class": {
+        "1": {
+          "share_a": 0.2782,
+          "share_b": 0.2613,
+          "agreement_share_of_a": 0.5801,
+          "agreement_share_of_b": 0.6176,
+          "both_share": 0.1614
+        },
+        "2": {
+          "share_a": 0.679,
+          "share_b": 0.7236,
+          "agreement_share_of_a": 0.857,
+          "agreement_share_of_b": 0.8042,
+          "both_share": 0.5819
+        },
+        "3": {
+          "share_a": 0.011,
+          "share_b": 0.0083,
+          "agreement_share_of_a": 0.4947,
+          "agreement_share_of_b": 0.652,
+          "both_share": 0.0054
+        },
+        "4": {
+          "share_a": 0.0318,
+          "share_b": 0.0068,
+          "agreement_share_of_a": 0.1927,
+          "agreement_share_of_b": 0.9048,
+          "both_share": 0.0061
+        }
+      }
+    },
+    "RF2025_vs_DW2025": {
+      "pixel_agreement_weighted": 0.8321,
+      "kappa_weighted": 0.4162,
+      "n_pixels": 918567,
+      "matrix_weighted_share": [
+        [
+          0.06738,
+          0.06699,
+          0.00041,
+          5e-05
+        ],
+        [
+          0.06268,
+          0.75121,
+          0.00365,
+          0.00072
+        ],
+        [
+          0.00073,
+          0.0047,
+          0.00595,
+          1e-05
+        ],
+        [
+          0.00221,
+          0.02539,
+          0.00032,
+          0.00759
+        ]
+      ],
+      "per_class": {
+        "1": {
+          "share_a": 0.1348,
+          "share_b": 0.133,
+          "agreement_share_of_a": 0.4998,
+          "agreement_share_of_b": 0.5066,
+          "both_share": 0.0674
+        },
+        "2": {
+          "share_a": 0.8183,
+          "share_b": 0.8483,
+          "agreement_share_of_a": 0.9181,
+          "agreement_share_of_b": 0.8856,
+          "both_share": 0.7512
+        },
+        "3": {
+          "share_a": 0.0114,
+          "share_b": 0.0103,
+          "agreement_share_of_a": 0.5223,
+          "agreement_share_of_b": 0.5756,
+          "both_share": 0.0059
+        },
+        "4": {
+          "share_a": 0.0355,
+          "share_b": 0.0084,
+          "agreement_share_of_a": 0.2137,
+          "agreement_share_of_b": 0.9061,
+          "both_share": 0.0076
+        }
+      }
+    },
+    "RF2020_vs_WC2020": {
+      "pixel_agreement_weighted": 0.6906,
+      "kappa_weighted": 0.0642,
+      "n_pixels": 918567,
+      "matrix_weighted_share": [
+        [
+          0.00518,
+          0.27249,
+          0.00047,
+          3e-05
+        ],
+        [
+          0.00115,
+          0.67683,
+          0.001,
+          5e-05
+        ],
+        [
+          0.00028,
+          0.00638,
+          0.00433,
+          1e-05
+        ],
+        [
+          0.00045,
+          0.02698,
+          7e-05,
+          0.0043
+        ]
+      ],
+      "per_class": {
+        "1": {
+          "share_a": 0.2782,
+          "share_b": 0.0071,
+          "agreement_share_of_a": 0.0186,
+          "agreement_share_of_b": 0.7338,
+          "both_share": 0.0052
+        },
+        "2": {
+          "share_a": 0.679,
+          "share_b": 0.9827,
+          "agreement_share_of_a": 0.9968,
+          "agreement_share_of_b": 0.6888,
+          "both_share": 0.6768
+        },
+        "3": {
+          "share_a": 0.011,
+          "share_b": 0.0059,
+          "agreement_share_of_a": 0.3941,
+          "agreement_share_of_b": 0.739,
+          "both_share": 0.0043
+        },
+        "4": {
+          "share_a": 0.0318,
+          "share_b": 0.0044,
+          "agreement_share_of_a": 0.1353,
+          "agreement_share_of_b": 0.9789,
+          "both_share": 0.0043
+        }
+      }
+    },
+    "RF2025_vs_WC2021": {
+      "pixel_agreement_weighted": 0.8284,
+      "kappa_weighted": 0.1183,
+      "n_pixels": 918567,
+      "matrix_weighted_share": [
+        [
+          0.00398,
+          0.13062,
+          0.00022,
+          2e-05
+        ],
+        [
+          0.00147,
+          0.81524,
+          0.00143,
+          0.00013
+        ],
+        [
+          4e-05,
+          0.00673,
+          0.00462,
+          1e-05
+        ],
+        [
+          0.00028,
+          0.03047,
+          0.00017,
+          0.00459
+        ]
+      ],
+      "per_class": {
+        "1": {
+          "share_a": 0.1348,
+          "share_b": 0.0058,
+          "agreement_share_of_a": 0.0295,
+          "agreement_share_of_b": 0.6906,
+          "both_share": 0.004
+        },
+        "2": {
+          "share_a": 0.8183,
+          "share_b": 0.9831,
+          "agreement_share_of_a": 0.9963,
+          "agreement_share_of_b": 0.8293,
+          "both_share": 0.8152
+        },
+        "3": {
+          "share_a": 0.0114,
+          "share_b": 0.0064,
+          "agreement_share_of_a": 0.4053,
+          "agreement_share_of_b": 0.7175,
+          "both_share": 0.0046
+        },
+        "4": {
+          "share_a": 0.0355,
+          "share_b": 0.0047,
+          "agreement_share_of_a": 0.1293,
+          "agreement_share_of_b": 0.9685,
+          "both_share": 0.0046
+        }
+      }
+    },
+    "RF2020_vs_WC2021": {
+      "pixel_agreement_weighted": 0.6917,
+      "kappa_weighted": 0.0677,
+      "n_pixels": 918567,
+      "matrix_weighted_share": [
+        [
+          0.00503,
+          0.27256,
+          0.00055,
+          3e-05
+        ],
+        [
+          0.00051,
+          0.67736,
+          0.00109,
+          7e-05
+        ],
+        [
+          3e-05,
+          0.00624,
+          0.00471,
+          1e-05
+        ],
+        [
+          0.00019,
+          0.02689,
+          9e-05,
+          0.00463
+        ]
+      ],
+      "per_class": {
+        "1": {
+          "share_a": 0.2782,
+          "share_b": 0.0058,
+          "agreement_share_of_a": 0.0181,
+          "agreement_share_of_b": 0.8723,
+          "both_share": 0.005
+        },
+        "2": {
+          "share_a": 0.679,
+          "share_b": 0.9831,
+          "agreement_share_of_a": 0.9975,
+          "agreement_share_of_b": 0.689,
+          "both_share": 0.6774
+        },
+        "3": {
+          "share_a": 0.011,
+          "share_b": 0.0064,
+          "agreement_share_of_a": 0.4285,
+          "agreement_share_of_b": 0.7318,
+          "both_share": 0.0047
+        },
+        "4": {
+          "share_a": 0.0318,
+          "share_b": 0.0047,
+          "agreement_share_of_a": 0.1457,
+          "agreement_share_of_b": 0.9773,
+          "both_share": 0.0046
+        }
+      }
+    },
+    "DW2020_vs_WC2020": {
+      "pixel_agreement_weighted": 0.7344,
+      "kappa_weighted": 0.0747,
+      "n_pixels": 918567,
+      "matrix_weighted_share": [
+        [
+          0.00515,
+          0.25565,
+          0.0004,
+          9e-05
+        ],
+        [
+          0.0016,
+          0.72075,
+          0.00102,
+          0.00022
+        ],
+        [
+          0.00022,
+          0.00368,
+          0.00443,
+          1e-05
+        ],
+        [
+          8e-05,
+          0.0026,
+          1e-05,
+          0.00409
+        ]
+      ],
+      "per_class": {
+        "1": {
+          "share_a": 0.2613,
+          "share_b": 0.0071,
+          "agreement_share_of_a": 0.0197,
+          "agreement_share_of_b": 0.7301,
+          "both_share": 0.0052
+        },
+        "2": {
+          "share_a": 0.7236,
+          "share_b": 0.9827,
+          "agreement_share_of_a": 0.9961,
+          "agreement_share_of_b": 0.7335,
+          "both_share": 0.7207
+        },
+        "3": {
+          "share_a": 0.0083,
+          "share_b": 0.0059,
+          "agreement_share_of_a": 0.5312,
+          "agreement_share_of_b": 0.7557,
+          "both_share": 0.0044
+        },
+        "4": {
+          "share_a": 0.0068,
+          "share_b": 0.0044,
+          "agreement_share_of_a": 0.6031,
+          "agreement_share_of_b": 0.9294,
+          "both_share": 0.0041
+        }
+      }
+    },
+    "DW2025_vs_WC2021": {
+      "pixel_agreement_weighted": 0.8582,
+      "kappa_weighted": 0.1418,
+      "n_pixels": 918567,
+      "matrix_weighted_share": [
+        [
+          0.0039,
+          0.12886,
+          0.00021,
+          4e-05
+        ],
+        [
+          0.0018,
+          0.84495,
+          0.00115,
+          0.00039
+        ],
+        [
+          3e-05,
+          0.00524,
+          0.00506,
+          1e-05
+        ],
+        [
+          4e-05,
+          0.00401,
+          2e-05,
+          0.00431
+        ]
+      ],
+      "per_class": {
+        "1": {
+          "share_a": 0.133,
+          "share_b": 0.0058,
+          "agreement_share_of_a": 0.0293,
+          "agreement_share_of_b": 0.6763,
+          "both_share": 0.0039
+        },
+        "2": {
+          "share_a": 0.8483,
+          "share_b": 0.9831,
+          "agreement_share_of_a": 0.9961,
+          "agreement_share_of_b": 0.8595,
+          "both_share": 0.8449
+        },
+        "3": {
+          "share_a": 0.0103,
+          "share_b": 0.0064,
+          "agreement_share_of_a": 0.4894,
+          "agreement_share_of_b": 0.7862,
+          "both_share": 0.0051
+        },
+        "4": {
+          "share_a": 0.0084,
+          "share_b": 0.0047,
+          "agreement_share_of_a": 0.5145,
+          "agreement_share_of_b": 0.909,
+          "both_share": 0.0043
+        }
+      }
+    },
+    "RF2020_vs_RF2025": {
+      "pixel_agreement_weighted": 0.7515,
+      "kappa_weighted": 0.3874,
+      "n_pixels": 918567,
+      "matrix_weighted_share": [
+        [
+          0.09529,
+          0.17959,
+          0.00037,
+          0.00292
+        ],
+        [
+          0.03907,
+          0.62635,
+          0.00085,
+          0.01276
+        ],
+        [
+          6e-05,
+          0.00074,
+          0.01013,
+          6e-05
+        ],
+        [
+          0.00042,
+          0.01158,
+          4e-05,
+          0.01977
+        ]
+      ],
+      "per_class": {
+        "1": {
+          "share_a": 0.2782,
+          "share_b": 0.1348,
+          "agreement_share_of_a": 0.3426,
+          "agreement_share_of_b": 0.7068,
+          "both_share": 0.0953
+        },
+        "2": {
+          "share_a": 0.679,
+          "share_b": 0.8183,
+          "agreement_share_of_a": 0.9224,
+          "agreement_share_of_b": 0.7655,
+          "both_share": 0.6264
+        },
+        "3": {
+          "share_a": 0.011,
+          "share_b": 0.0114,
+          "agreement_share_of_a": 0.9215,
+          "agreement_share_of_b": 0.8892,
+          "both_share": 0.0101
+        },
+        "4": {
+          "share_a": 0.0318,
+          "share_b": 0.0355,
+          "agreement_share_of_a": 0.6215,
+          "agreement_share_of_b": 0.5566,
+          "both_share": 0.0198
+        }
+      }
+    },
+    "DW2020_vs_DW2025": {
+      "pixel_agreement_weighted": 0.8221,
+      "kappa_weighted": 0.4937,
+      "n_pixels": 918567,
+      "matrix_weighted_share": [
+        [
+          0.11082,
+          0.14909,
+          0.00102,
+          0.00035
+        ],
+        [
+          0.02208,
+          0.69775,
+          0.00138,
+          0.00239
+        ],
+        [
+          4e-05,
+          0.00037,
+          0.00793,
+          0.0
+        ],
+        [
+          7e-05,
+          0.00107,
+          0.0,
+          0.00563
+        ]
+      ],
+      "per_class": {
+        "1": {
+          "share_a": 0.2613,
+          "share_b": 0.133,
+          "agreement_share_of_a": 0.4241,
+          "agreement_share_of_b": 0.8332,
+          "both_share": 0.1108
+        },
+        "2": {
+          "share_a": 0.7236,
+          "share_b": 0.8483,
+          "agreement_share_of_a": 0.9643,
+          "agreement_share_of_b": 0.8225,
+          "both_share": 0.6978
+        },
+        "3": {
+          "share_a": 0.0083,
+          "share_b": 0.0103,
+          "agreement_share_of_a": 0.9515,
+          "agreement_share_of_b": 0.7675,
+          "both_share": 0.0079
+        },
+        "4": {
+          "share_a": 0.0068,
+          "share_b": 0.0084,
+          "agreement_share_of_a": 0.8313,
+          "agreement_share_of_b": 0.6725,
+          "both_share": 0.0056
+        }
+      }
+    },
+    "WC2020_vs_WC2021": {
+      "pixel_agreement_weighted": 0.9941,
+      "kappa_weighted": 0.8249,
+      "n_pixels": 918567,
+      "matrix_weighted_share": [
+        [
+          0.00448,
+          0.00226,
+          0.00024,
+          8e-05
+        ],
+        [
+          0.00127,
+          0.98007,
+          0.00074,
+          0.0006
+        ],
+        [
+          0.0,
+          0.00041,
+          0.00545,
+          0.0
+        ],
+        [
+          1e-05,
+          0.00032,
+          0.0,
+          0.00407
+        ]
+      ],
+      "per_class": {
+        "1": {
+          "share_a": 0.0071,
+          "share_b": 0.0058,
+          "agreement_share_of_a": 0.6343,
+          "agreement_share_of_b": 0.7766,
+          "both_share": 0.0045
+        },
+        "2": {
+          "share_a": 0.9827,
+          "share_b": 0.9831,
+          "agreement_share_of_a": 0.9973,
+          "agreement_share_of_b": 0.997,
+          "both_share": 0.9801
+        },
+        "3": {
+          "share_a": 0.0059,
+          "share_b": 0.0064,
+          "agreement_share_of_a": 0.9304,
+          "agreement_share_of_b": 0.8474,
+          "both_share": 0.0055
+        },
+        "4": {
+          "share_a": 0.0044,
+          "share_b": 0.0047,
+          "agreement_share_of_a": 0.9246,
+          "agreement_share_of_b": 0.8576,
+          "both_share": 0.0041
+        }
+      }
+    }
+  },
+  "hotspots": {
+    "RF_vs_DW_2025": {
+      "n_blocks": 420,
+      "threshold_top10_frac": 0.3553,
+      "top20": [
+        {
+          "lat": 13.025,
+          "lon": 10.365,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.5383,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9857,
+          "share_bare_veg": 0.5306,
+          "share_built": 0.0077,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2103,
+          "rf_veg_to_bare_share": 0.0281
+        },
+        {
+          "lat": 12.273,
+          "lon": 11.368,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.5321,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9581,
+          "share_bare_veg": 0.5098,
+          "share_built": 0.0023,
+          "share_water": 0.02,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3399,
+          "rf_veg_to_bare_share": 0.1384
+        },
+        {
+          "lat": 12.273,
+          "lon": 14.59,
+          "state": null,
+          "n_pixels": 612,
+          "disagreement_frac": 0.531,
+          "dominant_type": "water-related",
+          "dominant_type_share": 0.9785,
+          "share_bare_veg": 0.0114,
+          "share_built": 0.0,
+          "share_water": 0.5196,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.1013,
+          "rf_veg_to_bare_share": 0.0016
+        },
+        {
+          "lat": 12.273,
+          "lon": 10.866,
+          "state": "Yobe",
+          "n_pixels": 2585,
+          "disagreement_frac": 0.4979,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9907,
+          "share_bare_veg": 0.4932,
+          "share_built": 0.0027,
+          "share_water": 0.0019,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.4255,
+          "rf_veg_to_bare_share": 0.0437
+        },
+        {
+          "lat": 13.025,
+          "lon": 10.114,
+          "state": "Yobe",
+          "n_pixels": 2600,
+          "disagreement_frac": 0.4858,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9913,
+          "share_bare_veg": 0.4815,
+          "share_built": 0.0042,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3827,
+          "rf_veg_to_bare_share": 0.0369
+        },
+        {
+          "lat": 12.774,
+          "lon": 13.373,
+          "state": null,
+          "n_pixels": 2601,
+          "disagreement_frac": 0.4837,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9968,
+          "share_bare_veg": 0.4821,
+          "share_built": 0.0015,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2664,
+          "rf_veg_to_bare_share": 0.2418
+        },
+        {
+          "lat": 12.524,
+          "lon": 11.117,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.4621,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9975,
+          "share_bare_veg": 0.461,
+          "share_built": 0.0012,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2887,
+          "rf_veg_to_bare_share": 0.0408
+        },
+        {
+          "lat": 12.524,
+          "lon": 11.869,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.4591,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9631,
+          "share_bare_veg": 0.4421,
+          "share_built": 0.0008,
+          "share_water": 0.0161,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.4806,
+          "rf_veg_to_bare_share": 0.0469
+        },
+        {
+          "lat": 13.275,
+          "lon": 10.365,
+          "state": "Yobe",
+          "n_pixels": 1336,
+          "disagreement_frac": 0.4551,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9951,
+          "share_bare_veg": 0.4528,
+          "share_built": 0.0022,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.1826,
+          "rf_veg_to_bare_share": 0.0442
+        },
+        {
+          "lat": 12.774,
+          "lon": 12.12,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.4544,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9264,
+          "share_bare_veg": 0.421,
+          "share_built": 0.0008,
+          "share_water": 0.0327,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.4887,
+          "rf_veg_to_bare_share": 0.0358
+        },
+        {
+          "lat": 12.774,
+          "lon": 13.624,
+          "state": null,
+          "n_pixels": 2601,
+          "disagreement_frac": 0.4506,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9838,
+          "share_bare_veg": 0.4433,
+          "share_built": 0.005,
+          "share_water": 0.0023,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2445,
+          "rf_veg_to_bare_share": 0.1646
+        },
+        {
+          "lat": 13.275,
+          "lon": 4.098,
+          "state": null,
+          "n_pixels": 970,
+          "disagreement_frac": 0.4454,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9699,
+          "share_bare_veg": 0.432,
+          "share_built": 0.0052,
+          "share_water": 0.0082,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.334,
+          "rf_veg_to_bare_share": 0.0515
+        },
+        {
+          "lat": 12.273,
+          "lon": 11.117,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.4433,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9072,
+          "share_bare_veg": 0.4022,
+          "share_built": 0.0023,
+          "share_water": 0.0388,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.4614,
+          "rf_veg_to_bare_share": 0.0154
+        },
+        {
+          "lat": 12.774,
+          "lon": 11.869,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.441,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.7602,
+          "share_bare_veg": 0.3353,
+          "share_built": 0.0073,
+          "share_water": 0.0984,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.441,
+          "rf_veg_to_bare_share": 0.0123
+        },
+        {
+          "lat": 13.275,
+          "lon": 10.114,
+          "state": null,
+          "n_pixels": 809,
+          "disagreement_frac": 0.4388,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 1.0,
+          "share_bare_veg": 0.4388,
+          "share_built": 0.0,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3399,
+          "rf_veg_to_bare_share": 0.0667
+        },
+        {
+          "lat": 12.774,
+          "lon": 13.122,
+          "state": null,
+          "n_pixels": 2601,
+          "disagreement_frac": 0.4383,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9974,
+          "share_bare_veg": 0.4371,
+          "share_built": 0.0012,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.1634,
+          "rf_veg_to_bare_share": 0.3583
+        },
+        {
+          "lat": 13.025,
+          "lon": 10.616,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.4344,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9814,
+          "share_bare_veg": 0.4264,
+          "share_built": 0.0069,
+          "share_water": 0.0012,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.303,
+          "rf_veg_to_bare_share": 0.0465
+        },
+        {
+          "lat": 13.025,
+          "lon": 12.12,
+          "state": "Yobe",
+          "n_pixels": 2273,
+          "disagreement_frac": 0.4333,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.7249,
+          "share_bare_veg": 0.3141,
+          "share_built": 0.0022,
+          "share_water": 0.117,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3269,
+          "rf_veg_to_bare_share": 0.0625
+        },
+        {
+          "lat": 12.774,
+          "lon": 12.37,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.4291,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9955,
+          "share_bare_veg": 0.4271,
+          "share_built": 0.0008,
+          "share_water": 0.0012,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3614,
+          "rf_veg_to_bare_share": 0.1242
+        },
+        {
+          "lat": 13.776,
+          "lon": 6.103,
+          "state": null,
+          "n_pixels": 677,
+          "disagreement_frac": 0.4239,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.777,
+          "share_bare_veg": 0.3294,
+          "share_built": 0.0118,
+          "share_water": 0.0827,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.5111,
+          "rf_veg_to_bare_share": 0.031
+        }
+      ],
+      "dominant_types_top20": {
+        "bare-veg": 19,
+        "built-related": 0,
+        "water-related": 1,
+        "other": 0
+      }
+    },
+    "RF_vs_DW_2020": {
+      "n_blocks": 420,
+      "threshold_top10_frac": 0.4664,
+      "top20": [
+        {
+          "lat": 13.525,
+          "lon": 12.872,
+          "state": null,
+          "n_pixels": 718,
+          "disagreement_frac": 0.6769,
+          "dominant_type": "water-related",
+          "dominant_type_share": 0.5432,
+          "share_bare_veg": 0.3036,
+          "share_built": 0.0056,
+          "share_water": 0.3677,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.1267,
+          "rf_veg_to_bare_share": 0.117
+        },
+        {
+          "lat": 12.774,
+          "lon": 3.847,
+          "state": null,
+          "n_pixels": 475,
+          "disagreement_frac": 0.6758,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9907,
+          "share_bare_veg": 0.6695,
+          "share_built": 0.0063,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.5095,
+          "rf_veg_to_bare_share": 0.0568
+        },
+        {
+          "lat": 12.774,
+          "lon": 12.621,
+          "state": null,
+          "n_pixels": 2601,
+          "disagreement_frac": 0.6682,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9965,
+          "share_bare_veg": 0.6659,
+          "share_built": 0.0023,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.5955,
+          "rf_veg_to_bare_share": 0.0369
+        },
+        {
+          "lat": 12.774,
+          "lon": 10.365,
+          "state": "Jigawa",
+          "n_pixels": 2600,
+          "disagreement_frac": 0.64,
+          "dominant_type": "water-related",
+          "dominant_type_share": 0.6881,
+          "share_bare_veg": 0.185,
+          "share_built": 0.0146,
+          "share_water": 0.4404,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2369,
+          "rf_veg_to_bare_share": 0.005
+        },
+        {
+          "lat": 13.525,
+          "lon": 13.122,
+          "state": null,
+          "n_pixels": 1468,
+          "disagreement_frac": 0.6301,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.6692,
+          "share_bare_veg": 0.4217,
+          "share_built": 0.0034,
+          "share_water": 0.205,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.0463,
+          "rf_veg_to_bare_share": 0.1873
+        },
+        {
+          "lat": 12.524,
+          "lon": 9.362,
+          "state": "Jigawa",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.6048,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9809,
+          "share_bare_veg": 0.5932,
+          "share_built": 0.0111,
+          "share_water": 0.0004,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2414,
+          "rf_veg_to_bare_share": 0.13
+        },
+        {
+          "lat": 12.273,
+          "lon": 14.59,
+          "state": null,
+          "n_pixels": 612,
+          "disagreement_frac": 0.5948,
+          "dominant_type": "water-related",
+          "dominant_type_share": 0.7582,
+          "share_bare_veg": 0.1438,
+          "share_built": 0.0,
+          "share_water": 0.451,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.1013,
+          "rf_veg_to_bare_share": 0.0016
+        },
+        {
+          "lat": 12.774,
+          "lon": 4.098,
+          "state": "Kebbi",
+          "n_pixels": 2471,
+          "disagreement_frac": 0.5868,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.991,
+          "share_bare_veg": 0.5815,
+          "share_built": 0.004,
+          "share_water": 0.0012,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.5059,
+          "rf_veg_to_bare_share": 0.0534
+        },
+        {
+          "lat": 13.525,
+          "lon": 6.354,
+          "state": "Sokoto",
+          "n_pixels": 2478,
+          "disagreement_frac": 0.5823,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.6258,
+          "share_bare_veg": 0.3644,
+          "share_built": 0.0081,
+          "share_water": 0.2098,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3192,
+          "rf_veg_to_bare_share": 0.0303
+        },
+        {
+          "lat": 12.524,
+          "lon": 13.122,
+          "state": null,
+          "n_pixels": 2601,
+          "disagreement_frac": 0.5644,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9966,
+          "share_bare_veg": 0.5625,
+          "share_built": 0.0019,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3383,
+          "rf_veg_to_bare_share": 0.1315
+        },
+        {
+          "lat": 12.023,
+          "lon": 11.117,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.5494,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9902,
+          "share_bare_veg": 0.544,
+          "share_built": 0.0023,
+          "share_water": 0.0031,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.5686,
+          "rf_veg_to_bare_share": 0.0219
+        },
+        {
+          "lat": 12.273,
+          "lon": 10.866,
+          "state": "Yobe",
+          "n_pixels": 2585,
+          "disagreement_frac": 0.5485,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9958,
+          "share_bare_veg": 0.5462,
+          "share_built": 0.0019,
+          "share_water": 0.0004,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.4255,
+          "rf_veg_to_bare_share": 0.0437
+        },
+        {
+          "lat": 13.275,
+          "lon": 12.621,
+          "state": null,
+          "n_pixels": 1236,
+          "disagreement_frac": 0.5453,
+          "dominant_type": "water-related",
+          "dominant_type_share": 0.5223,
+          "share_bare_veg": 0.2581,
+          "share_built": 0.0024,
+          "share_water": 0.2848,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2217,
+          "rf_veg_to_bare_share": 0.0979
+        },
+        {
+          "lat": 12.774,
+          "lon": 12.37,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.5433,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9972,
+          "share_bare_veg": 0.5417,
+          "share_built": 0.0008,
+          "share_water": 0.0008,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3614,
+          "rf_veg_to_bare_share": 0.1242
+        },
+        {
+          "lat": 13.275,
+          "lon": 12.872,
+          "state": null,
+          "n_pixels": 2577,
+          "disagreement_frac": 0.5374,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9047,
+          "share_bare_veg": 0.4862,
+          "share_built": 0.0027,
+          "share_water": 0.0485,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.0799,
+          "rf_veg_to_bare_share": 0.3438
+        },
+        {
+          "lat": 13.025,
+          "lon": 13.624,
+          "state": null,
+          "n_pixels": 2601,
+          "disagreement_frac": 0.5371,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9878,
+          "share_bare_veg": 0.5306,
+          "share_built": 0.0031,
+          "share_water": 0.0035,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2311,
+          "rf_veg_to_bare_share": 0.1934
+        },
+        {
+          "lat": 13.025,
+          "lon": 4.098,
+          "state": null,
+          "n_pixels": 1316,
+          "disagreement_frac": 0.5274,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9914,
+          "share_bare_veg": 0.5228,
+          "share_built": 0.0046,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.4658,
+          "rf_veg_to_bare_share": 0.0456
+        },
+        {
+          "lat": 13.025,
+          "lon": 12.37,
+          "state": "Yobe",
+          "n_pixels": 1981,
+          "disagreement_frac": 0.525,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.6471,
+          "share_bare_veg": 0.3397,
+          "share_built": 0.0005,
+          "share_water": 0.1848,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3468,
+          "rf_veg_to_bare_share": 0.0444
+        },
+        {
+          "lat": 13.776,
+          "lon": 13.373,
+          "state": null,
+          "n_pixels": 522,
+          "disagreement_frac": 0.5249,
+          "dominant_type": "water-related",
+          "dominant_type_share": 0.7774,
+          "share_bare_veg": 0.1054,
+          "share_built": 0.0115,
+          "share_water": 0.408,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.0862,
+          "rf_veg_to_bare_share": 0.0038
+        },
+        {
+          "lat": 12.273,
+          "lon": 12.872,
+          "state": null,
+          "n_pixels": 2601,
+          "disagreement_frac": 0.524,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9978,
+          "share_bare_veg": 0.5229,
+          "share_built": 0.0012,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3718,
+          "rf_veg_to_bare_share": 0.0346
+        }
+      ],
+      "dominant_types_top20": {
+        "bare-veg": 15,
+        "built-related": 0,
+        "water-related": 5,
+        "other": 0
+      }
+    },
+    "RF_vs_WC_2020": {
+      "n_blocks": 420,
+      "threshold_top10_frac": 0.7483,
+      "top20": [
+        {
+          "lat": 13.025,
+          "lon": 10.365,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.955,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9891,
+          "share_bare_veg": 0.9446,
+          "share_built": 0.0092,
+          "share_water": 0.0012,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2103,
+          "rf_veg_to_bare_share": 0.0281
+        },
+        {
+          "lat": 13.025,
+          "lon": 11.618,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.9523,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9964,
+          "share_bare_veg": 0.9489,
+          "share_built": 0.0035,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3206,
+          "rf_veg_to_bare_share": 0.0242
+        },
+        {
+          "lat": 13.025,
+          "lon": 9.864,
+          "state": "Yobe",
+          "n_pixels": 1336,
+          "disagreement_frac": 0.9499,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9921,
+          "share_bare_veg": 0.9424,
+          "share_built": 0.0075,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.4094,
+          "rf_veg_to_bare_share": 0.0247
+        },
+        {
+          "lat": 12.524,
+          "lon": 11.368,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.9473,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9756,
+          "share_bare_veg": 0.9243,
+          "share_built": 0.0015,
+          "share_water": 0.0215,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3287,
+          "rf_veg_to_bare_share": 0.0115
+        },
+        {
+          "lat": 12.524,
+          "lon": 11.117,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.9466,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9992,
+          "share_bare_veg": 0.9458,
+          "share_built": 0.0008,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2887,
+          "rf_veg_to_bare_share": 0.0408
+        },
+        {
+          "lat": 13.275,
+          "lon": 10.616,
+          "state": "Yobe",
+          "n_pixels": 1946,
+          "disagreement_frac": 0.943,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9946,
+          "share_bare_veg": 0.9378,
+          "share_built": 0.001,
+          "share_water": 0.0041,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.1675,
+          "rf_veg_to_bare_share": 0.0062
+        },
+        {
+          "lat": 12.774,
+          "lon": 11.869,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.9289,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9123,
+          "share_bare_veg": 0.8474,
+          "share_built": 0.0073,
+          "share_water": 0.0742,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.441,
+          "rf_veg_to_bare_share": 0.0123
+        },
+        {
+          "lat": 12.524,
+          "lon": 10.866,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.9254,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9834,
+          "share_bare_veg": 0.91,
+          "share_built": 0.0035,
+          "share_water": 0.0119,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.5025,
+          "rf_veg_to_bare_share": 0.0115
+        },
+        {
+          "lat": 12.774,
+          "lon": 12.12,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.9239,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9709,
+          "share_bare_veg": 0.897,
+          "share_built": 0.0008,
+          "share_water": 0.0261,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.4887,
+          "rf_veg_to_bare_share": 0.0358
+        },
+        {
+          "lat": 13.025,
+          "lon": 10.114,
+          "state": "Yobe",
+          "n_pixels": 2600,
+          "disagreement_frac": 0.9235,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9946,
+          "share_bare_veg": 0.9185,
+          "share_built": 0.005,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3827,
+          "rf_veg_to_bare_share": 0.0369
+        },
+        {
+          "lat": 13.025,
+          "lon": 11.368,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.9235,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9954,
+          "share_bare_veg": 0.9193,
+          "share_built": 0.0031,
+          "share_water": 0.0012,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3318,
+          "rf_veg_to_bare_share": 0.0269
+        },
+        {
+          "lat": 13.275,
+          "lon": 10.365,
+          "state": "Yobe",
+          "n_pixels": 1336,
+          "disagreement_frac": 0.9184,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9984,
+          "share_bare_veg": 0.9169,
+          "share_built": 0.0015,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.1826,
+          "rf_veg_to_bare_share": 0.0442
+        },
+        {
+          "lat": 13.025,
+          "lon": 11.117,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.917,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9945,
+          "share_bare_veg": 0.912,
+          "share_built": 0.005,
+          "share_water": 0.0,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2964,
+          "rf_veg_to_bare_share": 0.035
+        },
+        {
+          "lat": 12.774,
+          "lon": 11.368,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.912,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9376,
+          "share_bare_veg": 0.8551,
+          "share_built": 0.0023,
+          "share_water": 0.0546,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2972,
+          "rf_veg_to_bare_share": 0.0104
+        },
+        {
+          "lat": 13.275,
+          "lon": 11.117,
+          "state": "Yobe",
+          "n_pixels": 2346,
+          "disagreement_frac": 0.9075,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9911,
+          "share_bare_veg": 0.8994,
+          "share_built": 0.0013,
+          "share_water": 0.0068,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2144,
+          "rf_veg_to_bare_share": 0.0149
+        },
+        {
+          "lat": 13.025,
+          "lon": 11.869,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.9066,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9385,
+          "share_bare_veg": 0.8508,
+          "share_built": 0.005,
+          "share_water": 0.0507,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.2876,
+          "rf_veg_to_bare_share": 0.0388
+        },
+        {
+          "lat": 12.273,
+          "lon": 10.866,
+          "state": "Yobe",
+          "n_pixels": 2585,
+          "disagreement_frac": 0.9029,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9983,
+          "share_bare_veg": 0.9014,
+          "share_built": 0.0012,
+          "share_water": 0.0004,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.4255,
+          "rf_veg_to_bare_share": 0.0437
+        },
+        {
+          "lat": 12.774,
+          "lon": 11.117,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.8993,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9448,
+          "share_bare_veg": 0.8497,
+          "share_built": 0.0108,
+          "share_water": 0.0388,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.4118,
+          "rf_veg_to_bare_share": 0.0065
+        },
+        {
+          "lat": 13.025,
+          "lon": 10.866,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.8885,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9957,
+          "share_bare_veg": 0.8847,
+          "share_built": 0.0035,
+          "share_water": 0.0004,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.3602,
+          "rf_veg_to_bare_share": 0.0419
+        },
+        {
+          "lat": 13.025,
+          "lon": 10.616,
+          "state": "Yobe",
+          "n_pixels": 2601,
+          "disagreement_frac": 0.8874,
+          "dominant_type": "bare-veg",
+          "dominant_type_share": 0.9567,
+          "share_bare_veg": 0.8489,
+          "share_built": 0.0058,
+          "share_water": 0.0327,
+          "share_other": 0.0,
+          "rf_bare_to_veg_share": 0.303,
+          "rf_veg_to_bare_share": 0.0465
+        }
+      ],
+      "dominant_types_top20": {
+        "bare-veg": 20,
+        "built-related": 0,
+        "water-related": 0,
+        "other": 0
+      }
+    }
+  },
+  "hotspot_correlations": {
+    "RF_vs_DW_2025": {
+      "spearman_disagreement_vs_rf_bare_to_veg": 0.699,
+      "spearman_disagreement_vs_rf_veg_to_bare": 0.653
+    },
+    "RF_vs_DW_2020": {
+      "spearman_disagreement_vs_rf_bare_to_veg": 0.773,
+      "spearman_disagreement_vs_rf_veg_to_bare": 0.593
+    },
+    "RF_vs_WC_2020": {
+      "spearman_disagreement_vs_rf_bare_to_veg": 0.905,
+      "spearman_disagreement_vs_rf_veg_to_bare": 0.509
+    }
+  }
+}

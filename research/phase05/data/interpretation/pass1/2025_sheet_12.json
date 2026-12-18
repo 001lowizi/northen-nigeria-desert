@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0100",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green-brown vegetation; S2 dark green patch at cross"
+  },
+  {
+    "sample_id": "2025_0101",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "tan bare field at cross; compounds only nearby in HR"
+  },
+  {
+    "sample_id": "2025_0102",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "pale sandy bare ground at cross in both panels"
+  },
+  {
+    "sample_id": "2025_0103",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale soil sparse shrubs; wet S2 brown-olive at cross"
+  },
+  {
+    "sample_id": "2025_0104",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "orange-tan bare ground with scattered shrubs in both panels"
+  },
+  {
+    "sample_id": "2025_0105",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "dense roofs, buildings and streets at HR cross"
+  },
+  {
+    "sample_id": "2025_0106",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "tan bare field at cross in both panels"
+  },
+  {
+    "sample_id": "2025_0107",
+    "class": 3,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "dense village roofs and streets at HR cross"
+  },
+  {
+    "sample_id": "2025_0108",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "pale soil sparse shrubs; wet S2 tan-brown at cross"
+  }
+]

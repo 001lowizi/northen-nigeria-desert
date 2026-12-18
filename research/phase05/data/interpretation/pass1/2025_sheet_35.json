@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0307", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR fine grey-green cover; wet S2 dark green at cross"},
+  {"sample_id": "2025_0308", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR settlement compounds and roads at cross; wet S2 built-up patch"},
+  {"sample_id": "2025_0309", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale tan bare soil amid speckled shrubs; wet S2 tan streaks"},
+  {"sample_id": "2025_0310", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR reddish-tan open soil at cross near settlement; wet S2 brownish-green"},
+  {"sample_id": "2025_0311", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR rowed cultivated fields at cross; wet S2 tan-orange fields"},
+  {"sample_id": "2025_0312", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark grey-green mottled cover; wet S2 dark green at cross"},
+  {"sample_id": "2025_0313", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR grassy parkland with scattered trees; wet S2 tan-green at cross"},
+  {"sample_id": "2025_0314", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR parcelled cropland fields at cross; wet S2 olive-brown nearby"},
+  {"sample_id": "2025_0315", "class": 3, "confidence": "low", "uncertain": true, "evidence": "HR compound edge and trees at cross; wet S2 green field"}
+]

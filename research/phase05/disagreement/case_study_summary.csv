@@ -1,0 +1,6 @@
+theme,sample_id,year,state,lat,lon,map_class,map_class_name,ref_class,ref_class_name,ref_confidence,ref_evidence,rf2020_pixel,rf2025_pixel,dw_pixel,wc_pixel,figure
+bare_to_veg,2020_0206,2020,Borno,12.5933,13.3029,1,Bare land,2,Vegetation,medium,HR grassy shrub cover; wet S2 olive-green patch,1,2,1,2,fig_case_bare_to_veg.png
+bare_veg,2025_0428,2025,Borno,13.2019,13.422,1,Bare land,2,Vegetation,medium,wet S2 green at cross; HR scattered trees on sand,1,1,2,2,fig_case_bare_veg.png
+sparse_veg,2025_0239,2025,Yobe,13.0716,11.5804,2,Vegetation,1,Bare land,medium,HR grey-brown bare ground between isolated shrubs; S2 orange soil,1,2,1,2,fig_case_sparse_veg.png
+veg_built,2020_0187,2020,Kebbi,11.3266,5.5864,3,Built-up,2,Vegetation,high,HR green grass and trees at cross; wet S2 green-brown,3,2,2,2,fig_case_veg_built.png
+water,2020_0298,2020,Kebbi,11.942,4.1154,4,Water bodies,1,Bare land,medium,HR pale sand or mud bar beside dark water; wet S2 tan-olive,4,2,2,2,fig_case_water.png

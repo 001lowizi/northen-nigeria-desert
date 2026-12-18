@@ -522,3 +522,93 @@ Four whole-area change images (dry/wet NDVI/EVI) and a +/-0.02 persistence scree
 - No regeneration of all twelve Phase 03 composites.
 - No independent ground reference: every accuracy and area number is agreement with Dynamic World.
 - No manuscript.
+
+
+# Phase 05 - independent reference, product comparison and disagreement
+
+Phase 05 reuses the Phase 04 sample, maps, caches and composites. New Earth
+Engine work was restricted to (a) the WC 2020 label read on the existing
+sample, (b) Sentinel-2 / Landsat context chips for the review, adjudication and
+case-study sets, and (c) rendering the DW/WC display-grid rasters. No rainfall
+query, no spectral-index time series, no RF retraining, no new composites.
+
+## Operating rules in force for Phase 05
+
+1. Esri World Imagery Wayback tiles are fetched over HTTPS from Esri's public
+   tile service, not through Earth Engine; tiles are cached only in
+   `C:/Users/louis/AppData/Local/Temp/opencode/phase05/chips/{2020,2025}/`
+   and are never committed, never redistributed, and never used as labels.
+2. Attribution: "imagery (c) Esri, Maxar, Earthstar Geographics and
+   contributors"; the Wayback metadata layer supplies `SRC_DATE`, `SRC_RES`,
+   `SRC_DESC` per point. Recorded per point in
+   `research/phase05/data/_evidence_metadata.json` and in `data/_run51.log`.
+3. RF, DW and WC classes are never shown on an interpretation sheet and are
+   never used as labels.
+4. No `Export.*` call. Chips are small RGB thumbnails (192 px / 144 px).
+5. Results are read back from local JSON/CSV artefacts rather than re-queried.
+
+## Summary of Phase 05 transactions
+
+| # | Script | EE? | What it did | Result artefact |
+|---|---|---|---|---|
+| 50 | `50_reference_sample.py` | no | two-phase subsample, 16/stratum x 28 x 2 yr, seed 2026; blind manifest off-repo | `data/_reference_sample.json` |
+| 51 | `51_acquire_evidence.py` | yes (S2) | 896 Esri Wayback HR chips + metadata (HTTPS, not EE) and 896 Sentinel-2 wet true-colour chips | `data/_evidence_metadata.json`, `data/_run51.log` |
+| 52 | `52_contact_sheets.py` | no | 100 blind 3x3 pass-1 contact sheets | `sheets/pass1/*.png` (not committed) |
+| 52b | `52b_review_sheets.py` | yes (context) | review sheets; on-demand S2 dry + Landsat 8/9 wet chips for the 168-point review set | `data/interpretation/review/*.json` |
+| 52c | `52c_adjudication_sheets.py` | no | 17 adjudication sheets for the 63 pass1/review disagreements | `data/interpretation/qc/*.json` |
+| 53 | `53_reference_labels.py` | no | compile pass1/review/adjudication into final labels | `data/_reference_labels.json`, `labels/reference_labels.csv` |
+| 54 | `54_accuracy.py` | no | design-weighted confusion, OA/kappa/UA/PA/F1, areas, 2,000 bootstrap | `data/_accuracy.json`, `accuracy/*.csv`, `confusion/*.csv` |
+| 55a | `55a_wc2020_labels.py` | yes | WC 2020 labels on the existing 3,079-point sample; verified only `v100` (2020) and `v200` (2021) exist - no WC 2025 | `data/_product_comparison.json` inputs |
+| 55 | `55_product_comparison.py` | no | pairwise product agreement, design-based product areas, product-vs-reference metrics | `data/_product_comparison.json`, `comparison/*.csv` |
+| 56 | `56_product_maps.py` | yes (renders) | DW2020/DW2025/WC2020/WC2021 rasters on the Phase 04 display grid (3x2 tiles, ~380 s) | `data/_product_rasters.npz` |
+| 57 | `57_disagreement.py` | no | full-area pixel agreement, 0.25-deg hotspots, Spearman vs RF bare->veg | `data/_disagreement.json`, `disagreement/*.csv` |
+| 58 | `58_tables_figures.py` | no | six Markdown tables and all main figures | `tables/t_*.md`, `figures/fig_*.png` |
+| 59 | `59_case_studies.py` | no | five case-study figures + location map from cached chips | `figures/fig_case_*.png`, `data/_case_study_selection.json` |
+
+## Notes on the EE-touching operations
+
+- **51 - evidence chips.** One Sentinel-2 L2A SR Harmonized wet-season median
+  (1 Jun - 1 Oct of the map year, Cloud Score+ >= 0.60) per point-year, 144 px
+  over 0.016 deg; plus dry-season S2 and Landsat 8/9 C2 L2 wet chips only for
+  the review/adjudication/case-study points (fetched by `52b.ensure_chips`).
+  All 896 wet chips have valid fraction 1.0. HR chips come from Esri's Wayback
+  tile service over HTTPS with `urlopen` timeouts; two 2020 tiles were missing
+  (`tile_missing`) and two more were blank at the cross - those points are
+  recorded unobservable, not forced.
+- **55a - WorldCover.** `ESA/WorldCover/v100` (2020) and `ESA/WorldCover/v200`
+  (2021) only. WC 2020 label differences vs WC 2021: 133/3,079 (2020 sample)
+  and 123/3,079 (2025 sample). RF 2025 vs WC is temporally mismatched and is
+  reported as context only.
+- **56 - product raster tiles.** Four products x two years on the 790 x 2280
+  display grid, rendered as 3x2 tiles; the render took ~380 s and is the slowest
+  Phase 05 EE operation. Decode quality was checked against the palette (the
+  same check as Phase 04's RF tiles).
+- **Not re-queried:** Phase 03/04 composites, RF training, the Phase 04
+  probability sample, rainfall (CHIRPS/IMERG), Harmattan, hydrography, JRC GSW.
+  All were read from existing JSON/NPY caches.
+
+## What was deliberately NOT done in Phase 05
+
+- No new classification, no RF retraining, no legend change (the
+  sparse-vegetation tension is documented, not resolved).
+- No rainfall re-analysis and no new spectral-index time series; Phase 04
+  rainfall/NDVI results are re-interpreted, not re-derived.
+- No field campaign and no claim of field validation.
+- No WorldCover 2025 comparison (no such product exists).
+- No paired 2020/2025 reference transition design.
+- No wall-to-wall 10 m export; no `Export.*`.
+- No manuscript.
+
+## Phase 05 artefacts
+
+- Reports: `research/phase05/*.md` (methodology, protocol, reference
+  assessment, independent accuracy, RF-DW, RF-WC, disagreement, reassessment,
+  summary).
+- Tables: `research/phase05/tables/t_*.md`; figures:
+  `research/phase05/figures/fig_*.png` (case-study sheet images are not
+  committed).
+- Data: `research/phase05/data/*.json`, `labels/`, `accuracy/`, `confusion/`,
+  `comparison/`, `disagreement/`.
+- Imagery chips and interpretation sheets live only in the temp directory and
+  in `data/interpretation/` (JSON records only); private/restricted Esri
+  imagery is never committed.

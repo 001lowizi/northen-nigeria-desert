@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0309", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale-brown tilled field; wet S2 orange-brown at cross"},
+  {"sample_id": "2020_0310", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense village roofs and compounds at cross; wet S2 gray"},
+  {"sample_id": "2020_0311", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR tan bare ground with sparse shrubs; wet S2 orange-tan"},
+  {"sample_id": "2020_0312", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR uniform pale sand surface; wet S2 orange-tan bare at cross"},
+  {"sample_id": "2020_0313", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare ground with sparse shrubs; wet S2 tan patch"},
+  {"sample_id": "2020_0314", "class": 4, "confidence": "high", "uncertain": false, "evidence": "HR dark teal open water with ripples at cross; wet S2 dark"},
+  {"sample_id": "2020_0315", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark green vegetated field at cross; wet S2 orange-brown"},
+  {"sample_id": "2020_0316", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR pale field with scattered trees; wet S2 dark olive-green"},
+  {"sample_id": "2020_0317", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR grey-green fallow field; wet S2 yellow-tan bare at cross"}
+]

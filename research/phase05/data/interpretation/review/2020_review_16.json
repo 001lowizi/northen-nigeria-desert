@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2020_0182",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR compound walls and tracks at cross; S2 shows dense settlement"
+  },
+  {
+    "sample_id": "2020_0183",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR woody shrub/field mosaic; wet S2 dark green at cross"
+  },
+  {
+    "sample_id": "2020_0204",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale sandy ground and sparse shrubs; wet S2 tan"
+  },
+  {
+    "sample_id": "2020_0227",
+    "class": 3,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR road and roofs beside cross; wet S2 mixed green-brown"
+  }
+]

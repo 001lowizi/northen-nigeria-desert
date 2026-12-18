@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2020_0019", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR village with dense trees at cross; S2 dark green"},
+  {"sample_id": "2020_0020", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR roofs, compounds and road at cross; S2 settlement"},
+  {"sample_id": "2020_0021", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR sparse shrubs on tan soil; wet S2 orange-tan bare"},
+  {"sample_id": "2020_0022", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale fallow field at cross; wet S2 tan-brown patchwork"},
+  {"sample_id": "2020_0023", "class": 2, "confidence": "high", "uncertain": false, "evidence": "HR dark green cultivated fields at cross; S2 olive patchwork"},
+  {"sample_id": "2020_0024", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale bare soil with sparse shrubs at cross"},
+  {"sample_id": "2020_0025", "class": 1, "confidence": "low", "uncertain": true, "evidence": "HR bare ground near village/trees; S2 dark brown ambiguous"},
+  {"sample_id": "2020_0026", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR continuous grey-green grass/shrub cover; S2 dark olive"},
+  {"sample_id": "2020_0027", "class": 2, "confidence": "low", "uncertain": true, "evidence": "wet S2 green-olive mosaic; HR pale soil scattered shrubs"}
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "sample_id": "2020_0444",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale tan fallow field; wet S2 orange bare at cross"
+  },
+  {
+    "sample_id": "2020_0445",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR striped crop rows at cross; wet S2 tan-orange"
+  },
+  {
+    "sample_id": "2020_0446",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR near boundary pale field and dense shrubs; S2 dark green"
+  },
+  {
+    "sample_id": "2020_0447",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR bare pinkish ground at cross amid compounds; S2 orange"
+  },
+  {
+    "sample_id": "2020_0448",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR sparse trees on olive-brown ground; wet S2 orange-tan bare"
+  }
+]

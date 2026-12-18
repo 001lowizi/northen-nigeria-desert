@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2020_0118",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR red-orange bare soil with sparse trees; S2 orange-brown"
+  },
+  {
+    "sample_id": "2020_0119",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR dry straw field; wet S2 orange-red bare at cross"
+  },
+  {
+    "sample_id": "2020_0120",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green-tan grass/shrub field; wet S2 dark olive"
+  },
+  {
+    "sample_id": "2020_0121",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale rowed field; wet S2 orange-tan bare at cross"
+  },
+  {
+    "sample_id": "2020_0122",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dense green trees and vegetation; wet S2 dark green"
+  },
+  {
+    "sample_id": "2020_0123",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale sparse field; wet S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2020_0124",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR dark green field at cross; wet S2 dark green"
+  },
+  {
+    "sample_id": "2020_0125",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale bare field with tree boundaries; S2 orange-tan"
+  },
+  {
+    "sample_id": "2020_0126",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR pale sandy bare field; wet S2 orange-tan at cross"
+  }
+]

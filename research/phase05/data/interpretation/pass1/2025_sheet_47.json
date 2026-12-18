@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0415", "class": 4, "confidence": "medium", "uncertain": false, "evidence": "HR channel edge at cross; wet S2 winding river channel"},
+  {"sample_id": "2025_0416", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense compound roofs and lanes at cross; S2 settlement"},
+  {"sample_id": "2025_0417", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR hazy uniform dark green; wet S2 dark green at cross"},
+  {"sample_id": "2025_0418", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR rectilinear pale dry fields; wet S2 brown at cross"},
+  {"sample_id": "2025_0419", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dark green cultivated plot at cross; wet S2 mixed fields"},
+  {"sample_id": "2025_0420", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR pale plain sparse shrubs; wet S2 uniform orange-tan bare"},
+  {"sample_id": "2025_0421", "class": 4, "confidence": "high", "uncertain": false, "evidence": "HR wide green river at cross; wet S2 channel matches"},
+  {"sample_id": "2025_0422", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense roofs and streets at cross; S2 settlement patch"},
+  {"sample_id": "2025_0423", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR hazy grey-green mottled; wet S2 dark green band"}
+]

@@ -1,0 +1,11 @@
+[
+  {"sample_id": "2025_0055", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR pale tan bare patch beside shrubs; wet S2 tan-orange"},
+  {"sample_id": "2025_0056", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR pale sand sheet at cross; wet S2 tan-brown"},
+  {"sample_id": "2025_0057", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense roofs, compounds, roads at cross; S2 settlement"},
+  {"sample_id": "2025_0058", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR town compounds and road at cross; S2 settlement"},
+  {"sample_id": "2025_0059", "class": 2, "confidence": "low", "uncertain": true, "evidence": "HR pale olive field boundaries; wet S2 brown-olive mixed"},
+  {"sample_id": "2025_0060", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR grey-brown bare field; wet S2 orange bare soil"},
+  {"sample_id": "2025_0061", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR pale tan bare ground sparse specks; wet S2 orange-brown"},
+  {"sample_id": "2025_0062", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR cultivated green fields, track near cross; wet S2 brown mosaic"},
+  {"sample_id": "2025_0063", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR dense dark green field at cross; wet S2 dark green"}
+]

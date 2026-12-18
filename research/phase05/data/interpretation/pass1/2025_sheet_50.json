@@ -1,0 +1,9 @@
+[
+  {"sample_id": "2025_0442", "class": 1, "confidence": "high", "uncertain": false, "evidence": "HR pale sandy plain sparse specks; wet S2 orange bare"},
+  {"sample_id": "2025_0443", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "wet S2 green at cross; HR scattered trees on sand"},
+  {"sample_id": "2025_0444", "class": 2, "confidence": "medium", "uncertain": false, "evidence": "HR green crop plots at cross; wet S2 brown-green mottled"},
+  {"sample_id": "2025_0445", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR hazy pale plain sparse shrubs; wet S2 brown at cross"},
+  {"sample_id": "2025_0446", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale track and sand at cross; wet S2 tan-orange"},
+  {"sample_id": "2025_0447", "class": 1, "confidence": "medium", "uncertain": false, "evidence": "HR pale dry field scattered trees; wet S2 orange-brown"},
+  {"sample_id": "2025_0448", "class": 3, "confidence": "high", "uncertain": false, "evidence": "HR dense roofs and lanes at cross; S2 settlement patch"}
+]

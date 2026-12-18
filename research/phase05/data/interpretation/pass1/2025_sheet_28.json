@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "2025_0244",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR grey-green grass and shrubs; S2 mixed yellow-green fields"
+  },
+  {
+    "sample_id": "2025_0245",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR tan field with scattered trees; S2 orange-brown at cross"
+  },
+  {
+    "sample_id": "2025_0246",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale bare ground by green hedges; S2 pale orange-tan"
+  },
+  {
+    "sample_id": "2025_0247",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale grey ground with sparse shrubs; S2 orange-red"
+  },
+  {
+    "sample_id": "2025_0248",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR brown bare ground near road; S2 orange-brown"
+  },
+  {
+    "sample_id": "2025_0249",
+    "class": 2,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR cultivated green crop fields; S2 dark green field mosaic"
+  },
+  {
+    "sample_id": "2025_0250",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR pale grey bare ground with isolated shrubs; S2 brown-grey"
+  },
+  {
+    "sample_id": "2025_0251",
+    "class": 1,
+    "confidence": "high",
+    "uncertain": false,
+    "evidence": "HR and S2 orange-red bare rock and soil, sparse shrubs"
+  },
+  {
+    "sample_id": "2025_0252",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR green-grey grassy slope with shrubs; S2 olive-green"
+  }
+]

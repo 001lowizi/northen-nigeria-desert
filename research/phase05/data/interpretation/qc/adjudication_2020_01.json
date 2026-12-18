@@ -1,0 +1,30 @@
+[
+  {
+    "sample_id": "2020_0025",
+    "class": 2,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "Wet S2 dark olive-green at cross; HR dry bare soil"
+  },
+  {
+    "sample_id": "2020_0026",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR bare soil among sparse trees; pond lies left of cross"
+  },
+  {
+    "sample_id": "2020_0036",
+    "class": 2,
+    "confidence": "low",
+    "uncertain": true,
+    "evidence": "HR bare yard among trees; wet S2 dark green"
+  },
+  {
+    "sample_id": "2020_0037",
+    "class": 1,
+    "confidence": "medium",
+    "uncertain": false,
+    "evidence": "HR bare tan soil beside shrubs; S2 tan at cross"
+  }
+]
