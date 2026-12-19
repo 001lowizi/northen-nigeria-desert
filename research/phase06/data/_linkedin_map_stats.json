@@ -1,0 +1,39 @@
+{
+  "query": "68_linkedin_main_map",
+  "grid_shape": [
+    790,
+    2280
+  ],
+  "valid_pixels": 918567,
+  "shares": {
+    "1": {
+      "2020": 27.864924387660345,
+      "2025": 13.509629673175718
+    },
+    "2": {
+      "2020": 67.85307985155139,
+      "2025": 81.79784381542119
+    },
+    "3": {
+      "2020": 1.0995387380561246,
+      "2025": 1.139818870044319
+    },
+    "4": {
+      "2020": 3.182457022732147,
+      "2025": 3.552707641358768
+    }
+  },
+  "change_shares": {
+    "stable": 75.12211956231826,
+    "bare_to_veg": 17.983554819626658,
+    "veg_to_bare": 3.910547624724163,
+    "to_built": 0.12628365704406974,
+    "water_related": 2.7776961288615856,
+    "other": 0.0797982074252613
+  },
+  "accuracy_oa": {
+    "2020": 0.7338128786073849,
+    "2025": 0.5564865078047811
+  },
+  "note": "Presentation version of the Phase 06 main figure. Panels A-C are rendered from the Phase 04 display rasters of the 250 m Random Forest product; shares are counts of the mapped display grid, not design-based area estimates. Panel C shows mapped classification differences only, not verified transitions."
+}
