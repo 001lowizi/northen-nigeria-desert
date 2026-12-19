@@ -612,3 +612,79 @@ query, no spectral-index time series, no RF retraining, no new composites.
 - Imagery chips and interpretation sheets live only in the temp directory and
   in `data/interpretation/` (JSON records only); private/restricted Esri
   imagery is never committed.
+
+
+# Phase 06 - figure refinement, main map and manuscript preparation
+
+Phase 06 reuses the Phase 03-05 caches. New Earth Engine work was limited to
+three small cartographic layers for the A3 main map; all figures, tables,
+references and manuscript files are generated locally from existing
+artefacts. No RF training, no legend change, no new composite or point query.
+
+## Operating rules in force for Phase 06
+
+1. No new analytical Earth Engine query unless a cartographic layer was
+   missing. Layers are cached in `research/phase06/data/` before use; re-runs
+   read the cache and skip Earth Engine.
+2. No new classification, no RF retraining, no legend change, no image
+   reprocessing, no new rainfall/condition analysis.
+3. All Phase 03-05 outputs remain unmodified; Phase 06 writes only under
+   `research/phase06/` (plus this log entry).
+4. Third-party high-resolution imagery is not redistributed; the main figure
+   and Phase 06 supplementary figures use derived products only.
+
+## Summary of Phase 06 transactions
+
+| # | Script | EE? | What it did | Result artefact |
+|---|---|---|---|---|
+| 60 | `60_cartographic_layers.py` | yes (3 layers) | GAUL 2025 level-1 union of 37 states for Nigeria locator inset; SRTM min/max (`reduceRegion` at 1,000 m) and 2,400-px grayscale render; HydroRIVERS channels inside the seven states painted transparent (major ≥ 100 m³ s⁻¹, minor < 100 m³ s⁻¹) at 3,600 px | `data/_nigeria_boundary.geojson`, `data/_dem_srtm.png`, `data/_channels.png`, `data/_cartographic_layers.json`, `data/_run60.log` |
+| 61 | `61_main_lulc_map.py` | no (cached) | A3 landscape one-page Fig. 1 (2020, 2025, mapped-change panel, terrain inset, sidebar, insets, caption) | `figures/fig_main_lulc_2020_2025.png` + `.pdf`, `data/_main_map_stats.json`, `data/_run61.log` |
+| 62 | `62_refined_figures.py` | no | refined Figs. 2-6 (PNG 300 dpi + PDF) | `figures/fig02_*` ... `fig06_*` |
+| 63 | `63_supplementary_figures.py` | no | supplementary Figs. S1-S2 | `supplementary/fig_S1_*`, `fig_S2_*` |
+| 64 | `64_tables.py` | no | 8 main tables + 6 supplementary tables | `tables/table*.md`, `supplementary/table_S*.md` |
+| 65 | `65_references.py` | no | 42 verified references; refreshes manuscript reference section | `manuscript/references.md`, `manuscript/manuscript.md` |
+| 66 | `66_build_docx.py` | no | editable DOCX with manuscript, figures, main/supplementary tables | `manuscript/manuscript.docx` |
+| 67 | `67_qc_check.py` | no | numeric, reference, wording and deliverable checks | `data/_qc_report.txt` |
+
+## Notes on the EE-touching operations
+
+- **60a - Nigeria outline.** `FAO/GAUL/2025/level1` has no level0 asset in this
+  project, so the national outline is the union of all 37 states with
+  `ISO3_CODE == "NGA"` (same GAUL 2025 release as the seven-state study
+  boundary), simplified to 2.5 km and saved as 7 KB GeoJSON.
+- **60b - SRTM DEM.** `USGS/SRTMGL1_003` elevation over the study bounding box:
+  `reduceRegion(minMax)` at 1,000 m returned 100-1,500 m; the 2,400-px grayscale
+  render (`getThumbURL`) is used as an identical hillshade backdrop in Panels
+  A/B and only on stable cells in Panel C, not as a class input.
+- **60c - HydroRIVERS channels.** `WWF/HydroSHEDS/v1/FreeFlowingRivers`
+  filtered to the study bbox and clipped to the seven GAUL 2025 states; major
+  reaches `DIS_AV_CMS >= 100`, minor `< 100`; painted transparent at 3,600 px
+  (8.1 % of pixels touched). These are mapped channels, not observed flow and
+  not a land-cover class.
+- **Cached re-runs.** `60_cartographic_layers.py` printed "srtm dem: cached /
+  channels: cached" on the final run; `61` and later scripts made no EE calls.
+  GAUL, SRTM and HydroRIVERS were the only EE assets touched in Phase 06.
+
+## What was deliberately NOT done in Phase 06
+
+- No new probabilistic accuracy assessment or field campaign; the Phase 05
+  visual reference is reused unchanged.
+- No RF retraining, legend change, WorldCover 2025 comparison (no such product
+  exists) or Phase 04 bare/vegetation/water change confirmation.
+- No journal submission, no invented author names/affiliations, no claim of
+  licence clearance for Esri/Maxar/Vantor case-study imagery.
+- No change to any Phase 01-05 output.
+
+## Phase 06 artefacts
+
+- Audit: `research/phase06/figure_audit.md`.
+- Main figure: `research/phase06/figures/fig_main_lulc_2020_2025.png` and
+  `.pdf`; refined Figs. 2-6; supplementary Figs. S1-S2.
+- Tables: `research/phase06/tables/table1-8_*.md`,
+  `research/phase06/supplementary/table_S1-S6_*.md`.
+- Manuscript: `research/phase06/manuscript/manuscript.md`,
+  `manuscript.docx`, `figure_captions.md`, `table_captions.md`,
+  `references.md`.
+- Supplementary README: `research/phase06/supplementary/README.md`.
+- QC report: `research/phase06/data/_qc_report.txt`.
+- Completion report: `research/phase06/phase06_completion_report.md`.

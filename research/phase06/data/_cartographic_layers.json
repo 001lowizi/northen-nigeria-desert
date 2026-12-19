@@ -1,0 +1,38 @@
+{
+  "query": "60_cartographic_layers",
+  "layers": {
+    "srtm_dem": {
+      "ok": true,
+      "path": "research\\phase06\\data\\_dem_srtm.png",
+      "source": "USGS/SRTMGL1_003",
+      "min_m": 100.0,
+      "max_m": 1500.0,
+      "size": [
+        2400,
+        831
+      ],
+      "bytes": 1129939
+    },
+    "channels": {
+      "ok": true,
+      "path": "research\\phase06\\data\\_channels.png",
+      "source": "WWF/HydroSHEDS/v1/FreeFlowingRivers",
+      "major_m3s": 100,
+      "size": [
+        3600,
+        1246
+      ],
+      "bytes": 323946,
+      "painted_pixel_share": 0.08078138933476012,
+      "note": "channels are mapped hydrography (HydroRIVERS), not observed flow or a LULC class"
+    },
+    "nigeria_outline": {
+      "ok": true,
+      "path": "research\\phase06\\data\\_nigeria_boundary.geojson",
+      "source": "FAO/GAUL/2025/level1 union of 37 states",
+      "simplify_m": 2500,
+      "n_states": 37,
+      "bytes": 8175
+    }
+  }
+}

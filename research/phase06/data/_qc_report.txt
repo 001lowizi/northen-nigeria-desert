@@ -1,0 +1,59 @@
+==============================================================================
+PHASE 06 MANUSCRIPT QC REPORT
+==============================================================================
+manuscript: research\phase06\manuscript\manuscript.md (87,491 characters)
+
+1. Required sections and language
+PASS  all 23 required sections present
+PASS  author details remain an explicit placeholder (no invented authors)
+PASS  AI image-interpretation / no human field campaign disclosed in text
+PASS  framing phrase present: 'agreement is not accuracy'
+PASS  framing phrase present: 'not field validation'
+PASS  framing phrase present: 'not ground truth'
+PASS  framing phrase present: 'no WorldCover 2025 product'
+PASS  framing phrase present: 'not causal'
+PASS  framing phrase present: 'no class-area change between 2020 and 2025 is resolvable'
+
+2. Key numbers against Phase 04/05 sources
+PASS  all 111 source-derived numeric checks found in manuscript/tables
+PASS  framing check: 2025 accuracy decline highlighted
+PASS  framing check: bare PA collapse
+PASS  framing check: built-up over-mapped
+PASS  framing check: water least reliable
+PASS  framing check: DW change not independently confirmed
+PASS  framing check: Phase 04 DW caveat
+PASS  framing check: no reference 2025 WC
+PASS  framing check: rainfall descriptive not causal
+PASS  framing check: seasonal vs long-term caveat
+PASS  framing check: separate cross-sections
+PASS  framing check: 47 overlap by chance
+
+3. Table 1 review counts and consistency
+PASS  Table 1 contains '78 / 45 / 33'
+PASS  Table 1 contains '90 / 60 / 30'
+PASS  Table 1 contains '29 / 2 / 2'
+PASS  Table 1 contains '29 / 1 / 0'
+PASS  Table 1 contains '3 remained unresolved and 2 were unobservable'
+PASS  Table 1 discloses AI image-interpretation sessions
+PASS  review arithmetic closes by year and overall
+
+4. References
+reference entries: 42
+PASS  42 references present
+PASS  41 unique DOI links; 1 non-DOI reports/datasets
+PASS  every DOI is present in cached OpenAlex/Crossref metadata
+PASS  all used reference metadata entries are marked ok
+PASS  all 36 author surnames / organisations from the reference list are cited
+PASS  no unmatched citation-like author-year tokens in body
+
+5. Risky wording and claim checks
+PASS  no stale or directly unsupported phrases found in manuscript or packaged tables
+PASS  all recovery/desertification/causal mentions are in negated or qualifying context
+
+6. Figures, tables and supplementary files
+PASS  all 23 key deliverables exist and are non-empty
+PASS  8 main tables and 6 supplementary tables present
+
+==============================================================================
+RESULT: 0 failure(s), 0 warning(s)
+==============================================================================
