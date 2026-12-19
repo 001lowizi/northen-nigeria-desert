@@ -201,6 +201,12 @@ Harmattan sensitivity (small, rank-stable), hydrography incompleteness.
 | `fig_case_bare_to_veg.png`, `fig_case_bare_veg.png`, `fig_case_sparse_veg.png`, `fig_case_veg_built.png`, `fig_case_water.png` | five illustrative case studies (HR, S2 wet/dry, Landsat + RF/DW/WC crops) |
 | `fig_case_locations.png` | case-study locations on the study-area map |
 
+> **Archive note (19 December 2026).** The six `fig_case_*.png` files listed
+> above embed restricted Esri/Maxar/Vantor imagery and are excluded from the
+> public repository/Zenodo archive; the filenames are retained here as part of
+> the Phase 05 record. Table S6 and the textual case descriptions remain. See
+> [`DATA_AVAILABILITY.md`](../../DATA_AVAILABILITY.md).
+
 **Tables** (`research/phase05/tables/`): `t_independent_accuracy.md`,
 `t_independent_confusion.md`, `t_independent_areas.md`,
 `t_product_comparison.md`, `t_reference_summary.md`,

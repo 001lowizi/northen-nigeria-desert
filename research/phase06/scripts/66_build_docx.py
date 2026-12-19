@@ -382,7 +382,7 @@ def main() -> None:
     h = doc.add_heading(level=1)
     add_runs(h, "Supplementary tables", size=14, bold=True)
     p = doc.add_paragraph()
-    add_runs(p, "Supplementary table bodies, notes and sources are reproduced from the Markdown table files in `research/phase06/supplementary/`. The Phase 05 illustrative case-study figures are supplementary-only and are kept in `research/phase05/figures/` subject to attribution and licensing checks; see `research/phase06/supplementary/README.md`.", size=8.8, italic=True)
+    add_runs(p, "Supplementary table bodies, notes and sources are reproduced from the Markdown table files in `research/phase06/supplementary/`. The Phase 05 illustrative case-study figures embed restricted Esri/Maxar/Vantor imagery and are excluded from the public repository/Zenodo archive pending licensing confirmation; Table S6 and the textual case descriptions are retained. See `research/phase06/supplementary/README.md`.", size=8.8, italic=True)
     for t in SUPP_TABLES:
         path = P6 / "supplementary" / t
         add_markdown(doc, path.read_text(encoding="utf-8"), heading_scale=1,

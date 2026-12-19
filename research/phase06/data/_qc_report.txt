@@ -1,7 +1,7 @@
 ==============================================================================
 PHASE 06 MANUSCRIPT QC REPORT
 ==============================================================================
-manuscript: research\phase06\manuscript\manuscript.md (87,491 characters)
+manuscript: research\phase06\manuscript\manuscript.md (87,622 characters)
 
 1. Required sections and language
 PASS  all 23 required sections present

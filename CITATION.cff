@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, derived data or documentation from this repository, please cite it using the metadata in this file."
+type: software
+title: "Northern Nigeria LULC and Environmental Change Study (2020–2025)"
+abstract: >-
+  Reproducible research repository for a four-class (bare land, vegetation,
+  built-up, water) Random Forest land use/land cover assessment of seven
+  northern Nigerian states (Sokoto, Kebbi, Zamfara, Katsina, Jigawa, Yobe and
+  Borno) for 2020 and 2025, built from Copernicus Sentinel-2 seasonal
+  composites in Google Earth Engine. The repository includes a two-phase
+  probability sample, a product-blind visual reference used to assess
+  independent-reference accuracy (overall accuracy 73.4% in 2020 and 55.6% in
+  2025), comparisons with Dynamic World and ESA WorldCover, disagreement and
+  change reassessment analyses, and the Phase 06 manuscript draft, figures,
+  tables, captions and documentation. The reference is a visual interpretation
+  rather than field validation; agreement between products is not accuracy; and
+  mapped bare-to-vegetation differences do not establish vegetation recovery.
+authors:
+  - name: "001lowizi"
+    website: "https://github.com/001lowizi"
+version: "1.0.0"
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/001lowizi/northen-nigeria-desert"
+url: "https://github.com/001lowizi/northen-nigeria-desert"
+keywords:
+  - land cover
+  - land use
+  - Random Forest
+  - accuracy assessment
+  - probability sampling
+  - visual interpretation
+  - Dynamic World
+  - ESA WorldCover
+  - Sentinel-2
+  - Sahel
+  - Nigeria
+  - dryland change
+  - uncertainty

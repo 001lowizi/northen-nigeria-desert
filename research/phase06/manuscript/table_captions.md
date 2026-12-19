@@ -105,6 +105,7 @@ context for dry seasons and Harmattan months. *File:*
 **Table S6.** Illustrative disagreement case studies (Phase 05). Five sample
 points illustrating the bare/vegetation cover-density boundary, built-up
 inclusion and seasonal water/sediment confusion; illustrative examples, not a
-validation set. Case-study figures carry Esri/Maxar/Vantor imagery and are
-subject to attribution and licensing checks; they are not main manuscript
-figures. *File:* `supplementary/table_S6_case_studies.md`.
+validation set. Case-study figure filenames are retained for provenance, but
+the figures embed restricted Esri/Maxar/Vantor imagery and are excluded from
+the public repository/Zenodo archive; they are not main manuscript figures.
+*File:* `supplementary/table_S6_case_studies.md`.

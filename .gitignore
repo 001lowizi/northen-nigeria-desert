@@ -1,25 +1,48 @@
-# Python virtual environment
+# Python virtual environment and bytecode
 .venv/
+venv/
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Earth Engine / Google credentials
+# Earth Engine / Google credentials, API keys and tokens
+.env
+.env.*
+!.env.example
 *credentials*.json
 *service-account*.json
-.earthengine/
+*service_account*.json
 ee-*.json
+.earthengine/
+secrets/
+.aws/
+.gcp/
+*.pem
+*.key
+*.p12
+*.pfx
 
-# Jupyter
+# Jupyter and local editor / OS / machine-specific configuration
 .ipynb_checkpoints/
-
-# Editor / OS
 .vscode/
 .idea/
+.history/
+*.code-workspace
 Thumbs.db
 desktop.ini
+.DS_Store
 
-# Local scratch output
+# Local scratch output and temporary exports
 *.log
+*.tmp
+*.bak
+*.swp
+*~
+.cache/
+tmp/
+temp/
 
 # Phase 03: raw thumbnail tiles are inputs to the composed figures,
 # not deliverables; the figures themselves are committed.
@@ -29,3 +52,14 @@ research/analysis/data/thumbnails/
 # inputs to the composed figures, not deliverables.
 research/phase04/figures/cc_*.png
 research/phase04/figures/fig_drainage_water_base.png
+
+# Phase 05: restricted high-resolution reference imagery (Esri World Imagery
+# Wayback chips and the contact/review/adjudication sheets and case-study
+# figures that embed them) is not redistributed. The six files matching
+# research/phase05/figures/fig_case_*.png are therefore excluded from the
+# public repository/Zenodo archive pending confirmation of imagery rights.
+research/phase05/figures/fig_case_*.png
+research/phase05/data/chips/
+research/phase05/data/sheets/
+research/phase05/data/review_sheets/
+research/phase05/data/adjudication_sheets/

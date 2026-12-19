@@ -33,10 +33,13 @@ JSON/CSV sources and are reproducible locally. Tables S3–S5 are Phase 04
 context results retained descriptively; Phase 05 did not re-analyse them (see
 the manuscript limitations).
 
-## Phase 05 illustrative case-study figures (not copied here)
+## Phase 05 illustrative case-study figures (excluded from public archive)
 
-The five Phase 05 case-study panels and their locator map remain in
-`../../phase05/figures/`:
+The five Phase 05 illustrative case-study panels and their locator map are
+**not included** in the public repository or Zenodo archive because each panel
+embeds restricted high-resolution Esri World Imagery Wayback chips (Maxar for
+2020, Vantor for 2025) alongside derived/medium-resolution context. The six
+filenames, retained for provenance, are:
 
 - `fig_case_bare_to_veg.png`
 - `fig_case_bare_veg.png`
@@ -46,20 +49,20 @@ The five Phase 05 case-study panels and their locator map remain in
 - `fig_case_water.png`
 
 They are **supplementary-only** and are deliberately not included among the
-Phase 06 main figures or copied into this directory. Each case-study panel
-embeds high-resolution Esri World Imagery Wayback chips (Maxar for 2020,
-Vantor for 2025) alongside derived/medium-resolution context. Redistribution
-and journal reproduction require:
+Phase 06 main figures or copied into this directory. Table S6 and the textual
+case-study descriptions are retained for provenance. Redistribution and journal
+reproduction would require:
 
 1. confirmation of the applicable Esri/Maxar/Vantor licence and attribution
    wording, including whether the imagery may be reproduced in the
    supplementary material of the target journal; and
 2. explicit co-author sign-off on that licensing position before submission.
 
-No licence clearance is asserted in this package. If permission/attribution
-cannot be confirmed, retain Table S6 and the textual case descriptions only,
-and omit the six image files. The main and supplementary figures generated in
-Phase 06 (Figs. 1–6, S1–S2) use no third-party high-resolution chips.
+No licence clearance is asserted in this package. The six image files are
+excluded from the current public tree; the associated git-history caveat is
+documented in [`DATA_AVAILABILITY.md`](../../../DATA_AVAILABILITY.md). The main
+and supplementary figures generated in Phase 06 (Figs. 1–6, S1–S2) use no
+third-party high-resolution chips.
 
 ## Reproducibility
 

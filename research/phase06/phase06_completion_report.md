@@ -62,9 +62,11 @@ copied into the main package.
   - Fig. S2 pairwise product agreement maps (Phase 05
     `fig_product_agreement_maps.png`, redrawn with north arrow, scale and
     consistent legend).
-  - Phase 05 case-study panels and locator remain in
-    `research/phase05/figures/` as supplementary-only material; see
-    `research/phase06/supplementary/README.md` for the licensing caveat.
+  - Phase 05 case-study panels and locator were identified as
+    supplementary-only material, but embed restricted Esri/Maxar/Vantor
+    imagery and are **excluded from the public repository and Zenodo
+    archive**; see `research/phase06/supplementary/README.md` and
+    `DATA_AVAILABILITY.md`. Table S6 and the textual descriptions remain.
 - **Retained only as supplementary/context or not recommended:** Phase 03
   spectral/rainfall screens, Phase 04 blocked-CV, Harmattan and drainage/water
   figures (supplementary/context); Phase 04 `cc_*` tiles and
@@ -73,6 +75,12 @@ copied into the main package.
 
 No file in `research/analysis/figures/`, `research/phase04/figures/` or
 `research/phase05/figures/` was modified.
+
+> **Archive-preparation note (19 December 2026).** The six Phase 05
+> `fig_case_*.png` files described above were untracked and excluded from the
+> public repository/Zenodo archive because they embed restricted imagery. The
+> local files were not modified; this note records the later archive decision
+> without changing the Phase 06 results or the historical audit.
 
 ---
 

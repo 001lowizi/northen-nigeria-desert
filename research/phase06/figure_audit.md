@@ -6,6 +6,12 @@ sheets and 26 `cc_*` tiles) and `research/phase05/figures/` (Phase 05, 13
 files). Each figure was inspected visually alongside the script that produced it
 and the report that quotes it. No Phase 03–05 file was modified.
 
+> **Archive note (19 December 2026).** The six Phase 05 case-study PNGs
+> (`fig_case_*.png`) embed restricted Esri/Maxar/Vantor imagery and are
+> excluded from the public repository/Zenodo archive. They remain listed in
+> this historical audit for provenance; Table S6 and the textual descriptions
+> are retained. See [`DATA_AVAILABILITY.md`](../../DATA_AVAILABILITY.md).
+
 Classification scale:
 
 | class | meaning |

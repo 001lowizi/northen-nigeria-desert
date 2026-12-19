@@ -229,7 +229,7 @@ Supplementary figures and tables accompany this manuscript in `research/phase06/
 - **Figure S1.** Design-weighted confusion matrices of the RF map against the independent visual reference (2020 and 2025).
 - **Figure S2.** Pairwise agreement maps on the display grid (RF–DW 2020 and 2025, RF–WC 2020, and RF 2025 vs WC 2021 context only).
 
-The Phase 05 illustrative case-study figures (five panels and a locator map) are retained in `research/phase05/figures/` as supplementary-only material, subject to Esri/Maxar/Vantor attribution and co-author licensing confirmation; they are not included among the main manuscript figures. See `research/phase06/supplementary/README.md`.
+The six Phase 05 illustrative case-study figures (five panels and a locator map) embed restricted Esri/Maxar/Vantor high-resolution imagery and are **not included** in the public repository or Zenodo archive pending confirmation of redistribution rights; Table S6 and the textual case descriptions are retained for provenance. These figures are not included among the main manuscript figures. See `research/phase06/supplementary/README.md` and `DATA_AVAILABILITY.md`.
 
 ---
 

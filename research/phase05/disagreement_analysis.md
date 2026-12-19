@@ -163,6 +163,12 @@ Each figure has HR, S2 wet, S2 dry and Landsat wet panels above and RF 2020,
 RF 2025, DW map-year and WC map-year crops below. The case studies are
 illustrative, not validation.
 
+> **Archive note (19 December 2026).** The six `fig_case_*.png` files embed
+> restricted Esri/Maxar/Vantor imagery and are excluded from the public
+> repository/Zenodo archive; the table, `case_study_summary.csv` and this
+> textual record are retained. See
+> [`DATA_AVAILABILITY.md`](../../DATA_AVAILABILITY.md).
+
 ---
 
 ## 6. Publication-ready outputs from this analysis
